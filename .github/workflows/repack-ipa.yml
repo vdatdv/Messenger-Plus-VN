@@ -1,0 +1,36 @@
+name: Repack existing IPA 589.0.0
+on:
+  workflow_dispatch:
+    inputs:
+      apply_localizations:
+        description: Replace localization tables from repository (requires re-signing)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  repack:
+    if: ${{ github.event.repository.private == true }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download your authorized template from private storage
+        env:
+          IPA_TEMPLATE_URL: ${{ secrets.IPA_TEMPLATE_URL }}
+        run: |
+          test -n "$IPA_TEMPLATE_URL" || { echo "Missing IPA_TEMPLATE_URL secret"; exit 1; }
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' "$IPA_TEMPLATE_URL" -o template.ipa
+      - name: Validate and repackage
+        env:
+          APPLY_LOCALIZATIONS: ${{ inputs.apply_localizations }}
+        run: |
+          if [ "$APPLY_LOCALIZATIONS" = "true" ]; then
+            python3 scripts/repack_ipa.py template.ipa output/Messenger-Plus-VN-589.0.0.ipa --apply-localizations
+          else
+            python3 scripts/repack_ipa.py template.ipa output/Messenger-Plus-VN-589.0.0.ipa
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Messenger-Plus-VN-589.0.0
+          path: output/Messenger-Plus-VN-589.0.0.ipa
+          retention-days: 1
