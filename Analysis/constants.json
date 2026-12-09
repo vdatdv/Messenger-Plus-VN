@@ -1,0 +1,162 @@
+{
+  "MSGPKeyAllowScreenCapture": {
+    "symbol": "0x48668",
+    "cfstring": "0x497d8",
+    "value": "allowScreenCapture"
+  },
+  "MSGPKeyAntiUnsend": {
+    "symbol": "0x48648",
+    "cfstring": "0x49758",
+    "value": "antiUnsend"
+  },
+  "MSGPKeyAutoClearCache": {
+    "symbol": "0x48608",
+    "cfstring": "0x49658",
+    "value": "autoClearCache"
+  },
+  "MSGPKeyCacheSchedule": {
+    "symbol": "0x48610",
+    "cfstring": "0x49678",
+    "value": "cacheSchedule"
+  },
+  "MSGPKeyCallConfirmation": {
+    "symbol": "0x48640",
+    "cfstring": "0x49738",
+    "value": "callConfirmation"
+  },
+  "MSGPKeyDisableTyping": {
+    "symbol": "0x48650",
+    "cfstring": "0x49778",
+    "value": "disableTyping"
+  },
+  "MSGPKeyDownloadHDMedia": {
+    "symbol": "0x48638",
+    "cfstring": "0x49718",
+    "value": "downloadHDMedia"
+  },
+  "MSGPKeyHideAlsoFromMeta": {
+    "symbol": "0x485b0",
+    "cfstring": "0x494f8",
+    "value": "hideAlsoFromMeta"
+  },
+  "MSGPKeyHideMetaAI": {
+    "symbol": "0x485a8",
+    "cfstring": "0x494d8",
+    "value": "hideMetaAI"
+  },
+  "MSGPKeyHideNotificationsTab": {
+    "symbol": "0x485f0",
+    "cfstring": "0x495f8",
+    "value": "hideNotificationsTab"
+  },
+  "MSGPKeyHidePeopleTab": {
+    "symbol": "0x485e8",
+    "cfstring": "0x495d8",
+    "value": "hidePeopleTab"
+  },
+  "MSGPKeyHideReplyBar": {
+    "symbol": "0x485c8",
+    "cfstring": "0x49558",
+    "value": "hideReplyBar"
+  },
+  "MSGPKeyIntroduced": {
+    "symbol": "0x48688",
+    "cfstring": "0x49858",
+    "value": "introduced"
+  },
+  "MSGPKeyLanguage": {
+    "symbol": "0x48680",
+    "cfstring": "0x49838",
+    "value": "uiLanguage"
+  },
+  "MSGPKeyLastCacheSweep": {
+    "symbol": "0x48618",
+    "cfstring": "0x49698",
+    "value": "lastCacheSweep"
+  },
+  "MSGPKeyLastNotifiedVersion": {
+    "symbol": "0x48678",
+    "cfstring": "0x49818",
+    "value": "lastNotifiedVersion"
+  },
+  "MSGPKeyLinksInSafari": {
+    "symbol": "0x48600",
+    "cfstring": "0x49638",
+    "value": "linksInSafari"
+  },
+  "MSGPKeyLoopStories": {
+    "symbol": "0x485d8",
+    "cfstring": "0x49598",
+    "value": "loopStories"
+  },
+  "MSGPKeyMetaPlus": {
+    "symbol": "0x485b8",
+    "cfstring": "0x49518",
+    "value": "metaSubscriberFeatures"
+  },
+  "MSGPKeyNoAutoAdvance": {
+    "symbol": "0x485d0",
+    "cfstring": "0x49578",
+    "value": "noAutoAdvance"
+  },
+  "MSGPKeyNoScreenshotDetection": {
+    "symbol": "0x48660",
+    "cfstring": "0x497b8",
+    "value": "noScreenshotDetection"
+  },
+  "MSGPKeyNotifyUpdates": {
+    "symbol": "0x48670",
+    "cfstring": "0x497f8",
+    "value": "notifyUpdates"
+  },
+  "MSGPKeyReadChatsAnonymously": {
+    "symbol": "0x48658",
+    "cfstring": "0x49798",
+    "value": "readChatsAnonymously"
+  },
+  "MSGPKeySaveOnLongPress": {
+    "symbol": "0x48630",
+    "cfstring": "0x496f8",
+    "value": "saveOnLongPress"
+  },
+  "MSGPKeySelectedAppIcon": {
+    "symbol": "0x485f8",
+    "cfstring": "0x49618",
+    "value": "selectedAppIcon"
+  },
+  "MSGPKeyTabBarStyle": {
+    "symbol": "0x485e0",
+    "cfstring": "0x495b8",
+    "value": "tabBarStyle"
+  },
+  "MSGPKeyUnlimitedViewOnce": {
+    "symbol": "0x48628",
+    "cfstring": "0x496d8",
+    "value": "unlimitedViewOnce"
+  },
+  "MSGPKeyUploadHDPhotos": {
+    "symbol": "0x48620",
+    "cfstring": "0x496b8",
+    "value": "uploadHDPhotos"
+  },
+  "MSGPKeyWatchStoriesAnonymously": {
+    "symbol": "0x485c0",
+    "cfstring": "0x49538",
+    "value": "watchStoriesAnonymously"
+  },
+  "MSGPSettingsDidChangeNotification": {
+    "symbol": "0x48590",
+    "cfstring": "0x49478",
+    "value": "MSGPlusSettingsDidChangeNotification"
+  },
+  "MSGPTabBarFractionKey": {
+    "symbol": "0x485a0",
+    "cfstring": "0x494b8",
+    "value": "fraction"
+  },
+  "MSGPTabBarVisibilityDidChangeNotification": {
+    "symbol": "0x48598",
+    "cfstring": "0x49498",
+    "value": "MSGPlusTabBarVisibilityDidChangeNotification"
+  }
+}

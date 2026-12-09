@@ -1,0 +1,108 @@
+/tmp/messenger-inspect/Messenger-Plus-VN/PlugIns/MessengerNotificationServiceExtension.appex/MSGPNotifyBridge.dylib:
+
+SYMBOL TABLE:
+0000000005614542      d  *UND* .hidden radr://5614542
+0000000000004da4 g     F __TEXT,__text _MSGPNotificationCollapse
+0000000000004d4c g     F __TEXT,__text _MSGPNotificationIsStub
+00000000000103b8 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPBridgeNotificationService
+0000000000010390 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPBridgeNotificationService
+0000000000007198 g     F __TEXT,__text __Z14rebindSecFuncsv
+0000000000005584 g     F __TEXT,__text __Z20msgpClaimProcessOncePKc
+00000000000056a4 g     F __TEXT,__text __Z21prepareGroupContainerP5NSURL
+0000000000005910 g     F __TEXT,__text __Z23getAppGroupPathIfExistsv
+0000000000006d2c g     F __TEXT,__text __Z23msgpResolvedAccessGroupv
+0000000000006120 g     F __TEXT,__text __Z24msgpProcessHoldsAppGroupP8NSString
+000000000000581c g     F __TEXT,__text __Z24prepareDefaultsContainerP5NSURL
+00000000000055d4 g     F __TEXT,__text __Z25msgpIsAppExtensionProcessv
+00000000000068ec g     F __TEXT,__text __Z25msgpProcessHasEntitlementP8NSString
+00000000000054c4 g     F __TEXT,__text __Z26createDirectoryIfNotExistsP8NSString
+0000000000006890 g     F __TEXT,__text __Z28msgpShouldLeaveAppGroupAloneP8NSString
+0000000000006340 g     F __TEXT,__text __Z29msgpProcessHoldsKeychainGroupP8NSString
+00000000000069c4 g     F __TEXT,__text __Z31msgpAccessGroupFromEntitlementsv
+0000000000006608 g     F __TEXT,__text __Z34msgpProcessHasOriginalEntitlementsv
+0000000000010480 g     O __DATA,__common _bundleId
+0000000000000000         *UND* _CFEqual
+0000000000000000         *UND* _CFRelease
+0000000000000000         *UND* _NSClassFromString
+0000000000000000         *UND* _NSSearchPathForDirectoriesInDomains
+0000000000000000         *UND* _OBJC_CLASS_$_NSArray
+0000000000000000         *UND* _OBJC_CLASS_$_NSBundle
+0000000000000000         *UND* _OBJC_CLASS_$_NSConstantArray
+0000000000000000         *UND* _OBJC_CLASS_$_NSConstantDoubleNumber
+0000000000000000         *UND* _OBJC_CLASS_$_NSData
+0000000000000000         *UND* _OBJC_CLASS_$_NSDictionary
+0000000000000000         *UND* _OBJC_CLASS_$_NSFileManager
+0000000000000000         *UND* _OBJC_CLASS_$_NSMutableArray
+0000000000000000         *UND* _OBJC_CLASS_$_NSMutableDictionary
+0000000000000000         *UND* _OBJC_CLASS_$_NSObject
+0000000000000000         *UND* _OBJC_CLASS_$_NSString
+0000000000000000         *UND* _OBJC_CLASS_$_NSURL
+0000000000000000         *UND* _OBJC_CLASS_$_NSUserDefaults
+0000000000000000         *UND* _OBJC_CLASS_$_UNUserNotificationCenter
+0000000000000000         *UND* _OBJC_METACLASS_$_NSObject
+0000000000000000         *UND* _SecTaskCopyValueForEntitlement
+0000000000000000         *UND* _SecTaskCreateFromSelf
+0000000000000000         *UND* __Block_object_assign
+0000000000000000         *UND* __NSConcreteGlobalBlock
+0000000000000000         *UND* __NSConcreteStackBlock
+0000000000000000         *UND* __Unwind_Resume
+0000000000000000         *UND* ___CFConstantStringClassReference
+0000000000000000         *UND* ___gxx_personality_v0
+0000000000000000         *UND* ___stack_chk_fail
+0000000000000000         *UND* ___stack_chk_guard
+0000000000000000         *UND* __dispatch_main_q
+0000000000000000         *UND* __dyld_get_image_header
+0000000000000000         *UND* __dyld_get_image_vmaddr_slide
+0000000000000000         *UND* __dyld_image_count
+0000000000000000         *UND* __dyld_register_func_for_add_image
+0000000000000000         *UND* __objc_empty_cache
+0000000000000000         *UND* _class_addMethod
+0000000000000000         *UND* _class_getInstanceMethod
+0000000000000000         *UND* _dispatch_after
+0000000000000000         *UND* _dispatch_once
+0000000000000000         *UND* _dispatch_time
+0000000000000000         *UND* _dladdr
+0000000000000000         *UND* _free
+0000000000000000         *UND* _kCFBooleanFalse
+0000000000000000         *UND* _kCFBooleanTrue
+0000000000000000         *UND* _kSecAttrAccessControl
+0000000000000000         *UND* _kSecAttrAccessGroup
+0000000000000000         *UND* _kSecAttrAccessible
+0000000000000000         *UND* _kSecAttrAccessibleAfterFirstUnlock
+0000000000000000         *UND* _kSecAttrAccount
+0000000000000000         *UND* _kSecAttrService
+0000000000000000         *UND* _kSecAttrSynchronizable
+0000000000000000         *UND* _kSecAttrSynchronizableAny
+0000000000000000         *UND* _kSecClass
+0000000000000000         *UND* _kSecClassGenericPassword
+0000000000000000         *UND* _kSecMatchLimit
+0000000000000000         *UND* _kSecMatchLimitOne
+0000000000000000         *UND* _kSecReturnAttributes
+0000000000000000         *UND* _kSecUseDataProtectionKeychain
+0000000000000000         *UND* _kSecValueData
+0000000000000000         *UND* _mach_task_self_
+0000000000000000         *UND* _malloc
+0000000000000000         *UND* _memcpy
+0000000000000000         *UND* _method_exchangeImplementations
+0000000000000000         *UND* _method_getImplementation
+0000000000000000         *UND* _method_getTypeEncoding
+0000000000000000         *UND* _objc_allocateClassPair
+0000000000000000         *UND* _objc_autoreleasePoolPop
+0000000000000000         *UND* _objc_autoreleasePoolPush
+0000000000000000         *UND* _objc_autoreleaseReturnValue
+0000000000000000         *UND* _objc_enumerationMutation
+0000000000000000         *UND* _objc_getClass
+0000000000000000         *UND* _objc_msgSend
+0000000000000000         *UND* _objc_opt_class
+0000000000000000         *UND* _objc_opt_isKindOfClass
+0000000000000000         *UND* _objc_opt_new
+0000000000000000         *UND* _objc_registerClassPair
+0000000000000000         *UND* _objc_release
+0000000000000000         *UND* _objc_retain
+0000000000000000         *UND* _objc_retainAutoreleasedReturnValue
+0000000000000000         *UND* _objc_storeStrong
+0000000000000000         *UND* _objc_sync_enter
+0000000000000000         *UND* _objc_sync_exit
+0000000000000000         *UND* _strcmp
+0000000000000000         *UND* _usleep
+0000000000000000         *UND* _vm_protect

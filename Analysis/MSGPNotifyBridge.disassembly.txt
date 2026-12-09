@@ -1,0 +1,3851 @@
+/tmp/messenger-inspect/Messenger-Plus-VN/PlugIns/MessengerNotificationServiceExtension.appex/MSGPNotifyBridge.dylib:
+(__TEXT,__text) section
+    4000:	f6 57 bd a9	stp	x22, x21, [sp, #-0x30]!
+    4004:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    4008:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    400c:	fd 83 00 91	add	x29, sp, #0x20
+    4010:	f4 03 00 aa	mov	x20, x0
+    4014:	e0 03 02 aa	mov	x0, x2
+    4018:	5f 0f 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    401c:	f3 03 00 aa	mov	x19, x0
+    4020:	1c 0a 00 94	bl	__Z28msgpShouldLeaveAppGroupAloneP8NSString
+    4024:	00 01 00 34	cbz	w0, 0x4044
+    4028:	e0 03 14 aa	mov	x0, x20
+    402c:	e2 03 13 aa	mov	x2, x19
+    4030:	a4 10 00 94	bl	0x82c0
+    4034:	fd 03 1d aa	mov	x29, x29
+    4038:	5a 0f 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    403c:	f5 03 00 aa	mov	x21, x0
+    4040:	2c 00 00 14	b	0x40f0
+    4044:	33 06 00 94	bl	__Z23getAppGroupPathIfExistsv
+    4048:	fd 03 1d aa	mov	x29, x29
+    404c:	55 0f 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4050:	f4 03 00 aa	mov	x20, x0
+    4054:	20 01 00 b4	cbz	x0, 0x4078
+    4058:	e0 03 14 aa	mov	x0, x20
+    405c:	e2 03 13 aa	mov	x2, x19
+    4060:	68 0f 00 94	bl	0x7e00
+    4064:	fd 03 1d aa	mov	x29, x29
+    4068:	4e 0f 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    406c:	f5 03 00 aa	mov	x21, x0
+    4070:	8d 05 00 94	bl	__Z21prepareGroupContainerP5NSURL
+    4074:	1d 00 00 14	b	0x40e8
+    4078:	20 01 80 52	mov	w0, #0x9
+    407c:	21 00 80 52	mov	w1, #0x1
+    4080:	22 00 80 52	mov	w2, #0x1
+    4084:	e1 0e 00 94	bl	0x7c08 ; symbol stub for: _NSSearchPathForDirectoriesInDomains
+    4088:	fd 03 1d aa	mov	x29, x29
+    408c:	45 0f 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4090:	f4 03 00 aa	mov	x20, x0
+    4094:	6b 10 00 94	bl	0x8240
+    4098:	fd 03 1d aa	mov	x29, x29
+    409c:	41 0f 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    40a0:	f5 03 00 aa	mov	x21, x0
+    40a4:	e2 03 13 aa	mov	x2, x19
+    40a8:	e6 10 00 94	bl	0x8440
+    40ac:	fd 03 1d aa	mov	x29, x29
+    40b0:	3c 0f 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    40b4:	f6 03 00 aa	mov	x22, x0
+    40b8:	e0 03 15 aa	mov	x0, x21
+    40bc:	33 0f 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    40c0:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    40c4:	00 95 41 f9	ldr	x0, [x8, #0x328] ; Objc class ref: bad class ref
+    40c8:	e2 03 16 aa	mov	x2, x22
+    40cc:	15 10 00 94	bl	0x8120
+    40d0:	fd 03 1d aa	mov	x29, x29
+    40d4:	33 0f 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    40d8:	f5 03 00 aa	mov	x21, x0
+    40dc:	72 05 00 94	bl	__Z21prepareGroupContainerP5NSURL
+    40e0:	e0 03 16 aa	mov	x0, x22
+    40e4:	29 0f 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    40e8:	e0 03 14 aa	mov	x0, x20
+    40ec:	27 0f 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    40f0:	e0 03 13 aa	mov	x0, x19
+    40f4:	25 0f 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    40f8:	e0 03 15 aa	mov	x0, x21
+    40fc:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    4100:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    4104:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    4108:	0b 0f 00 14	b	0x7d34 ; symbol stub for: _objc_autoreleaseReturnValue
+    410c:	e1 03 15 aa	mov	x1, x21
+    4110:	f5 03 00 aa	mov	x21, x0
+    4114:	e0 03 01 aa	mov	x0, x1
+    4118:	1c 0f 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    411c:	02 00 00 14	b	0x4124
+    4120:	f5 03 00 aa	mov	x21, x0
+    4124:	e0 03 16 aa	mov	x0, x22
+    4128:	07 00 00 14	b	0x4144
+    412c:	03 00 00 14	b	0x4138
+    4130:	07 00 00 14	b	0x414c
+    4134:	0b 00 00 14	b	0x4160
+    4138:	e1 03 15 aa	mov	x1, x21
+    413c:	f5 03 00 aa	mov	x21, x0
+    4140:	e0 03 01 aa	mov	x0, x1
+    4144:	11 0f 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4148:	02 00 00 14	b	0x4150
+    414c:	f5 03 00 aa	mov	x21, x0
+    4150:	e0 03 14 aa	mov	x0, x20
+    4154:	0d 0f 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4158:	03 00 00 14	b	0x4164
+    415c:	01 00 00 14	b	0x4160
+    4160:	f5 03 00 aa	mov	x21, x0
+    4164:	e0 03 13 aa	mov	x0, x19
+    4168:	08 0f 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    416c:	e0 03 15 aa	mov	x0, x21
+    4170:	b2 0e 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    4174:	f8 5f bc a9	stp	x24, x23, [sp, #-0x40]!
+    4178:	f6 57 01 a9	stp	x22, x21, [sp, #0x10]
+    417c:	f4 4f 02 a9	stp	x20, x19, [sp, #0x20]
+    4180:	fd 7b 03 a9	stp	x29, x30, [sp, #0x30]
+    4184:	fd c3 00 91	add	x29, sp, #0x30
+    4188:	f4 03 03 aa	mov	x20, x3
+    418c:	f5 03 00 aa	mov	x21, x0
+    4190:	e0 03 02 aa	mov	x0, x2
+    4194:	00 0f 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4198:	f3 03 00 aa	mov	x19, x0
+    419c:	e0 03 14 aa	mov	x0, x20
+    41a0:	fd 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    41a4:	f4 03 00 aa	mov	x20, x0
+    41a8:	e0 03 13 aa	mov	x0, x19
+    41ac:	b9 09 00 94	bl	__Z28msgpShouldLeaveAppGroupAloneP8NSString
+    41b0:	20 01 00 34	cbz	w0, 0x41d4
+    41b4:	e0 03 15 aa	mov	x0, x21
+    41b8:	e2 03 13 aa	mov	x2, x19
+    41bc:	e3 03 14 aa	mov	x3, x20
+    41c0:	15 00 80 d2	mov	x21, #0x0
+    41c4:	0f 10 00 94	bl	0x8200
+    41c8:	f3 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    41cc:	f5 03 00 aa	mov	x21, x0
+    41d0:	30 00 00 14	b	0x4290
+    41d4:	cf 05 00 94	bl	__Z23getAppGroupPathIfExistsv
+    41d8:	fd 03 1d aa	mov	x29, x29
+    41dc:	f1 0e 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    41e0:	f6 03 00 aa	mov	x22, x0
+    41e4:	c0 02 00 b4	cbz	x0, 0x423c
+    41e8:	42 00 00 90	adrp	x2, 8 ; 0xc000
+    41ec:	42 e0 10 91	add	x2, x2, #0x438
+    41f0:	e0 03 13 aa	mov	x0, x19
+    41f4:	e3 0f 00 94	bl	0x8180
+    41f8:	e0 02 00 36	tbz	w0, #0x0, 0x4254
+    41fc:	e0 03 16 aa	mov	x0, x22
+    4200:	e2 03 13 aa	mov	x2, x19
+    4204:	ff 0e 00 94	bl	0x7e00
+    4208:	fd 03 1d aa	mov	x29, x29
+    420c:	e5 0e 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4210:	f7 03 00 aa	mov	x23, x0
+    4214:	c0 02 00 b4	cbz	x0, 0x426c
+    4218:	e0 03 17 aa	mov	x0, x23
+    421c:	80 05 00 94	bl	__Z24prepareDefaultsContainerP5NSURL
+    4220:	00 05 00 36	tbz	w0, #0x0, 0x42c0
+    4224:	e0 03 15 aa	mov	x0, x21
+    4228:	e2 03 13 aa	mov	x2, x19
+    422c:	e3 03 17 aa	mov	x3, x23
+    4230:	15 00 80 d2	mov	x21, #0x0
+    4234:	f3 0f 00 94	bl	0x8200
+    4238:	27 00 00 14	b	0x42d4
+    423c:	e0 03 15 aa	mov	x0, x21
+    4240:	e2 03 13 aa	mov	x2, x19
+    4244:	e3 03 14 aa	mov	x3, x20
+    4248:	15 00 80 d2	mov	x21, #0x0
+    424c:	ed 0f 00 94	bl	0x8200
+    4250:	0c 00 00 14	b	0x4280
+    4254:	e0 03 15 aa	mov	x0, x21
+    4258:	e2 03 13 aa	mov	x2, x19
+    425c:	e3 03 14 aa	mov	x3, x20
+    4260:	15 00 80 d2	mov	x21, #0x0
+    4264:	e7 0f 00 94	bl	0x8200
+    4268:	06 00 00 14	b	0x4280
+    426c:	e0 03 15 aa	mov	x0, x21
+    4270:	e2 03 13 aa	mov	x2, x19
+    4274:	e3 03 14 aa	mov	x3, x20
+    4278:	15 00 80 d2	mov	x21, #0x0
+    427c:	e1 0f 00 94	bl	0x8200
+    4280:	c5 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4284:	f5 03 00 aa	mov	x21, x0
+    4288:	e0 03 16 aa	mov	x0, x22
+    428c:	bf 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4290:	e0 03 14 aa	mov	x0, x20
+    4294:	bd 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4298:	e0 03 13 aa	mov	x0, x19
+    429c:	bb 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    42a0:	e0 03 15 aa	mov	x0, x21
+    42a4:	b9 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    42a8:	e0 03 15 aa	mov	x0, x21
+    42ac:	fd 7b 43 a9	ldp	x29, x30, [sp, #0x30]
+    42b0:	f4 4f 42 a9	ldp	x20, x19, [sp, #0x20]
+    42b4:	f6 57 41 a9	ldp	x22, x21, [sp, #0x10]
+    42b8:	f8 5f c4 a8	ldp	x24, x23, [sp], #0x40
+    42bc:	c0 03 5f d6	ret
+    42c0:	e0 03 15 aa	mov	x0, x21
+    42c4:	e2 03 13 aa	mov	x2, x19
+    42c8:	e3 03 14 aa	mov	x3, x20
+    42cc:	15 00 80 d2	mov	x21, #0x0
+    42d0:	cc 0f 00 94	bl	0x8200
+    42d4:	b0 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    42d8:	f5 03 00 aa	mov	x21, x0
+    42dc:	e0 03 17 aa	mov	x0, x23
+    42e0:	aa 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    42e4:	e9 ff ff 17	b	0x4288
+    42e8:	06 00 00 14	b	0x4300
+    42ec:	f8 03 00 aa	mov	x24, x0
+    42f0:	e0 03 17 aa	mov	x0, x23
+    42f4:	a5 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    42f8:	03 00 00 14	b	0x4304
+    42fc:	05 00 00 14	b	0x4310
+    4300:	f8 03 00 aa	mov	x24, x0
+    4304:	e0 03 16 aa	mov	x0, x22
+    4308:	a0 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    430c:	02 00 00 14	b	0x4314
+    4310:	f8 03 00 aa	mov	x24, x0
+    4314:	e0 03 14 aa	mov	x0, x20
+    4318:	9c 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    431c:	e0 03 13 aa	mov	x0, x19
+    4320:	9a 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4324:	e0 03 15 aa	mov	x0, x21
+    4328:	98 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    432c:	e0 03 18 aa	mov	x0, x24
+    4330:	42 0e 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    4334:	f8 5f bc a9	stp	x24, x23, [sp, #-0x40]!
+    4338:	f6 57 01 a9	stp	x22, x21, [sp, #0x10]
+    433c:	f4 4f 02 a9	stp	x20, x19, [sp, #0x20]
+    4340:	fd 7b 03 a9	stp	x29, x30, [sp, #0x30]
+    4344:	fd c3 00 91	add	x29, sp, #0x30
+    4348:	f4 03 03 aa	mov	x20, x3
+    434c:	f6 03 00 aa	mov	x22, x0
+    4350:	e0 03 02 aa	mov	x0, x2
+    4354:	90 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4358:	f3 03 00 aa	mov	x19, x0
+    435c:	e0 03 14 aa	mov	x0, x20
+    4360:	8d 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4364:	f4 03 00 aa	mov	x20, x0
+    4368:	e0 03 16 aa	mov	x0, x22
+    436c:	e2 03 13 aa	mov	x2, x19
+    4370:	e3 03 14 aa	mov	x3, x20
+    4374:	cb 0f 00 94	bl	0x82a0
+    4378:	e0 03 13 aa	mov	x0, x19
+    437c:	01 0f 00 94	bl	0x7f80
+    4380:	fd 03 1d aa	mov	x29, x29
+    4384:	87 0e 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4388:	f5 03 00 aa	mov	x21, x0
+    438c:	e0 03 13 aa	mov	x0, x19
+    4390:	8c 0f 00 94	bl	0x81c0
+    4394:	fd 03 1d aa	mov	x29, x29
+    4398:	82 0e 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    439c:	f7 03 00 aa	mov	x23, x0
+    43a0:	e0 03 16 aa	mov	x0, x22
+    43a4:	e1 03 15 aa	mov	x1, x21
+    43a8:	e2 03 17 aa	mov	x2, x23
+    43ac:	03 00 80 d2	mov	x3, #0x0
+    43b0:	7d 02 00 94	bl	_MSGPNotificationCollapse
+    43b4:	e0 03 17 aa	mov	x0, x23
+    43b8:	74 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    43bc:	e0 03 15 aa	mov	x0, x21
+    43c0:	72 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    43c4:	e0 03 14 aa	mov	x0, x20
+    43c8:	70 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    43cc:	e0 03 13 aa	mov	x0, x19
+    43d0:	fd 7b 43 a9	ldp	x29, x30, [sp, #0x30]
+    43d4:	f4 4f 42 a9	ldp	x20, x19, [sp, #0x20]
+    43d8:	f6 57 41 a9	ldp	x22, x21, [sp, #0x10]
+    43dc:	f8 5f c4 a8	ldp	x24, x23, [sp], #0x40
+    43e0:	6a 0e 00 14	b	0x7d88 ; symbol stub for: _objc_release
+    43e4:	f6 03 00 aa	mov	x22, x0
+    43e8:	e0 03 17 aa	mov	x0, x23
+    43ec:	67 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    43f0:	02 00 00 14	b	0x43f8
+    43f4:	f6 03 00 aa	mov	x22, x0
+    43f8:	e0 03 15 aa	mov	x0, x21
+    43fc:	63 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4400:	02 00 00 14	b	0x4408
+    4404:	f6 03 00 aa	mov	x22, x0
+    4408:	e0 03 14 aa	mov	x0, x20
+    440c:	5f 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4410:	e0 03 13 aa	mov	x0, x19
+    4414:	5d 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4418:	e0 03 16 aa	mov	x0, x22
+    441c:	07 0e 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    4420:	ff 43 02 d1	sub	sp, sp, #0x90
+    4424:	fa 67 04 a9	stp	x26, x25, [sp, #0x40]
+    4428:	f8 5f 05 a9	stp	x24, x23, [sp, #0x50]
+    442c:	f6 57 06 a9	stp	x22, x21, [sp, #0x60]
+    4430:	f4 4f 07 a9	stp	x20, x19, [sp, #0x70]
+    4434:	fd 7b 08 a9	stp	x29, x30, [sp, #0x80]
+    4438:	fd 03 02 91	add	x29, sp, #0x80
+    443c:	f4 03 03 aa	mov	x20, x3
+    4440:	f6 03 00 aa	mov	x22, x0
+    4444:	e0 03 02 aa	mov	x0, x2
+    4448:	53 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    444c:	f3 03 00 aa	mov	x19, x0
+    4450:	e0 03 14 aa	mov	x0, x20
+    4454:	50 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4458:	f4 03 00 aa	mov	x20, x0
+    445c:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4460:	00 99 41 f9	ldr	x0, [x8, #0x330] ; Objc class ref: bad class ref
+    4464:	ef 0e 00 94	bl	0x8020
+    4468:	fd 03 1d aa	mov	x29, x29
+    446c:	4d 0e 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4470:	f5 03 00 aa	mov	x21, x0
+    4474:	e0 03 13 aa	mov	x0, x19
+    4478:	52 0f 00 94	bl	0x81c0
+    447c:	fd 03 1d aa	mov	x29, x29
+    4480:	48 0e 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4484:	f8 03 00 aa	mov	x24, x0
+    4488:	48 00 00 90	adrp	x8, 8 ; 0xc000
+    448c:	08 bd 40 f9	ldr	x8, [x8, #0x178] ; literal pool symbol address: __NSConcreteStackBlock
+    4490:	e8 03 00 f9	str	x8, [sp]
+    4494:	28 00 00 90	adrp	x8, 4 ; 0x8000
+    4498:	00 11 46 fd	ldr	d0, [x8, #0xc20]
+    449c:	e0 07 00 fd	str	d0, [sp, #0x8]
+    44a0:	08 00 00 90	adrp	x8, 0 ; 0x4000
+    44a4:	08 e1 16 91	add	x8, x8, #0x5b8
+    44a8:	49 00 00 90	adrp	x9, 8 ; 0xc000
+    44ac:	29 21 09 91	add	x9, x9, #0x248
+    44b0:	e8 27 01 a9	stp	x8, x9, [sp, #0x10]
+    44b4:	e0 03 14 aa	mov	x0, x20
+    44b8:	37 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    44bc:	f7 03 00 aa	mov	x23, x0
+    44c0:	e0 1f 00 f9	str	x0, [sp, #0x38]
+    44c4:	e0 03 13 aa	mov	x0, x19
+    44c8:	33 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    44cc:	f9 03 00 aa	mov	x25, x0
+    44d0:	e0 13 00 f9	str	x0, [sp, #0x20]
+    44d4:	e0 03 15 aa	mov	x0, x21
+    44d8:	2f 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    44dc:	fa 03 00 aa	mov	x26, x0
+    44e0:	e0 e3 02 a9	stp	x0, x24, [sp, #0x28]
+    44e4:	e0 03 18 aa	mov	x0, x24
+    44e8:	2b 0e 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    44ec:	f8 03 00 aa	mov	x24, x0
+    44f0:	e3 03 00 91	mov	x3, sp
+    44f4:	e0 03 16 aa	mov	x0, x22
+    44f8:	e2 03 19 aa	mov	x2, x25
+    44fc:	79 0f 00 94	bl	0x82e0
+    4500:	e0 1b 40 f9	ldr	x0, [sp, #0x30]
+    4504:	21 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4508:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    450c:	1f 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4510:	e0 13 40 f9	ldr	x0, [sp, #0x20]
+    4514:	1d 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4518:	e0 1f 40 f9	ldr	x0, [sp, #0x38]
+    451c:	1b 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4520:	e0 03 18 aa	mov	x0, x24
+    4524:	19 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4528:	e0 03 1a aa	mov	x0, x26
+    452c:	17 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4530:	e0 03 17 aa	mov	x0, x23
+    4534:	15 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4538:	e0 03 19 aa	mov	x0, x25
+    453c:	13 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4540:	fd 7b 48 a9	ldp	x29, x30, [sp, #0x80]
+    4544:	f4 4f 47 a9	ldp	x20, x19, [sp, #0x70]
+    4548:	f6 57 46 a9	ldp	x22, x21, [sp, #0x60]
+    454c:	f8 5f 45 a9	ldp	x24, x23, [sp, #0x50]
+    4550:	fa 67 44 a9	ldp	x26, x25, [sp, #0x40]
+    4554:	ff 43 02 91	add	sp, sp, #0x90
+    4558:	c0 03 5f d6	ret
+    455c:	f6 03 00 aa	mov	x22, x0
+    4560:	e0 1b 40 f9	ldr	x0, [sp, #0x30]
+    4564:	09 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4568:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    456c:	07 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4570:	e0 13 40 f9	ldr	x0, [sp, #0x20]
+    4574:	05 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4578:	e0 1f 40 f9	ldr	x0, [sp, #0x38]
+    457c:	03 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4580:	e0 03 18 aa	mov	x0, x24
+    4584:	01 0e 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4588:	02 00 00 14	b	0x4590
+    458c:	f6 03 00 aa	mov	x22, x0
+    4590:	e0 03 15 aa	mov	x0, x21
+    4594:	fd 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4598:	02 00 00 14	b	0x45a0
+    459c:	f6 03 00 aa	mov	x22, x0
+    45a0:	e0 03 14 aa	mov	x0, x20
+    45a4:	f9 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    45a8:	e0 03 13 aa	mov	x0, x19
+    45ac:	f7 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    45b0:	e0 03 16 aa	mov	x0, x22
+    45b4:	a1 0d 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    45b8:	ff 03 06 d1	sub	sp, sp, #0x180
+    45bc:	e9 23 11 6d	stp	d9, d8, [sp, #0x110]
+    45c0:	fc 6f 12 a9	stp	x28, x27, [sp, #0x120]
+    45c4:	fa 67 13 a9	stp	x26, x25, [sp, #0x130]
+    45c8:	f8 5f 14 a9	stp	x24, x23, [sp, #0x140]
+    45cc:	f6 57 15 a9	stp	x22, x21, [sp, #0x150]
+    45d0:	f4 4f 16 a9	stp	x20, x19, [sp, #0x160]
+    45d4:	fd 7b 17 a9	stp	x29, x30, [sp, #0x170]
+    45d8:	fd c3 05 91	add	x29, sp, #0x170
+    45dc:	f4 03 00 aa	mov	x20, x0
+    45e0:	48 00 00 90	adrp	x8, 8 ; 0xc000
+    45e4:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    45e8:	08 01 40 f9	ldr	x8, [x8]
+    45ec:	a8 03 19 f8	stur	x8, [x29, #-0x70]
+    45f0:	e0 03 01 aa	mov	x0, x1
+    45f4:	e8 0d 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    45f8:	f3 03 00 aa	mov	x19, x0
+    45fc:	b1 0f 00 94	bl	0x84c0
+    4600:	fd 03 1d aa	mov	x29, x29
+    4604:	e7 0d 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4608:	f5 03 00 aa	mov	x21, x0
+    460c:	15 0f 00 94	bl	0x8260
+    4610:	40 01 00 b5	cbnz	x0, 0x4638
+    4614:	e0 03 13 aa	mov	x0, x19
+    4618:	9a 0f 00 94	bl	0x8480
+    461c:	fd 03 1d aa	mov	x29, x29
+    4620:	e0 0d 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4624:	f6 03 00 aa	mov	x22, x0
+    4628:	0e 0f 00 94	bl	0x8260
+    462c:	40 03 00 b4	cbz	x0, 0x4694
+    4630:	e0 03 16 aa	mov	x0, x22
+    4634:	d5 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4638:	e0 03 15 aa	mov	x0, x21
+    463c:	d3 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4640:	80 1e 40 f9	ldr	x0, [x20, #0x38]
+    4644:	08 08 40 f9	ldr	x8, [x0, #0x10]
+    4648:	e1 03 13 aa	mov	x1, x19
+    464c:	00 01 3f d6	blr	x8
+    4650:	e0 03 13 aa	mov	x0, x19
+    4654:	cd 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4658:	a8 03 59 f8	ldur	x8, [x29, #-0x70]
+    465c:	49 00 00 90	adrp	x9, 8 ; 0xc000
+    4660:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    4664:	29 01 40 f9	ldr	x9, [x9]
+    4668:	3f 01 08 eb	cmp	x9, x8
+    466c:	e1 0e 00 54	b.ne	0x4848
+    4670:	fd 7b 57 a9	ldp	x29, x30, [sp, #0x170]
+    4674:	f4 4f 56 a9	ldp	x20, x19, [sp, #0x160]
+    4678:	f6 57 55 a9	ldp	x22, x21, [sp, #0x150]
+    467c:	f8 5f 54 a9	ldp	x24, x23, [sp, #0x140]
+    4680:	fa 67 53 a9	ldp	x26, x25, [sp, #0x130]
+    4684:	fc 6f 52 a9	ldp	x28, x27, [sp, #0x120]
+    4688:	e9 23 51 6d	ldp	d9, d8, [sp, #0x110]
+    468c:	ff 03 06 91	add	sp, sp, #0x180
+    4690:	c0 03 5f d6	ret
+    4694:	e0 03 13 aa	mov	x0, x19
+    4698:	02 0e 00 94	bl	0x7ea0
+    469c:	fd 03 1d aa	mov	x29, x29
+    46a0:	c0 0d 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    46a4:	f7 03 00 aa	mov	x23, x0
+    46a8:	ee 0e 00 94	bl	0x8260
+    46ac:	f8 03 00 aa	mov	x24, x0
+    46b0:	e0 03 17 aa	mov	x0, x23
+    46b4:	b5 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    46b8:	e0 03 16 aa	mov	x0, x22
+    46bc:	b3 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    46c0:	e0 03 15 aa	mov	x0, x21
+    46c4:	b1 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    46c8:	d8 fb ff b5	cbnz	x24, 0x4640
+    46cc:	80 12 40 f9	ldr	x0, [x20, #0x20]
+    46d0:	f3 03 00 f9	str	x19, [sp]
+    46d4:	2b 0e 00 94	bl	0x7f80
+    46d8:	fd 03 1d aa	mov	x29, x29
+    46dc:	b1 0d 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    46e0:	f6 03 00 aa	mov	x22, x0
+    46e4:	0f 0f 00 94	bl	0x8320
+    46e8:	f5 03 00 aa	mov	x21, x0
+    46ec:	e0 03 16 aa	mov	x0, x22
+    46f0:	a6 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    46f4:	e0 03 15 aa	mov	x0, x21
+    46f8:	02 00 80 d2	mov	x2, #0x0
+    46fc:	f5 07 00 f9	str	x21, [sp, #0x8]
+    4700:	40 0f 00 94	bl	0x8400
+    4704:	e0 03 15 aa	mov	x0, x21
+    4708:	02 00 80 d2	mov	x2, #0x0
+    470c:	2d 0f 00 94	bl	0x83c0
+    4710:	80 1e 40 f9	ldr	x0, [x20, #0x38]
+    4714:	08 08 40 f9	ldr	x8, [x0, #0x10]
+    4718:	e1 03 15 aa	mov	x1, x21
+    471c:	00 01 3f d6	blr	x8
+    4720:	00 e4 00 4f	movi.16b	v0, #0x0
+    4724:	e0 03 03 ad	stp	q0, q0, [sp, #0x60]
+    4728:	e0 03 02 ad	stp	q0, q0, [sp, #0x40]
+    472c:	40 00 00 90	adrp	x0, 8 ; 0xc000
+    4730:	00 c0 1b 91	add	x0, x0, #0x6f0
+    4734:	e2 03 01 91	add	x2, sp, #0x40
+    4738:	e3 03 02 91	add	x3, sp, #0x80
+    473c:	04 02 80 52	mov	w4, #0x10
+    4740:	28 0e 00 94	bl	0x7fe0
+    4744:	f6 03 00 aa	mov	x22, x0
+    4748:	80 07 00 b4	cbz	x0, 0x4838
+    474c:	e8 2b 40 f9	ldr	x8, [sp, #0x50]
+    4750:	1a 01 40 f9	ldr	x26, [x8]
+    4754:	28 00 00 90	adrp	x8, 4 ; 0x8000
+    4758:	5b 00 00 90	adrp	x27, 8 ; 0xc000
+    475c:	7b bf 40 f9	ldr	x27, [x27, #0x178] ; literal pool symbol address: __NSConcreteStackBlock
+    4760:	08 15 46 fd	ldr	d8, [x8, #0xc28]
+    4764:	28 00 00 90	adrp	x8, 4 ; 0x8000
+    4768:	1c 00 00 90	adrp	x28, 0 ; 0x4000
+    476c:	9c 53 23 91	add	x28, x28, #0x8d4
+    4770:	55 00 00 90	adrp	x21, 8 ; 0xc000
+    4774:	b5 62 08 91	add	x21, x21, #0x218
+    4778:	09 11 46 fd	ldr	d9, [x8, #0xc20]
+    477c:	f3 43 00 91	add	x19, sp, #0x10
+    4780:	57 00 00 90	adrp	x23, 8 ; 0xc000
+    4784:	f7 ce 40 f9	ldr	x23, [x23, #0x198] ; literal pool symbol address: __dispatch_main_q
+    4788:	18 00 80 d2	mov	x24, #0x0
+    478c:	e8 2b 40 f9	ldr	x8, [sp, #0x50]
+    4790:	08 01 40 f9	ldr	x8, [x8]
+    4794:	1f 01 1a eb	cmp	x8, x26
+    4798:	80 00 00 54	b.eq	0x47a8
+    479c:	40 00 00 90	adrp	x0, 8 ; 0xc000
+    47a0:	00 c0 1b 91	add	x0, x0, #0x6f0
+    47a4:	67 0d 00 94	bl	0x7d40 ; symbol stub for: _objc_enumerationMutation
+    47a8:	e8 27 40 f9	ldr	x8, [sp, #0x48]
+    47ac:	00 79 78 f8	ldr	x0, [x8, x24, lsl #3]
+    47b0:	44 0e 00 94	bl	0x80c0
+    47b4:	00 08 68 1e	fmul	d0, d0, d8
+    47b8:	01 00 78 9e	fcvtzs	x1, d0
+    47bc:	00 00 80 d2	mov	x0, #0x0
+    47c0:	3c 0d 00 94	bl	0x7cb0 ; symbol stub for: _dispatch_time
+    47c4:	f9 03 00 aa	mov	x25, x0
+    47c8:	fb 0b 00 f9	str	x27, [sp, #0x10]
+    47cc:	e9 0f 00 fd	str	d9, [sp, #0x18]
+    47d0:	fc 57 02 a9	stp	x28, x21, [sp, #0x20]
+    47d4:	80 16 40 f9	ldr	x0, [x20, #0x28]
+    47d8:	6f 0d 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    47dc:	e0 1b 00 f9	str	x0, [sp, #0x30]
+    47e0:	80 1a 40 f9	ldr	x0, [x20, #0x30]
+    47e4:	6c 0d 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    47e8:	e0 1f 00 f9	str	x0, [sp, #0x38]
+    47ec:	e2 43 00 91	add	x2, sp, #0x10
+    47f0:	e0 03 19 aa	mov	x0, x25
+    47f4:	e1 03 17 aa	mov	x1, x23
+    47f8:	28 0d 00 94	bl	0x7c98 ; symbol stub for: _dispatch_after
+    47fc:	e0 1f 40 f9	ldr	x0, [sp, #0x38]
+    4800:	62 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4804:	60 02 42 f8	ldur	x0, [x19, #0x20]
+    4808:	60 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    480c:	18 07 00 91	add	x24, x24, #0x1
+    4810:	df 02 18 eb	cmp	x22, x24
+    4814:	c1 fb ff 54	b.ne	0x478c
+    4818:	e2 03 01 91	add	x2, sp, #0x40
+    481c:	e3 03 02 91	add	x3, sp, #0x80
+    4820:	40 00 00 90	adrp	x0, 8 ; 0xc000
+    4824:	00 c0 1b 91	add	x0, x0, #0x6f0
+    4828:	04 02 80 52	mov	w4, #0x10
+    482c:	ed 0d 00 94	bl	0x7fe0
+    4830:	f6 03 00 aa	mov	x22, x0
+    4834:	a0 fa ff b5	cbnz	x0, 0x4788
+    4838:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    483c:	53 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4840:	f3 03 40 f9	ldr	x19, [sp]
+    4844:	83 ff ff 17	b	0x4650
+    4848:	ff 0c 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    484c:	19 00 00 14	b	0x48b0
+    4850:	f4 03 00 aa	mov	x20, x0
+    4854:	e0 03 16 aa	mov	x0, x22
+    4858:	11 00 00 14	b	0x489c
+    485c:	13 00 00 14	b	0x48a8
+    4860:	f3 03 00 f9	str	x19, [sp]
+    4864:	f4 03 00 aa	mov	x20, x0
+    4868:	e0 03 17 aa	mov	x0, x23
+    486c:	47 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4870:	04 00 00 14	b	0x4880
+    4874:	0f 00 00 14	b	0x48b0
+    4878:	f3 03 00 f9	str	x19, [sp]
+    487c:	f4 03 00 aa	mov	x20, x0
+    4880:	e0 03 16 aa	mov	x0, x22
+    4884:	41 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4888:	04 00 00 14	b	0x4898
+    488c:	09 00 00 14	b	0x48b0
+    4890:	f3 03 00 f9	str	x19, [sp]
+    4894:	f4 03 00 aa	mov	x20, x0
+    4898:	e0 03 15 aa	mov	x0, x21
+    489c:	3b 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    48a0:	07 00 00 14	b	0x48bc
+    48a4:	f3 03 00 f9	str	x19, [sp]
+    48a8:	f4 03 00 aa	mov	x20, x0
+    48ac:	04 00 00 14	b	0x48bc
+    48b0:	f4 03 00 aa	mov	x20, x0
+    48b4:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    48b8:	34 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    48bc:	e0 03 40 f9	ldr	x0, [sp]
+    48c0:	32 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    48c4:	02 00 00 14	b	0x48cc
+    48c8:	f4 03 00 aa	mov	x20, x0
+    48cc:	e0 03 14 aa	mov	x0, x20
+    48d0:	da 0c 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    48d4:	ff c3 00 d1	sub	sp, sp, #0x30
+    48d8:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    48dc:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    48e0:	fd 83 00 91	add	x29, sp, #0x20
+    48e4:	48 00 00 90	adrp	x8, 8 ; 0xc000
+    48e8:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    48ec:	08 01 40 f9	ldr	x8, [x8]
+    48f0:	e8 07 00 f9	str	x8, [sp, #0x8]
+    48f4:	13 20 42 a9	ldp	x19, x8, [x0, #0x20]
+    48f8:	e8 03 00 f9	str	x8, [sp]
+    48fc:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4900:	00 9d 41 f9	ldr	x0, [x8, #0x338] ; Objc class ref: bad class ref
+    4904:	e2 03 00 91	mov	x2, sp
+    4908:	23 00 80 52	mov	w3, #0x1
+    490c:	5d 0d 00 94	bl	0x7e80
+    4910:	fd 03 1d aa	mov	x29, x29
+    4914:	23 0d 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4918:	f4 03 00 aa	mov	x20, x0
+    491c:	e0 03 13 aa	mov	x0, x19
+    4920:	e2 03 14 aa	mov	x2, x20
+    4924:	97 0e 00 94	bl	0x8380
+    4928:	e0 03 14 aa	mov	x0, x20
+    492c:	17 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4930:	e8 07 40 f9	ldr	x8, [sp, #0x8]
+    4934:	49 00 00 90	adrp	x9, 8 ; 0xc000
+    4938:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    493c:	29 01 40 f9	ldr	x9, [x9]
+    4940:	3f 01 08 eb	cmp	x9, x8
+    4944:	a1 00 00 54	b.ne	0x4958
+    4948:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    494c:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    4950:	ff c3 00 91	add	sp, sp, #0x30
+    4954:	c0 03 5f d6	ret
+    4958:	bb 0c 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    495c:	f3 03 00 aa	mov	x19, x0
+    4960:	e0 03 14 aa	mov	x0, x20
+    4964:	09 0d 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4968:	02 00 00 14	b	0x4970
+    496c:	f3 03 00 aa	mov	x19, x0
+    4970:	e0 03 13 aa	mov	x0, x19
+    4974:	b1 0c 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    4978:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    497c:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    4980:	fd 43 00 91	add	x29, sp, #0x10
+    4984:	f3 03 01 aa	mov	x19, x1
+    4988:	20 10 40 f9	ldr	x0, [x1, #0x20]
+    498c:	02 0d 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4990:	60 16 40 f9	ldr	x0, [x19, #0x28]
+    4994:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    4998:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    499c:	fe 0c 00 14	b	0x7d94 ; symbol stub for: _objc_retain
+    49a0:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    49a4:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    49a8:	fd 43 00 91	add	x29, sp, #0x10
+    49ac:	f3 03 00 aa	mov	x19, x0
+    49b0:	00 14 40 f9	ldr	x0, [x0, #0x28]
+    49b4:	f5 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    49b8:	60 12 40 f9	ldr	x0, [x19, #0x20]
+    49bc:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    49c0:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    49c4:	f1 0c 00 14	b	0x7d88 ; symbol stub for: _objc_release
+    49c8:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    49cc:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    49d0:	fd 43 00 91	add	x29, sp, #0x10
+    49d4:	f3 03 01 aa	mov	x19, x1
+    49d8:	f4 03 00 aa	mov	x20, x0
+    49dc:	20 10 40 f9	ldr	x0, [x1, #0x20]
+    49e0:	ed 0c 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    49e4:	60 16 40 f9	ldr	x0, [x19, #0x28]
+    49e8:	eb 0c 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    49ec:	60 1a 40 f9	ldr	x0, [x19, #0x30]
+    49f0:	e9 0c 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    49f4:	61 1e 40 f9	ldr	x1, [x19, #0x38]
+    49f8:	80 e2 00 91	add	x0, x20, #0x38
+    49fc:	e2 00 80 52	mov	w2, #0x7
+    4a00:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    4a04:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    4a08:	89 0c 00 14	b	0x7c2c ; symbol stub for: __Block_object_assign
+    4a0c:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    4a10:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    4a14:	fd 43 00 91	add	x29, sp, #0x10
+    4a18:	f3 03 00 aa	mov	x19, x0
+    4a1c:	00 1c 40 f9	ldr	x0, [x0, #0x38]
+    4a20:	da 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4a24:	60 1a 40 f9	ldr	x0, [x19, #0x30]
+    4a28:	d8 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4a2c:	60 16 40 f9	ldr	x0, [x19, #0x28]
+    4a30:	d6 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4a34:	60 12 40 f9	ldr	x0, [x19, #0x20]
+    4a38:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    4a3c:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    4a40:	d2 0c 00 14	b	0x7d88 ; symbol stub for: _objc_release
+    4a44:	2f 0e 00 14	b	0x8300
+    4a48:	ff 03 02 d1	sub	sp, sp, #0x80
+    4a4c:	fc 6f 02 a9	stp	x28, x27, [sp, #0x20]
+    4a50:	fa 67 03 a9	stp	x26, x25, [sp, #0x30]
+    4a54:	f8 5f 04 a9	stp	x24, x23, [sp, #0x40]
+    4a58:	f6 57 05 a9	stp	x22, x21, [sp, #0x50]
+    4a5c:	f4 4f 06 a9	stp	x20, x19, [sp, #0x60]
+    4a60:	fd 7b 07 a9	stp	x29, x30, [sp, #0x70]
+    4a64:	fd c3 01 91	add	x29, sp, #0x70
+    4a68:	b0 0c 00 94	bl	0x7d28 ; symbol stub for: _objc_autoreleasePoolPush
+    4a6c:	f3 03 00 aa	mov	x19, x0
+    4a70:	20 00 00 b0	adrp	x0, 5 ; 0x9000
+    4a74:	00 14 08 91	add	x0, x0, #0x205 ; literal pool for: "MSGPNotifyBridgeInstalled"
+    4a78:	c3 02 00 94	bl	__Z20msgpClaimProcessOncePKc
+    4a7c:	40 10 00 34	cbz	w0, 0x4c84
+    4a80:	d5 02 00 94	bl	__Z25msgpIsAppExtensionProcessv
+    4a84:	00 10 00 34	cbz	w0, 0x4c84
+    4a88:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4a8c:	00 a1 41 f9	ldr	x0, [x8, #0x340] ; Objc class ref: bad class ref
+    4a90:	b2 0c 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    4a94:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4a98:	01 cd 40 f9	ldr	x1, [x8, #0x198]
+    4a9c:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4aa0:	02 41 41 f9	ldr	x2, [x8, #0x280]
+    4aa4:	92 00 00 94	bl	0x4cec
+    4aa8:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4aac:	00 a5 41 f9	ldr	x0, [x8, #0x348] ; Objc class ref: bad class ref
+    4ab0:	aa 0c 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    4ab4:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4ab8:	01 85 41 f9	ldr	x1, [x8, #0x308]
+    4abc:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4ac0:	02 29 41 f9	ldr	x2, [x8, #0x250]
+    4ac4:	8a 00 00 94	bl	0x4cec
+    4ac8:	95 02 80 52	mov	w21, #0x14
+    4acc:	91 03 00 94	bl	__Z23getAppGroupPathIfExistsv
+    4ad0:	fd 03 1d aa	mov	x29, x29
+    4ad4:	b3 0c 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4ad8:	f4 03 00 aa	mov	x20, x0
+    4adc:	ab 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4ae0:	b4 00 00 b5	cbnz	x20, 0x4af4
+    4ae4:	00 35 8c 52	mov	w0, #0x61a8
+    4ae8:	bd 0c 00 94	bl	0x7ddc ; symbol stub for: _usleep
+    4aec:	b5 06 00 71	subs	w21, w21, #0x1
+    4af0:	e1 fe ff 54	b.ne	0x4acc
+    4af4:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4af8:	00 99 41 f9	ldr	x0, [x8, #0x330] ; Objc class ref: bad class ref
+    4afc:	97 0c 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    4b00:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4b04:	01 89 41 f9	ldr	x1, [x8, #0x310]
+    4b08:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4b0c:	02 3d 41 f9	ldr	x2, [x8, #0x278]
+    4b10:	77 00 00 94	bl	0x4cec
+    4b14:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4b18:	00 a9 41 f9	ldr	x0, [x8, #0x350] ; Objc class ref: bad class ref
+    4b1c:	d9 0d 00 94	bl	0x8280
+    4b20:	fd 03 1d aa	mov	x29, x29
+    4b24:	9f 0c 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4b28:	f5 03 00 aa	mov	x21, x0
+    4b2c:	ad 0d 00 94	bl	0x81e0
+    4b30:	fd 03 1d aa	mov	x29, x29
+    4b34:	9b 0c 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4b38:	f6 03 00 aa	mov	x22, x0
+    4b3c:	42 00 00 90	adrp	x2, 8 ; 0xc000
+    4b40:	42 60 11 91	add	x2, x2, #0x458
+    4b44:	ff 0d 00 94	bl	0x8340
+    4b48:	fd 03 1d aa	mov	x29, x29
+    4b4c:	95 0c 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4b50:	f4 03 00 aa	mov	x20, x0
+    4b54:	e0 03 16 aa	mov	x0, x22
+    4b58:	8c 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4b5c:	e0 03 15 aa	mov	x0, x21
+    4b60:	8a 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4b64:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4b68:	00 ad 41 f9	ldr	x0, [x8, #0x358] ; Objc class ref: bad class ref
+    4b6c:	7b 0c 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    4b70:	e1 03 00 aa	mov	x1, x0
+    4b74:	e0 03 14 aa	mov	x0, x20
+    4b78:	7b 0c 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    4b7c:	20 01 00 36	tbz	w0, #0x0, 0x4ba0
+    4b80:	42 00 00 90	adrp	x2, 8 ; 0xc000
+    4b84:	42 e0 11 91	add	x2, x2, #0x478
+    4b88:	e0 03 14 aa	mov	x0, x20
+    4b8c:	ed 0d 00 94	bl	0x8340
+    4b90:	fd 03 1d aa	mov	x29, x29
+    4b94:	83 0c 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4b98:	f5 03 00 aa	mov	x21, x0
+    4b9c:	02 00 00 14	b	0x4ba4
+    4ba0:	15 00 80 d2	mov	x21, #0x0
+    4ba4:	e0 03 15 aa	mov	x0, x21
+    4ba8:	ae 0d 00 94	bl	0x8260
+    4bac:	a0 00 00 b4	cbz	x0, 0x4bc0
+    4bb0:	e0 03 15 aa	mov	x0, x21
+    4bb4:	12 0c 00 94	bl	0x7bfc ; symbol stub for: _NSClassFromString
+    4bb8:	f6 03 00 aa	mov	x22, x0
+    4bbc:	c0 00 00 b5	cbnz	x0, 0x4bd4
+    4bc0:	20 00 00 b0	adrp	x0, 5 ; 0x9000
+    4bc4:	00 14 09 91	add	x0, x0, #0x245 ; literal pool for: "FBNotificationService"
+    4bc8:	61 0c 00 94	bl	0x7d4c ; symbol stub for: _objc_getClass
+    4bcc:	f6 03 00 aa	mov	x22, x0
+    4bd0:	20 05 00 b4	cbz	x0, 0x4c74
+    4bd4:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4bd8:	09 45 41 f9	ldr	x9, [x8, #0x288]
+    4bdc:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4be0:	08 49 41 f9	ldr	x8, [x8, #0x290]
+    4be4:	e8 27 01 a9	stp	x8, x9, [sp, #0x10]
+    4be8:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4bec:	09 8d 41 f9	ldr	x9, [x8, #0x318]
+    4bf0:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4bf4:	08 91 41 f9	ldr	x8, [x8, #0x320]
+    4bf8:	e8 27 00 a9	stp	x8, x9, [sp]
+    4bfc:	f7 63 00 91	add	x23, sp, #0x18
+    4c00:	fc 23 00 91	add	x28, sp, #0x8
+    4c04:	28 00 80 52	mov	w8, #0x1
+    4c08:	7a 00 00 90	adrp	x26, 12 ; 0x10000
+    4c0c:	fb 03 08 aa	mov	x27, x8
+    4c10:	40 b3 41 f9	ldr	x0, [x26, #0x360]
+    4c14:	51 0c 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    4c18:	f7 02 40 f9	ldr	x23, [x23]
+    4c1c:	e1 03 17 aa	mov	x1, x23
+    4c20:	1b 0c 00 94	bl	0x7c8c ; symbol stub for: _class_getInstanceMethod
+    4c24:	f9 03 00 aa	mov	x25, x0
+    4c28:	e0 01 00 b4	cbz	x0, 0x4c64
+    4c2c:	e0 03 19 aa	mov	x0, x25
+    4c30:	32 0c 00 94	bl	0x7cf8 ; symbol stub for: _method_getImplementation
+    4c34:	f8 03 00 aa	mov	x24, x0
+    4c38:	e0 03 19 aa	mov	x0, x25
+    4c3c:	32 0c 00 94	bl	0x7d04 ; symbol stub for: _method_getTypeEncoding
+    4c40:	e3 03 00 aa	mov	x3, x0
+    4c44:	e0 03 16 aa	mov	x0, x22
+    4c48:	e1 03 17 aa	mov	x1, x23
+    4c4c:	e2 03 18 aa	mov	x2, x24
+    4c50:	0c 0c 00 94	bl	0x7c80 ; symbol stub for: _class_addMethod
+    4c54:	81 03 40 f9	ldr	x1, [x28]
+    4c58:	e0 03 16 aa	mov	x0, x22
+    4c5c:	e2 03 17 aa	mov	x2, x23
+    4c60:	23 00 00 94	bl	0x4cec
+    4c64:	08 00 80 52	mov	w8, #0x0
+    4c68:	f7 43 00 91	add	x23, sp, #0x10
+    4c6c:	fc 03 00 91	mov	x28, sp
+    4c70:	fb fc 07 37	tbnz	w27, #0x0, 0x4c0c
+    4c74:	e0 03 15 aa	mov	x0, x21
+    4c78:	44 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4c7c:	e0 03 14 aa	mov	x0, x20
+    4c80:	42 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4c84:	e0 03 13 aa	mov	x0, x19
+    4c88:	fd 7b 47 a9	ldp	x29, x30, [sp, #0x70]
+    4c8c:	f4 4f 46 a9	ldp	x20, x19, [sp, #0x60]
+    4c90:	f6 57 45 a9	ldp	x22, x21, [sp, #0x50]
+    4c94:	f8 5f 44 a9	ldp	x24, x23, [sp, #0x40]
+    4c98:	fa 67 43 a9	ldp	x26, x25, [sp, #0x30]
+    4c9c:	fc 6f 42 a9	ldp	x28, x27, [sp, #0x20]
+    4ca0:	ff 03 02 91	add	sp, sp, #0x80
+    4ca4:	1e 0c 00 14	b	0x7d1c ; symbol stub for: _objc_autoreleasePoolPop
+    4ca8:	f3 03 00 aa	mov	x19, x0
+    4cac:	e0 03 16 aa	mov	x0, x22
+    4cb0:	36 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4cb4:	02 00 00 14	b	0x4cbc
+    4cb8:	f3 03 00 aa	mov	x19, x0
+    4cbc:	f4 03 15 aa	mov	x20, x21
+    4cc0:	07 00 00 14	b	0x4cdc
+    4cc4:	03 00 00 14	b	0x4cd0
+    4cc8:	f3 03 00 aa	mov	x19, x0
+    4ccc:	04 00 00 14	b	0x4cdc
+    4cd0:	f3 03 00 aa	mov	x19, x0
+    4cd4:	e0 03 15 aa	mov	x0, x21
+    4cd8:	2c 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4cdc:	e0 03 14 aa	mov	x0, x20
+    4ce0:	2a 0c 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4ce4:	e0 03 13 aa	mov	x0, x19
+    4ce8:	d4 0b 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    4cec:	f6 57 bd a9	stp	x22, x21, [sp, #-0x30]!
+    4cf0:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    4cf4:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    4cf8:	fd 83 00 91	add	x29, sp, #0x20
+    4cfc:	00 02 00 b4	cbz	x0, 0x4d3c
+    4d00:	f4 03 02 aa	mov	x20, x2
+    4d04:	f5 03 00 aa	mov	x21, x0
+    4d08:	e1 0b 00 94	bl	0x7c8c ; symbol stub for: _class_getInstanceMethod
+    4d0c:	f3 03 00 aa	mov	x19, x0
+    4d10:	e0 03 15 aa	mov	x0, x21
+    4d14:	e1 03 14 aa	mov	x1, x20
+    4d18:	dd 0b 00 94	bl	0x7c8c ; symbol stub for: _class_getInstanceMethod
+    4d1c:	13 01 00 b4	cbz	x19, 0x4d3c
+    4d20:	e1 03 00 aa	mov	x1, x0
+    4d24:	c0 00 00 b4	cbz	x0, 0x4d3c
+    4d28:	e0 03 13 aa	mov	x0, x19
+    4d2c:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    4d30:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    4d34:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    4d38:	ed 0b 00 14	b	0x7cec ; symbol stub for: _method_exchangeImplementations
+    4d3c:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    4d40:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    4d44:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    4d48:	c0 03 5f d6	ret
+_MSGPNotificationIsStub:
+    4d4c:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    4d50:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    4d54:	fd 43 00 91	add	x29, sp, #0x10
+    4d58:	52 0c 00 94	bl	0x7ea0
+    4d5c:	fd 03 1d aa	mov	x29, x29
+    4d60:	10 0c 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4d64:	f3 03 00 aa	mov	x19, x0
+    4d68:	3e 0d 00 94	bl	0x8260
+    4d6c:	e0 00 00 b4	cbz	x0, 0x4d88
+    4d70:	42 00 00 90	adrp	x2, 8 ; 0xc000
+    4d74:	42 60 12 91	add	x2, x2, #0x498
+    4d78:	e0 03 13 aa	mov	x0, x19
+    4d7c:	29 0d 00 94	bl	0x8220
+    4d80:	f4 03 00 aa	mov	x20, x0
+    4d84:	02 00 00 14	b	0x4d8c
+    4d88:	34 00 80 52	mov	w20, #0x1
+    4d8c:	e0 03 13 aa	mov	x0, x19
+    4d90:	fe 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4d94:	e0 03 14 aa	mov	x0, x20
+    4d98:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    4d9c:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    4da0:	c0 03 5f d6	ret
+_MSGPNotificationCollapse:
+    4da4:	ff 83 03 d1	sub	sp, sp, #0xe0
+    4da8:	e9 23 08 6d	stp	d9, d8, [sp, #0x80]
+    4dac:	fa 67 09 a9	stp	x26, x25, [sp, #0x90]
+    4db0:	f8 5f 0a a9	stp	x24, x23, [sp, #0xa0]
+    4db4:	f6 57 0b a9	stp	x22, x21, [sp, #0xb0]
+    4db8:	f4 4f 0c a9	stp	x20, x19, [sp, #0xc0]
+    4dbc:	fd 7b 0d a9	stp	x29, x30, [sp, #0xd0]
+    4dc0:	fd 43 03 91	add	x29, sp, #0xd0
+    4dc4:	f3 03 03 aa	mov	x19, x3
+    4dc8:	f4 03 02 aa	mov	x20, x2
+    4dcc:	f6 03 01 aa	mov	x22, x1
+    4dd0:	f1 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4dd4:	f5 03 00 aa	mov	x21, x0
+    4dd8:	e0 03 16 aa	mov	x0, x22
+    4ddc:	ee 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4de0:	f8 03 00 aa	mov	x24, x0
+    4de4:	e0 03 14 aa	mov	x0, x20
+    4de8:	eb 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4dec:	f4 03 00 aa	mov	x20, x0
+    4df0:	e0 03 13 aa	mov	x0, x19
+    4df4:	e8 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4df8:	f6 03 00 aa	mov	x22, x0
+    4dfc:	e0 03 18 aa	mov	x0, x24
+    4e00:	d3 ff ff 97	bl	_MSGPNotificationIsStub
+    4e04:	f3 03 00 aa	mov	x19, x0
+    4e08:	68 00 00 90	adrp	x8, 12 ; 0x10000
+    4e0c:	00 b5 41 f9	ldr	x0, [x8, #0x368] ; Objc class ref: bad class ref
+    4e10:	14 0c 00 94	bl	0x7e60
+    4e14:	fd 03 1d aa	mov	x29, x29
+    4e18:	e2 0b 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4e1c:	f7 03 00 aa	mov	x23, x0
+    4e20:	59 00 00 90	adrp	x25, 8 ; 0xc000
+    4e24:	39 bf 40 f9	ldr	x25, [x25, #0x178] ; literal pool symbol address: __NSConcreteStackBlock
+    4e28:	f9 03 00 f9	str	x25, [sp]
+    4e2c:	28 00 00 90	adrp	x8, 4 ; 0x8000
+    4e30:	08 11 46 fd	ldr	d8, [x8, #0xc20]
+    4e34:	e8 07 00 fd	str	d8, [sp, #0x8]
+    4e38:	08 00 00 90	adrp	x8, 0 ; 0x4000
+    4e3c:	08 71 3d 91	add	x8, x8, #0xf5c
+    4e40:	49 00 00 90	adrp	x9, 8 ; 0xc000
+    4e44:	29 e1 09 91	add	x9, x9, #0x278
+    4e48:	e8 27 01 a9	stp	x8, x9, [sp, #0x10]
+    4e4c:	f3 03 01 39	strb	w19, [sp, #0x40]
+    4e50:	e0 13 00 f9	str	x0, [sp, #0x20]
+    4e54:	e0 03 14 aa	mov	x0, x20
+    4e58:	cf 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4e5c:	f4 03 00 aa	mov	x20, x0
+    4e60:	e0 d7 02 a9	stp	x0, x21, [sp, #0x28]
+    4e64:	f6 1f 00 f9	str	x22, [sp, #0x38]
+    4e68:	e0 03 18 aa	mov	x0, x24
+    4e6c:	ca 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4e70:	f3 03 00 aa	mov	x19, x0
+    4e74:	e0 03 14 aa	mov	x0, x20
+    4e78:	c7 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4e7c:	f4 03 00 aa	mov	x20, x0
+    4e80:	e0 03 00 91	mov	x0, sp
+    4e84:	c4 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4e88:	f9 27 00 f9	str	x25, [sp, #0x48]
+    4e8c:	08 00 00 b0	adrp	x8, 1 ; 0x5000
+    4e90:	08 01 04 91	add	x8, x8, #0x100
+    4e94:	49 00 00 90	adrp	x9, 8 ; 0xc000
+    4e98:	29 a1 0a 91	add	x9, x9, #0x2a8
+    4e9c:	e8 2b 00 fd	str	d8, [sp, #0x50]
+    4ea0:	e8 a7 05 a9	stp	x8, x9, [sp, #0x58]
+    4ea4:	f4 cf 06 a9	stp	x20, x19, [sp, #0x68]
+    4ea8:	e0 3f 00 f9	str	x0, [sp, #0x78]
+    4eac:	e0 03 16 aa	mov	x0, x22
+    4eb0:	b9 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4eb4:	f6 03 00 aa	mov	x22, x0
+    4eb8:	e0 03 15 aa	mov	x0, x21
+    4ebc:	b6 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4ec0:	f5 03 00 aa	mov	x21, x0
+    4ec4:	e0 03 17 aa	mov	x0, x23
+    4ec8:	b3 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4ecc:	f7 03 00 aa	mov	x23, x0
+    4ed0:	e2 23 01 91	add	x2, sp, #0x48
+    4ed4:	e0 03 15 aa	mov	x0, x21
+    4ed8:	9a 0c 00 94	bl	0x8140
+    4edc:	e0 3f 40 f9	ldr	x0, [sp, #0x78]
+    4ee0:	aa 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4ee4:	e0 3b 40 f9	ldr	x0, [sp, #0x70]
+    4ee8:	a8 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4eec:	e0 37 40 f9	ldr	x0, [sp, #0x68]
+    4ef0:	a6 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4ef4:	e0 1f 40 f9	ldr	x0, [sp, #0x38]
+    4ef8:	a4 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4efc:	e0 1b 40 f9	ldr	x0, [sp, #0x30]
+    4f00:	a2 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4f04:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    4f08:	a0 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4f0c:	e0 13 40 f9	ldr	x0, [sp, #0x20]
+    4f10:	9e 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4f14:	e0 03 16 aa	mov	x0, x22
+    4f18:	9c 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4f1c:	e0 03 15 aa	mov	x0, x21
+    4f20:	9a 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4f24:	e0 03 17 aa	mov	x0, x23
+    4f28:	98 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4f2c:	e0 03 14 aa	mov	x0, x20
+    4f30:	96 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4f34:	e0 03 13 aa	mov	x0, x19
+    4f38:	94 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4f3c:	fd 7b 4d a9	ldp	x29, x30, [sp, #0xd0]
+    4f40:	f4 4f 4c a9	ldp	x20, x19, [sp, #0xc0]
+    4f44:	f6 57 4b a9	ldp	x22, x21, [sp, #0xb0]
+    4f48:	f8 5f 4a a9	ldp	x24, x23, [sp, #0xa0]
+    4f4c:	fa 67 49 a9	ldp	x26, x25, [sp, #0x90]
+    4f50:	e9 23 48 6d	ldp	d9, d8, [sp, #0x80]
+    4f54:	ff 83 03 91	add	sp, sp, #0xe0
+    4f58:	c0 03 5f d6	ret
+    4f5c:	f8 5f bc a9	stp	x24, x23, [sp, #-0x40]!
+    4f60:	f6 57 01 a9	stp	x22, x21, [sp, #0x10]
+    4f64:	f4 4f 02 a9	stp	x20, x19, [sp, #0x20]
+    4f68:	fd 7b 03 a9	stp	x29, x30, [sp, #0x30]
+    4f6c:	fd c3 00 91	add	x29, sp, #0x30
+    4f70:	f4 03 00 aa	mov	x20, x0
+    4f74:	e0 03 01 aa	mov	x0, x1
+    4f78:	87 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    4f7c:	f3 03 00 aa	mov	x19, x0
+    4f80:	a0 04 00 b4	cbz	x0, 0x5014
+    4f84:	e0 03 13 aa	mov	x0, x19
+    4f88:	06 0d 00 94	bl	0x83a0
+    4f8c:	fd 03 1d aa	mov	x29, x29
+    4f90:	84 0b 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4f94:	f6 03 00 aa	mov	x22, x0
+    4f98:	fa 0b 00 94	bl	0x7f80
+    4f9c:	fd 03 1d aa	mov	x29, x29
+    4fa0:	80 0b 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4fa4:	f7 03 00 aa	mov	x23, x0
+    4fa8:	69 ff ff 97	bl	_MSGPNotificationIsStub
+    4fac:	f5 03 00 aa	mov	x21, x0
+    4fb0:	e0 03 17 aa	mov	x0, x23
+    4fb4:	75 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4fb8:	e0 03 16 aa	mov	x0, x22
+    4fbc:	73 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    4fc0:	88 02 41 39	ldrb	w8, [x20, #0x40]
+    4fc4:	68 04 00 37	tbnz	w8, #0x0, 0x5050
+    4fc8:	55 04 00 34	cbz	w21, 0x5050
+    4fcc:	94 12 40 f9	ldr	x20, [x20, #0x20]
+    4fd0:	e0 03 13 aa	mov	x0, x19
+    4fd4:	f3 0c 00 94	bl	0x83a0
+    4fd8:	fd 03 1d aa	mov	x29, x29
+    4fdc:	71 0b 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4fe0:	f5 03 00 aa	mov	x21, x0
+    4fe4:	77 0c 00 94	bl	0x81c0
+    4fe8:	fd 03 1d aa	mov	x29, x29
+    4fec:	6d 0b 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    4ff0:	f6 03 00 aa	mov	x22, x0
+    4ff4:	e0 03 14 aa	mov	x0, x20
+    4ff8:	e2 03 16 aa	mov	x2, x22
+    4ffc:	91 0b 00 94	bl	0x7e40
+    5000:	e0 03 16 aa	mov	x0, x22
+    5004:	61 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5008:	e0 03 15 aa	mov	x0, x21
+    500c:	5f 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5010:	17 00 00 14	b	0x506c
+    5014:	80 12 40 f9	ldr	x0, [x20, #0x20]
+    5018:	ea 0b 00 94	bl	0x7fc0
+    501c:	80 00 00 b4	cbz	x0, 0x502c
+    5020:	80 1a 40 f9	ldr	x0, [x20, #0x30]
+    5024:	82 12 40 f9	ldr	x2, [x20, #0x20]
+    5028:	d6 0c 00 94	bl	0x8380
+    502c:	95 1e 40 f9	ldr	x21, [x20, #0x38]
+    5030:	f5 01 00 b4	cbz	x21, 0x506c
+    5034:	80 12 40 f9	ldr	x0, [x20, #0x20]
+    5038:	e2 0b 00 94	bl	0x7fc0
+    503c:	e1 03 00 aa	mov	x1, x0
+    5040:	a8 0a 40 f9	ldr	x8, [x21, #0x10]
+    5044:	e0 03 15 aa	mov	x0, x21
+    5048:	00 01 3f d6	blr	x8
+    504c:	08 00 00 14	b	0x506c
+    5050:	a8 02 28 2a	orn	w8, w21, w8
+    5054:	c8 00 00 37	tbnz	w8, #0x0, 0x506c
+    5058:	80 0a 42 a9	ldp	x0, x2, [x20, #0x20]
+    505c:	b9 0b 00 94	bl	0x7f40
+    5060:	60 00 00 37	tbnz	w0, #0x0, 0x506c
+    5064:	80 0a 42 a9	ldp	x0, x2, [x20, #0x20]
+    5068:	76 0b 00 94	bl	0x7e40
+    506c:	e0 03 13 aa	mov	x0, x19
+    5070:	fd 7b 43 a9	ldp	x29, x30, [sp, #0x30]
+    5074:	f4 4f 42 a9	ldp	x20, x19, [sp, #0x20]
+    5078:	f6 57 41 a9	ldp	x22, x21, [sp, #0x10]
+    507c:	f8 5f c4 a8	ldp	x24, x23, [sp], #0x40
+    5080:	42 0b 00 14	b	0x7d88 ; symbol stub for: _objc_release
+    5084:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    5088:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    508c:	fd 43 00 91	add	x29, sp, #0x10
+    5090:	f3 03 01 aa	mov	x19, x1
+    5094:	f4 03 00 aa	mov	x20, x0
+    5098:	20 10 40 f9	ldr	x0, [x1, #0x20]
+    509c:	3e 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    50a0:	60 16 40 f9	ldr	x0, [x19, #0x28]
+    50a4:	3c 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    50a8:	60 1a 40 f9	ldr	x0, [x19, #0x30]
+    50ac:	3a 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    50b0:	61 1e 40 f9	ldr	x1, [x19, #0x38]
+    50b4:	80 e2 00 91	add	x0, x20, #0x38
+    50b8:	e2 00 80 52	mov	w2, #0x7
+    50bc:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    50c0:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    50c4:	da 0a 00 14	b	0x7c2c ; symbol stub for: __Block_object_assign
+    50c8:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    50cc:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    50d0:	fd 43 00 91	add	x29, sp, #0x10
+    50d4:	f3 03 00 aa	mov	x19, x0
+    50d8:	00 1c 40 f9	ldr	x0, [x0, #0x38]
+    50dc:	2b 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    50e0:	60 1a 40 f9	ldr	x0, [x19, #0x30]
+    50e4:	29 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    50e8:	60 16 40 f9	ldr	x0, [x19, #0x28]
+    50ec:	27 0b 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    50f0:	60 12 40 f9	ldr	x0, [x19, #0x20]
+    50f4:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    50f8:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    50fc:	23 0b 00 14	b	0x7d88 ; symbol stub for: _objc_release
+    5100:	ff c3 05 d1	sub	sp, sp, #0x170
+    5104:	fc 6f 11 a9	stp	x28, x27, [sp, #0x110]
+    5108:	fa 67 12 a9	stp	x26, x25, [sp, #0x120]
+    510c:	f8 5f 13 a9	stp	x24, x23, [sp, #0x130]
+    5110:	f6 57 14 a9	stp	x22, x21, [sp, #0x140]
+    5114:	f4 4f 15 a9	stp	x20, x19, [sp, #0x150]
+    5118:	fd 7b 16 a9	stp	x29, x30, [sp, #0x160]
+    511c:	fd 83 05 91	add	x29, sp, #0x160
+    5120:	f3 03 00 aa	mov	x19, x0
+    5124:	28 00 00 f0	adrp	x8, 7 ; 0xc000
+    5128:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    512c:	08 01 40 f9	ldr	x8, [x8]
+    5130:	a8 03 1a f8	stur	x8, [x29, #-0x60]
+    5134:	e0 03 01 aa	mov	x0, x1
+    5138:	17 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    513c:	ff ff 01 39	strb	wzr, [sp, #0x7f]
+    5140:	00 e4 00 4f	movi.16b	v0, #0x0
+    5144:	e0 83 01 ad	stp	q0, q0, [sp, #0x30]
+    5148:	e0 83 02 ad	stp	q0, q0, [sp, #0x50]
+    514c:	12 0b 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5150:	e2 c3 00 91	add	x2, sp, #0x30
+    5154:	e3 03 02 91	add	x3, sp, #0x80
+    5158:	e0 13 00 f9	str	x0, [sp, #0x20]
+    515c:	04 02 80 52	mov	w4, #0x10
+    5160:	a0 0b 00 94	bl	0x7fe0
+    5164:	80 14 00 b4	cbz	x0, 0x53f4
+    5168:	fa 03 00 aa	mov	x26, x0
+    516c:	e8 23 40 f9	ldr	x8, [sp, #0x40]
+    5170:	14 01 40 f9	ldr	x20, [x8]
+    5174:	f4 cf 00 a9	stp	x20, x19, [sp, #0x8]
+    5178:	19 00 80 d2	mov	x25, #0x0
+    517c:	fa 0f 00 f9	str	x26, [sp, #0x18]
+    5180:	e8 23 40 f9	ldr	x8, [sp, #0x40]
+    5184:	08 01 40 f9	ldr	x8, [x8]
+    5188:	1f 01 14 eb	cmp	x8, x20
+    518c:	60 00 00 54	b.eq	0x5198
+    5190:	e0 13 40 f9	ldr	x0, [sp, #0x20]
+    5194:	eb 0a 00 94	bl	0x7d40 ; symbol stub for: _objc_enumerationMutation
+    5198:	e8 1f 40 f9	ldr	x8, [sp, #0x38]
+    519c:	17 79 79 f8	ldr	x23, [x8, x25, lsl #3]
+    51a0:	e0 03 17 aa	mov	x0, x23
+    51a4:	7f 0c 00 94	bl	0x83a0
+    51a8:	fd 03 1d aa	mov	x29, x29
+    51ac:	fd 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    51b0:	f6 03 00 aa	mov	x22, x0
+    51b4:	03 0c 00 94	bl	0x81c0
+    51b8:	fd 03 1d aa	mov	x29, x29
+    51bc:	f9 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    51c0:	f8 03 00 aa	mov	x24, x0
+    51c4:	62 12 40 f9	ldr	x2, [x19, #0x20]
+    51c8:	16 0c 00 94	bl	0x8220
+    51cc:	80 0f 00 37	tbnz	w0, #0x0, 0x53bc
+    51d0:	7a 16 40 f9	ldr	x26, [x19, #0x28]
+    51d4:	e0 03 17 aa	mov	x0, x23
+    51d8:	72 0c 00 94	bl	0x83a0
+    51dc:	fd 03 1d aa	mov	x29, x29
+    51e0:	f0 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    51e4:	e0 17 00 f9	str	x0, [sp, #0x28]
+    51e8:	66 0b 00 94	bl	0x7f80
+    51ec:	fd 03 1d aa	mov	x29, x29
+    51f0:	ec 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    51f4:	fc 03 00 aa	mov	x28, x0
+    51f8:	e0 03 1a aa	mov	x0, x26
+    51fc:	e6 0a 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5200:	fb 03 00 aa	mov	x27, x0
+    5204:	e0 03 1c aa	mov	x0, x28
+    5208:	e3 0a 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    520c:	fa 03 00 aa	mov	x26, x0
+    5210:	e0 03 1b aa	mov	x0, x27
+    5214:	a3 0c 00 94	bl	0x84a0
+    5218:	fd 03 1d aa	mov	x29, x29
+    521c:	e1 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5220:	fc 03 00 aa	mov	x28, x0
+    5224:	0f 0c 00 94	bl	0x8260
+    5228:	a0 04 00 b4	cbz	x0, 0x52bc
+    522c:	e0 03 1b aa	mov	x0, x27
+    5230:	9c 0c 00 94	bl	0x84a0
+    5234:	fd 03 1d aa	mov	x29, x29
+    5238:	da 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    523c:	f4 03 00 aa	mov	x20, x0
+    5240:	e0 03 1a aa	mov	x0, x26
+    5244:	97 0c 00 94	bl	0x84a0
+    5248:	fd 03 1d aa	mov	x29, x29
+    524c:	d5 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5250:	f5 03 00 aa	mov	x21, x0
+    5254:	e0 03 14 aa	mov	x0, x20
+    5258:	e2 03 15 aa	mov	x2, x21
+    525c:	f1 0b 00 94	bl	0x8220
+    5260:	f3 03 00 aa	mov	x19, x0
+    5264:	e0 03 15 aa	mov	x0, x21
+    5268:	c8 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    526c:	e0 03 14 aa	mov	x0, x20
+    5270:	c6 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5274:	e0 03 1c aa	mov	x0, x28
+    5278:	c4 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    527c:	53 02 00 36	tbz	w19, #0x0, 0x52c4
+    5280:	e0 03 1a aa	mov	x0, x26
+    5284:	c1 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5288:	e0 03 1b aa	mov	x0, x27
+    528c:	bf 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5290:	e0 03 1a aa	mov	x0, x26
+    5294:	bd 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5298:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    529c:	bb 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    52a0:	e0 03 18 aa	mov	x0, x24
+    52a4:	b9 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    52a8:	e0 03 16 aa	mov	x0, x22
+    52ac:	b7 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    52b0:	f4 cf 40 a9	ldp	x20, x19, [sp, #0x8]
+    52b4:	fa 0f 40 f9	ldr	x26, [sp, #0x18]
+    52b8:	2d 00 00 14	b	0x536c
+    52bc:	e0 03 1c aa	mov	x0, x28
+    52c0:	b2 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    52c4:	e0 03 1b aa	mov	x0, x27
+    52c8:	7e 0c 00 94	bl	0x84c0
+    52cc:	fd 03 1d aa	mov	x29, x29
+    52d0:	b4 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    52d4:	fc 03 00 aa	mov	x28, x0
+    52d8:	e2 0b 00 94	bl	0x8260
+    52dc:	80 05 00 b4	cbz	x0, 0x538c
+    52e0:	e0 03 1b aa	mov	x0, x27
+    52e4:	77 0c 00 94	bl	0x84c0
+    52e8:	fd 03 1d aa	mov	x29, x29
+    52ec:	ad 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    52f0:	f3 03 00 aa	mov	x19, x0
+    52f4:	e0 03 1a aa	mov	x0, x26
+    52f8:	72 0c 00 94	bl	0x84c0
+    52fc:	fd 03 1d aa	mov	x29, x29
+    5300:	a8 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5304:	f4 03 00 aa	mov	x20, x0
+    5308:	e0 03 13 aa	mov	x0, x19
+    530c:	e2 03 14 aa	mov	x2, x20
+    5310:	c4 0b 00 94	bl	0x8220
+    5314:	f5 03 00 aa	mov	x21, x0
+    5318:	e0 03 14 aa	mov	x0, x20
+    531c:	9b 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5320:	e0 03 13 aa	mov	x0, x19
+    5324:	99 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5328:	e0 03 1c aa	mov	x0, x28
+    532c:	97 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5330:	e0 03 1a aa	mov	x0, x26
+    5334:	95 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5338:	e0 03 1b aa	mov	x0, x27
+    533c:	93 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5340:	e0 03 1a aa	mov	x0, x26
+    5344:	91 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5348:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    534c:	8f 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5350:	e0 03 18 aa	mov	x0, x24
+    5354:	8d 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5358:	e0 03 16 aa	mov	x0, x22
+    535c:	8b 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5360:	f4 cf 40 a9	ldp	x20, x19, [sp, #0x8]
+    5364:	fa 0f 40 f9	ldr	x26, [sp, #0x18]
+    5368:	35 03 00 36	tbz	w21, #0x0, 0x53cc
+    536c:	60 1a 40 f9	ldr	x0, [x19, #0x30]
+    5370:	08 08 40 f9	ldr	x8, [x0, #0x10]
+    5374:	e2 ff 01 91	add	x2, sp, #0x7f
+    5378:	e1 03 17 aa	mov	x1, x23
+    537c:	00 01 3f d6	blr	x8
+    5380:	e8 ff 41 39	ldrb	w8, [sp, #0x7f]
+    5384:	48 02 00 36	tbz	w8, #0x0, 0x53cc
+    5388:	1b 00 00 14	b	0x53f4
+    538c:	e0 03 1c aa	mov	x0, x28
+    5390:	7e 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5394:	e0 03 1a aa	mov	x0, x26
+    5398:	7c 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    539c:	e0 03 1b aa	mov	x0, x27
+    53a0:	7a 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    53a4:	e0 03 1a aa	mov	x0, x26
+    53a8:	78 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    53ac:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    53b0:	76 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    53b4:	f4 cf 40 a9	ldp	x20, x19, [sp, #0x8]
+    53b8:	fa 0f 40 f9	ldr	x26, [sp, #0x18]
+    53bc:	e0 03 18 aa	mov	x0, x24
+    53c0:	72 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    53c4:	e0 03 16 aa	mov	x0, x22
+    53c8:	70 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    53cc:	39 07 00 91	add	x25, x25, #0x1
+    53d0:	5f 03 19 eb	cmp	x26, x25
+    53d4:	61 ed ff 54	b.ne	0x5180
+    53d8:	e2 c3 00 91	add	x2, sp, #0x30
+    53dc:	e3 03 02 91	add	x3, sp, #0x80
+    53e0:	e0 13 40 f9	ldr	x0, [sp, #0x20]
+    53e4:	04 02 80 52	mov	w4, #0x10
+    53e8:	fe 0a 00 94	bl	0x7fe0
+    53ec:	fa 03 00 aa	mov	x26, x0
+    53f0:	40 ec ff b5	cbnz	x0, 0x5178
+    53f4:	f4 13 40 f9	ldr	x20, [sp, #0x20]
+    53f8:	e0 03 14 aa	mov	x0, x20
+    53fc:	63 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5400:	60 1a 40 f9	ldr	x0, [x19, #0x30]
+    5404:	08 08 40 f9	ldr	x8, [x0, #0x10]
+    5408:	e2 ff 01 91	add	x2, sp, #0x7f
+    540c:	01 00 80 d2	mov	x1, #0x0
+    5410:	00 01 3f d6	blr	x8
+    5414:	e0 03 14 aa	mov	x0, x20
+    5418:	5c 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    541c:	a8 03 5a f8	ldur	x8, [x29, #-0x60]
+    5420:	29 00 00 f0	adrp	x9, 7 ; 0xc000
+    5424:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    5428:	29 01 40 f9	ldr	x9, [x9]
+    542c:	3f 01 08 eb	cmp	x9, x8
+    5430:	21 01 00 54	b.ne	0x5454
+    5434:	fd 7b 56 a9	ldp	x29, x30, [sp, #0x160]
+    5438:	f4 4f 55 a9	ldp	x20, x19, [sp, #0x150]
+    543c:	f6 57 54 a9	ldp	x22, x21, [sp, #0x140]
+    5440:	f8 5f 53 a9	ldp	x24, x23, [sp, #0x130]
+    5444:	fa 67 52 a9	ldp	x26, x25, [sp, #0x120]
+    5448:	fc 6f 51 a9	ldp	x28, x27, [sp, #0x110]
+    544c:	ff c3 05 91	add	sp, sp, #0x170
+    5450:	c0 03 5f d6	ret
+    5454:	fc 09 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    5458:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    545c:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    5460:	fd 43 00 91	add	x29, sp, #0x10
+    5464:	f3 03 01 aa	mov	x19, x1
+    5468:	f4 03 00 aa	mov	x20, x0
+    546c:	20 10 40 f9	ldr	x0, [x1, #0x20]
+    5470:	49 0a 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5474:	60 16 40 f9	ldr	x0, [x19, #0x28]
+    5478:	47 0a 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    547c:	61 1a 40 f9	ldr	x1, [x19, #0x30]
+    5480:	80 c2 00 91	add	x0, x20, #0x30
+    5484:	e2 00 80 52	mov	w2, #0x7
+    5488:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    548c:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    5490:	e7 09 00 14	b	0x7c2c ; symbol stub for: __Block_object_assign
+    5494:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    5498:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    549c:	fd 43 00 91	add	x29, sp, #0x10
+    54a0:	f3 03 00 aa	mov	x19, x0
+    54a4:	00 18 40 f9	ldr	x0, [x0, #0x30]
+    54a8:	38 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    54ac:	60 16 40 f9	ldr	x0, [x19, #0x28]
+    54b0:	36 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    54b4:	60 12 40 f9	ldr	x0, [x19, #0x20]
+    54b8:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    54bc:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    54c0:	32 0a 00 14	b	0x7d88 ; symbol stub for: _objc_release
+__Z26createDirectoryIfNotExistsP8NSString:
+    54c4:	ff 03 01 d1	sub	sp, sp, #0x40
+    54c8:	f6 57 01 a9	stp	x22, x21, [sp, #0x10]
+    54cc:	f4 4f 02 a9	stp	x20, x19, [sp, #0x20]
+    54d0:	fd 7b 03 a9	stp	x29, x30, [sp, #0x30]
+    54d4:	fd c3 00 91	add	x29, sp, #0x30
+    54d8:	2f 0a 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    54dc:	f3 03 00 aa	mov	x19, x0
+    54e0:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    54e4:	00 a1 41 f9	ldr	x0, [x8, #0x340] ; Objc class ref: bad class ref
+    54e8:	de 0a 00 94	bl	0x8060
+    54ec:	fd 03 1d aa	mov	x29, x29
+    54f0:	2c 0a 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    54f4:	f4 03 00 aa	mov	x20, x0
+    54f8:	e2 03 13 aa	mov	x2, x19
+    54fc:	01 0b 00 94	bl	0x8100
+    5500:	60 00 00 36	tbz	w0, #0x0, 0x550c
+    5504:	35 00 80 52	mov	w21, #0x1
+    5508:	0b 00 00 14	b	0x5534
+    550c:	ff 07 00 f9	str	xzr, [sp, #0x8]
+    5510:	e5 23 00 91	add	x5, sp, #0x8
+    5514:	e0 03 14 aa	mov	x0, x20
+    5518:	e2 03 13 aa	mov	x2, x19
+    551c:	23 00 80 52	mov	w3, #0x1
+    5520:	04 00 80 d2	mov	x4, #0x0
+    5524:	b7 0a 00 94	bl	0x8000
+    5528:	e8 07 40 f9	ldr	x8, [sp, #0x8]
+    552c:	1f 01 00 f1	cmp	x8, #0x0
+    5530:	f5 17 9f 1a	cset	w21, eq
+    5534:	e0 03 14 aa	mov	x0, x20
+    5538:	14 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    553c:	e0 03 13 aa	mov	x0, x19
+    5540:	12 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5544:	e0 03 15 aa	mov	x0, x21
+    5548:	fd 7b 43 a9	ldp	x29, x30, [sp, #0x30]
+    554c:	f4 4f 42 a9	ldp	x20, x19, [sp, #0x20]
+    5550:	f6 57 41 a9	ldp	x22, x21, [sp, #0x10]
+    5554:	ff 03 01 91	add	sp, sp, #0x40
+    5558:	c0 03 5f d6	ret
+    555c:	01 00 00 14	b	0x5560
+    5560:	f5 03 00 aa	mov	x21, x0
+    5564:	e0 03 14 aa	mov	x0, x20
+    5568:	08 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    556c:	02 00 00 14	b	0x5574
+    5570:	f5 03 00 aa	mov	x21, x0
+    5574:	e0 03 13 aa	mov	x0, x19
+    5578:	04 0a 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    557c:	e0 03 15 aa	mov	x0, x21
+    5580:	ae 09 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+__Z20msgpClaimProcessOncePKc:
+    5584:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    5588:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    558c:	fd 43 00 91	add	x29, sp, #0x10
+    5590:	f3 03 00 aa	mov	x19, x0
+    5594:	ee 09 00 94	bl	0x7d4c ; symbol stub for: _objc_getClass
+    5598:	60 00 00 b4	cbz	x0, 0x55a4
+    559c:	00 00 80 52	mov	w0, #0x0
+    55a0:	0a 00 00 14	b	0x55c8
+    55a4:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    55a8:	00 b9 41 f9	ldr	x0, [x8, #0x370] ; Objc class ref: bad class ref
+    55ac:	eb 09 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    55b0:	e1 03 13 aa	mov	x1, x19
+    55b4:	02 00 80 d2	mov	x2, #0x0
+    55b8:	d6 09 00 94	bl	0x7d10 ; symbol stub for: _objc_allocateClassPair
+    55bc:	60 00 00 b4	cbz	x0, 0x55c8
+    55c0:	ef 09 00 94	bl	0x7d7c ; symbol stub for: _objc_registerClassPair
+    55c4:	20 00 80 52	mov	w0, #0x1
+    55c8:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    55cc:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    55d0:	c0 03 5f d6	ret
+__Z25msgpIsAppExtensionProcessv:
+    55d4:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    55d8:	08 f5 41 f9	ldr	x8, [x8, #0x3e8]
+    55dc:	1f 05 00 b1	cmn	x8, #0x1
+    55e0:	81 00 00 54	b.ne	0x55f0
+    55e4:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    55e8:	00 81 4f 39	ldrb	w0, [x8, #0x3e0]
+    55ec:	c0 03 5f d6	ret
+    55f0:	fd 7b bf a9	stp	x29, x30, [sp, #-0x10]!
+    55f4:	fd 03 00 91	mov	x29, sp
+    55f8:	62 09 00 94	bl	0x7b80
+    55fc:	fd 7b c1 a8	ldp	x29, x30, [sp], #0x10
+    5600:	f9 ff ff 17	b	0x55e4
+    5604:	f6 57 bd a9	stp	x22, x21, [sp, #-0x30]!
+    5608:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    560c:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    5610:	fd 83 00 91	add	x29, sp, #0x20
+    5614:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5618:	00 a9 41 f9	ldr	x0, [x8, #0x350] ; Objc class ref: bad class ref
+    561c:	19 0b 00 94	bl	0x8280
+    5620:	fd 03 1d aa	mov	x29, x29
+    5624:	df 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5628:	f3 03 00 aa	mov	x19, x0
+    562c:	ed 0a 00 94	bl	0x81e0
+    5630:	fd 03 1d aa	mov	x29, x29
+    5634:	db 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5638:	f4 03 00 aa	mov	x20, x0
+    563c:	22 00 00 f0	adrp	x2, 7 ; 0xc000
+    5640:	42 60 11 91	add	x2, x2, #0x458
+    5644:	3f 0b 00 94	bl	0x8340
+    5648:	fd 03 1d aa	mov	x29, x29
+    564c:	d5 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5650:	1f 00 00 f1	cmp	x0, #0x0
+    5654:	e8 07 9f 1a	cset	w8, ne
+    5658:	49 00 00 f0	adrp	x9, 11 ; 0x10000
+    565c:	28 81 0f 39	strb	w8, [x9, #0x3e0]
+    5660:	ca 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5664:	e0 03 14 aa	mov	x0, x20
+    5668:	c8 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    566c:	e0 03 13 aa	mov	x0, x19
+    5670:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    5674:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    5678:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    567c:	c3 09 00 14	b	0x7d88 ; symbol stub for: _objc_release
+    5680:	f5 03 00 aa	mov	x21, x0
+    5684:	e0 03 14 aa	mov	x0, x20
+    5688:	c0 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    568c:	02 00 00 14	b	0x5694
+    5690:	f5 03 00 aa	mov	x21, x0
+    5694:	e0 03 13 aa	mov	x0, x19
+    5698:	bc 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    569c:	e0 03 15 aa	mov	x0, x21
+    56a0:	66 09 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+__Z21prepareGroupContainerP5NSURL:
+    56a4:	f8 5f bc a9	stp	x24, x23, [sp, #-0x40]!
+    56a8:	f6 57 01 a9	stp	x22, x21, [sp, #0x10]
+    56ac:	f4 4f 02 a9	stp	x20, x19, [sp, #0x20]
+    56b0:	fd 7b 03 a9	stp	x29, x30, [sp, #0x30]
+    56b4:	fd c3 00 91	add	x29, sp, #0x30
+    56b8:	b7 09 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    56bc:	f3 03 00 aa	mov	x19, x0
+    56c0:	20 07 00 b4	cbz	x0, 0x57a4
+    56c4:	e0 03 13 aa	mov	x0, x19
+    56c8:	26 0b 00 94	bl	0x8360
+    56cc:	fd 03 1d aa	mov	x29, x29
+    56d0:	b4 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    56d4:	f4 03 00 aa	mov	x20, x0
+    56d8:	7b ff ff 97	bl	__Z26createDirectoryIfNotExistsP8NSString
+    56dc:	f5 03 00 aa	mov	x21, x0
+    56e0:	e0 03 14 aa	mov	x0, x20
+    56e4:	a9 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    56e8:	f5 05 00 36	tbz	w21, #0x0, 0x57a4
+    56ec:	22 00 00 f0	adrp	x2, 7 ; 0xc000
+    56f0:	42 e0 12 91	add	x2, x2, #0x4b8
+    56f4:	e0 03 13 aa	mov	x0, x19
+    56f8:	23 00 80 52	mov	w3, #0x1
+    56fc:	c9 09 00 94	bl	0x7e20
+    5700:	fd 03 1d aa	mov	x29, x29
+    5704:	a7 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5708:	f4 03 00 aa	mov	x20, x0
+    570c:	22 00 00 f0	adrp	x2, 7 ; 0xc000
+    5710:	42 60 13 91	add	x2, x2, #0x4d8
+    5714:	23 00 80 52	mov	w3, #0x1
+    5718:	c2 09 00 94	bl	0x7e20
+    571c:	fd 03 1d aa	mov	x29, x29
+    5720:	a0 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5724:	f6 03 00 aa	mov	x22, x0
+    5728:	0e 0b 00 94	bl	0x8360
+    572c:	fd 03 1d aa	mov	x29, x29
+    5730:	9c 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5734:	f7 03 00 aa	mov	x23, x0
+    5738:	63 ff ff 97	bl	__Z26createDirectoryIfNotExistsP8NSString
+    573c:	f5 03 00 aa	mov	x21, x0
+    5740:	e0 03 17 aa	mov	x0, x23
+    5744:	91 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5748:	e0 03 16 aa	mov	x0, x22
+    574c:	8f 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5750:	22 00 00 f0	adrp	x2, 7 ; 0xc000
+    5754:	42 e0 13 91	add	x2, x2, #0x4f8
+    5758:	e0 03 14 aa	mov	x0, x20
+    575c:	23 00 80 52	mov	w3, #0x1
+    5760:	b0 09 00 94	bl	0x7e20
+    5764:	fd 03 1d aa	mov	x29, x29
+    5768:	8e 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    576c:	f6 03 00 aa	mov	x22, x0
+    5770:	fc 0a 00 94	bl	0x8360
+    5774:	fd 03 1d aa	mov	x29, x29
+    5778:	8a 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    577c:	f7 03 00 aa	mov	x23, x0
+    5780:	51 ff ff 97	bl	__Z26createDirectoryIfNotExistsP8NSString
+    5784:	b5 02 00 0a	and	w21, w21, w0
+    5788:	e0 03 17 aa	mov	x0, x23
+    578c:	7f 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5790:	e0 03 16 aa	mov	x0, x22
+    5794:	7d 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5798:	e0 03 14 aa	mov	x0, x20
+    579c:	7b 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    57a0:	02 00 00 14	b	0x57a8
+    57a4:	15 00 80 52	mov	w21, #0x0
+    57a8:	e0 03 13 aa	mov	x0, x19
+    57ac:	77 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    57b0:	e0 03 15 aa	mov	x0, x21
+    57b4:	fd 7b 43 a9	ldp	x29, x30, [sp, #0x30]
+    57b8:	f4 4f 42 a9	ldp	x20, x19, [sp, #0x20]
+    57bc:	f6 57 41 a9	ldp	x22, x21, [sp, #0x10]
+    57c0:	f8 5f c4 a8	ldp	x24, x23, [sp], #0x40
+    57c4:	c0 03 5f d6	ret
+    57c8:	02 00 00 14	b	0x57d0
+    57cc:	05 00 00 14	b	0x57e0
+    57d0:	f5 03 00 aa	mov	x21, x0
+    57d4:	e0 03 17 aa	mov	x0, x23
+    57d8:	6c 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    57dc:	02 00 00 14	b	0x57e4
+    57e0:	f5 03 00 aa	mov	x21, x0
+    57e4:	e0 03 16 aa	mov	x0, x22
+    57e8:	68 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    57ec:	04 00 00 14	b	0x57fc
+    57f0:	06 00 00 14	b	0x5808
+    57f4:	01 00 00 14	b	0x57f8
+    57f8:	f5 03 00 aa	mov	x21, x0
+    57fc:	e0 03 14 aa	mov	x0, x20
+    5800:	62 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5804:	02 00 00 14	b	0x580c
+    5808:	f5 03 00 aa	mov	x21, x0
+    580c:	e0 03 13 aa	mov	x0, x19
+    5810:	5e 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5814:	e0 03 15 aa	mov	x0, x21
+    5818:	08 09 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+__Z24prepareDefaultsContainerP5NSURL:
+    581c:	f6 57 bd a9	stp	x22, x21, [sp, #-0x30]!
+    5820:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    5824:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    5828:	fd 83 00 91	add	x29, sp, #0x20
+    582c:	5a 09 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5830:	f3 03 00 aa	mov	x19, x0
+    5834:	c0 03 00 b4	cbz	x0, 0x58ac
+    5838:	22 00 00 f0	adrp	x2, 7 ; 0xc000
+    583c:	42 e0 12 91	add	x2, x2, #0x4b8
+    5840:	e0 03 13 aa	mov	x0, x19
+    5844:	23 00 80 52	mov	w3, #0x1
+    5848:	76 09 00 94	bl	0x7e20
+    584c:	fd 03 1d aa	mov	x29, x29
+    5850:	54 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5854:	f5 03 00 aa	mov	x21, x0
+    5858:	22 00 00 f0	adrp	x2, 7 ; 0xc000
+    585c:	42 e0 13 91	add	x2, x2, #0x4f8
+    5860:	23 00 80 52	mov	w3, #0x1
+    5864:	6f 09 00 94	bl	0x7e20
+    5868:	fd 03 1d aa	mov	x29, x29
+    586c:	4d 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5870:	f4 03 00 aa	mov	x20, x0
+    5874:	e0 03 15 aa	mov	x0, x21
+    5878:	44 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    587c:	e0 03 14 aa	mov	x0, x20
+    5880:	b8 0a 00 94	bl	0x8360
+    5884:	fd 03 1d aa	mov	x29, x29
+    5888:	46 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    588c:	f6 03 00 aa	mov	x22, x0
+    5890:	0d ff ff 97	bl	__Z26createDirectoryIfNotExistsP8NSString
+    5894:	f5 03 00 aa	mov	x21, x0
+    5898:	e0 03 16 aa	mov	x0, x22
+    589c:	3b 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    58a0:	e0 03 14 aa	mov	x0, x20
+    58a4:	39 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    58a8:	02 00 00 14	b	0x58b0
+    58ac:	15 00 80 52	mov	w21, #0x0
+    58b0:	e0 03 13 aa	mov	x0, x19
+    58b4:	35 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    58b8:	e0 03 15 aa	mov	x0, x21
+    58bc:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    58c0:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    58c4:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    58c8:	c0 03 5f d6	ret
+    58cc:	f5 03 00 aa	mov	x21, x0
+    58d0:	e0 03 16 aa	mov	x0, x22
+    58d4:	2d 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    58d8:	02 00 00 14	b	0x58e0
+    58dc:	f5 03 00 aa	mov	x21, x0
+    58e0:	e0 03 14 aa	mov	x0, x20
+    58e4:	04 00 00 14	b	0x58f4
+    58e8:	e1 03 15 aa	mov	x1, x21
+    58ec:	f5 03 00 aa	mov	x21, x0
+    58f0:	e0 03 01 aa	mov	x0, x1
+    58f4:	25 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    58f8:	02 00 00 14	b	0x5900
+    58fc:	f5 03 00 aa	mov	x21, x0
+    5900:	e0 03 13 aa	mov	x0, x19
+    5904:	21 09 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5908:	e0 03 15 aa	mov	x0, x21
+    590c:	cb 08 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+__Z23getAppGroupPathIfExistsv:
+    5910:	fc 6f ba a9	stp	x28, x27, [sp, #-0x60]!
+    5914:	fa 67 01 a9	stp	x26, x25, [sp, #0x10]
+    5918:	f8 5f 02 a9	stp	x24, x23, [sp, #0x20]
+    591c:	f6 57 03 a9	stp	x22, x21, [sp, #0x30]
+    5920:	f4 4f 04 a9	stp	x20, x19, [sp, #0x40]
+    5924:	fd 7b 05 a9	stp	x29, x30, [sp, #0x50]
+    5928:	fd 43 01 91	add	x29, sp, #0x50
+    592c:	ff 03 07 d1	sub	sp, sp, #0x1c0
+    5930:	28 00 00 f0	adrp	x8, 7 ; 0xc000
+    5934:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    5938:	08 01 40 f9	ldr	x8, [x8]
+    593c:	a8 03 1a f8	stur	x8, [x29, #-0x60]
+    5940:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5944:	08 01 42 f9	ldr	x8, [x8, #0x400]
+    5948:	1f 05 00 b1	cmn	x8, #0x1
+    594c:	41 1c 00 54	b.ne	0x5cd4
+    5950:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5954:	00 fd 41 f9	ldr	x0, [x8, #0x3f8]
+    5958:	0f 09 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    595c:	f3 03 00 aa	mov	x19, x0
+    5960:	16 09 00 94	bl	0x7db8 ; symbol stub for: _objc_sync_enter
+    5964:	55 00 00 f0	adrp	x21, 11 ; 0x10000
+    5968:	a0 fa 41 f9	ldr	x0, [x21, #0x3f0]
+    596c:	80 00 00 b4	cbz	x0, 0x597c
+    5970:	09 09 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5974:	f9 03 00 aa	mov	x25, x0
+    5978:	c4 00 00 14	b	0x5c88
+    597c:	17 01 00 94	bl	0x5dd8
+    5980:	fd 03 1d aa	mov	x29, x29
+    5984:	07 09 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5988:	f4 03 00 aa	mov	x20, x0
+    598c:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5990:	00 ad 41 f9	ldr	x0, [x8, #0x358] ; Objc class ref: bad class ref
+    5994:	f1 08 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    5998:	e1 03 00 aa	mov	x1, x0
+    599c:	e0 03 14 aa	mov	x0, x20
+    59a0:	f1 08 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    59a4:	e0 0c 00 36	tbz	w0, #0x0, 0x5b40
+    59a8:	22 00 00 f0	adrp	x2, 7 ; 0xc000
+    59ac:	42 60 14 91	add	x2, x2, #0x518
+    59b0:	e0 03 14 aa	mov	x0, x20
+    59b4:	63 0a 00 94	bl	0x8340
+    59b8:	fd 03 1d aa	mov	x29, x29
+    59bc:	f9 08 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    59c0:	e0 17 00 f9	str	x0, [sp, #0x28]
+    59c4:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    59c8:	00 9d 41 f9	ldr	x0, [x8, #0x338] ; Objc class ref: bad class ref
+    59cc:	e3 08 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    59d0:	e1 03 00 aa	mov	x1, x0
+    59d4:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    59d8:	e3 08 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    59dc:	60 0b 00 36	tbz	w0, #0x0, 0x5b48
+    59e0:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    59e4:	77 09 00 94	bl	0x7fc0
+    59e8:	00 0b 00 b4	cbz	x0, 0x5b48
+    59ec:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    59f0:	00 b5 41 f9	ldr	x0, [x8, #0x368] ; Objc class ref: bad class ref
+    59f4:	1b 09 00 94	bl	0x7e60
+    59f8:	fd 03 1d aa	mov	x29, x29
+    59fc:	e9 08 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5a00:	f6 03 00 aa	mov	x22, x0
+    5a04:	00 e4 00 4f	movi.16b	v0, #0x0
+    5a08:	e0 83 04 ad	stp	q0, q0, [sp, #0x90]
+    5a0c:	e0 83 03 ad	stp	q0, q0, [sp, #0x70]
+    5a10:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    5a14:	e0 08 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5a18:	f7 03 00 aa	mov	x23, x0
+    5a1c:	e2 c3 01 91	add	x2, sp, #0x70
+    5a20:	a3 83 03 d1	sub	x3, x29, #0xe0
+    5a24:	04 02 80 52	mov	w4, #0x10
+    5a28:	6e 09 00 94	bl	0x7fe0
+    5a2c:	f8 03 00 aa	mov	x24, x0
+    5a30:	60 04 00 b4	cbz	x0, 0x5abc
+    5a34:	e8 43 40 f9	ldr	x8, [sp, #0x80]
+    5a38:	1b 01 40 f9	ldr	x27, [x8]
+    5a3c:	5c 00 00 f0	adrp	x28, 11 ; 0x10000
+    5a40:	1a 00 80 d2	mov	x26, #0x0
+    5a44:	e8 43 40 f9	ldr	x8, [sp, #0x80]
+    5a48:	08 01 40 f9	ldr	x8, [x8]
+    5a4c:	1f 01 1b eb	cmp	x8, x27
+    5a50:	60 00 00 54	b.eq	0x5a5c
+    5a54:	e0 03 17 aa	mov	x0, x23
+    5a58:	ba 08 00 94	bl	0x7d40 ; symbol stub for: _objc_enumerationMutation
+    5a5c:	e8 3f 40 f9	ldr	x8, [sp, #0x78]
+    5a60:	19 79 7a f8	ldr	x25, [x8, x26, lsl #3]
+    5a64:	80 bf 41 f9	ldr	x0, [x28, #0x378]
+    5a68:	bc 08 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    5a6c:	e1 03 00 aa	mov	x1, x0
+    5a70:	e0 03 19 aa	mov	x0, x25
+    5a74:	bc 08 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    5a78:	e0 00 00 36	tbz	w0, #0x0, 0x5a94
+    5a7c:	e0 03 19 aa	mov	x0, x25
+    5a80:	8a 01 00 94	bl	0x60a8
+    5a84:	80 00 00 37	tbnz	w0, #0x0, 0x5a94
+    5a88:	e0 03 16 aa	mov	x0, x22
+    5a8c:	e2 03 19 aa	mov	x2, x25
+    5a90:	ec 08 00 94	bl	0x7e40
+    5a94:	5a 07 00 91	add	x26, x26, #0x1
+    5a98:	1f 03 1a eb	cmp	x24, x26
+    5a9c:	41 fd ff 54	b.ne	0x5a44
+    5aa0:	e2 c3 01 91	add	x2, sp, #0x70
+    5aa4:	a3 83 03 d1	sub	x3, x29, #0xe0
+    5aa8:	e0 03 17 aa	mov	x0, x23
+    5aac:	04 02 80 52	mov	w4, #0x10
+    5ab0:	4c 09 00 94	bl	0x7fe0
+    5ab4:	f8 03 00 aa	mov	x24, x0
+    5ab8:	40 fc ff b5	cbnz	x0, 0x5a40
+    5abc:	e0 03 17 aa	mov	x0, x23
+    5ac0:	b2 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5ac4:	e0 03 16 aa	mov	x0, x22
+    5ac8:	3e 09 00 94	bl	0x7fc0
+    5acc:	20 04 00 b4	cbz	x0, 0x5b50
+    5ad0:	22 00 00 f0	adrp	x2, 7 ; 0xc000
+    5ad4:	42 60 0d 91	add	x2, x2, #0x358
+    5ad8:	e0 03 16 aa	mov	x0, x22
+    5adc:	51 0a 00 94	bl	0x8420
+    5ae0:	20 00 00 90	adrp	x0, 4 ; 0x9000
+    5ae4:	00 ec 0b 91	add	x0, x0, #0x2fb ; literal pool for: "LSBundleProxy"
+    5ae8:	99 08 00 94	bl	0x7d4c ; symbol stub for: _objc_getClass
+    5aec:	fd 08 00 94	bl	0x7ee0
+    5af0:	fd 03 1d aa	mov	x29, x29
+    5af4:	ab 08 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5af8:	e0 0b 00 f9	str	x0, [sp, #0x10]
+    5afc:	99 09 00 94	bl	0x8160
+    5b00:	fd 03 1d aa	mov	x29, x29
+    5b04:	a7 08 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5b08:	f9 03 00 aa	mov	x25, x0
+    5b0c:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5b10:	00 ad 41 f9	ldr	x0, [x8, #0x358] ; Objc class ref: bad class ref
+    5b14:	91 08 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    5b18:	e1 03 00 aa	mov	x1, x0
+    5b1c:	e0 03 19 aa	mov	x0, x25
+    5b20:	91 08 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    5b24:	a0 01 00 36	tbz	w0, #0x0, 0x5b58
+    5b28:	e0 0b 40 f9	ldr	x0, [sp, #0x10]
+    5b2c:	8d 09 00 94	bl	0x8160
+    5b30:	fd 03 1d aa	mov	x29, x29
+    5b34:	9b 08 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5b38:	e0 13 00 f9	str	x0, [sp, #0x20]
+    5b3c:	08 00 00 14	b	0x5b5c
+    5b40:	19 00 80 d2	mov	x25, #0x0
+    5b44:	4f 00 00 14	b	0x5c80
+    5b48:	19 00 80 d2	mov	x25, #0x0
+    5b4c:	4b 00 00 14	b	0x5c78
+    5b50:	19 00 80 d2	mov	x25, #0x0
+    5b54:	47 00 00 14	b	0x5c70
+    5b58:	ff 13 00 f9	str	xzr, [sp, #0x20]
+    5b5c:	e0 03 19 aa	mov	x0, x25
+    5b60:	8a 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5b64:	00 e4 00 4f	movi.16b	v0, #0x0
+    5b68:	e0 83 02 ad	stp	q0, q0, [sp, #0x50]
+    5b6c:	e0 83 01 ad	stp	q0, q0, [sp, #0x30]
+    5b70:	e0 03 16 aa	mov	x0, x22
+    5b74:	88 08 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5b78:	e2 c3 00 91	add	x2, sp, #0x30
+    5b7c:	e3 c3 02 91	add	x3, sp, #0xb0
+    5b80:	e0 0f 00 f9	str	x0, [sp, #0x18]
+    5b84:	04 02 80 52	mov	w4, #0x10
+    5b88:	16 09 00 94	bl	0x7fe0
+    5b8c:	fa 03 00 aa	mov	x26, x0
+    5b90:	e0 05 00 b4	cbz	x0, 0x5c4c
+    5b94:	e8 23 40 f9	ldr	x8, [sp, #0x40]
+    5b98:	19 01 40 f9	ldr	x25, [x8]
+    5b9c:	18 00 80 d2	mov	x24, #0x0
+    5ba0:	e8 23 40 f9	ldr	x8, [sp, #0x40]
+    5ba4:	08 01 40 f9	ldr	x8, [x8]
+    5ba8:	1f 01 19 eb	cmp	x8, x25
+    5bac:	60 00 00 54	b.eq	0x5bb8
+    5bb0:	e0 0f 40 f9	ldr	x0, [sp, #0x18]
+    5bb4:	63 08 00 94	bl	0x7d40 ; symbol stub for: _objc_enumerationMutation
+    5bb8:	e8 1f 40 f9	ldr	x8, [sp, #0x38]
+    5bbc:	1b 79 78 f8	ldr	x27, [x8, x24, lsl #3]
+    5bc0:	e0 13 40 f9	ldr	x0, [sp, #0x20]
+    5bc4:	e2 03 1b aa	mov	x2, x27
+    5bc8:	de 09 00 94	bl	0x8340
+    5bcc:	fd 03 1d aa	mov	x29, x29
+    5bd0:	74 08 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5bd4:	fc 03 00 aa	mov	x28, x0
+    5bd8:	40 03 00 b5	cbnz	x0, 0x5c40
+    5bdc:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5be0:	00 a1 41 f9	ldr	x0, [x8, #0x340] ; Objc class ref: bad class ref
+    5be4:	1f 09 00 94	bl	0x8060
+    5be8:	fd 03 1d aa	mov	x29, x29
+    5bec:	6d 08 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5bf0:	f7 03 00 aa	mov	x23, x0
+    5bf4:	e2 03 1b aa	mov	x2, x27
+    5bf8:	ca 08 00 94	bl	0x7f20
+    5bfc:	fd 03 1d aa	mov	x29, x29
+    5c00:	68 08 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5c04:	fc 03 00 aa	mov	x28, x0
+    5c08:	e0 03 17 aa	mov	x0, x23
+    5c0c:	5f 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5c10:	9c 01 00 b5	cbnz	x28, 0x5c40
+    5c14:	18 07 00 91	add	x24, x24, #0x1
+    5c18:	5f 03 18 eb	cmp	x26, x24
+    5c1c:	21 fc ff 54	b.ne	0x5ba0
+    5c20:	e2 c3 00 91	add	x2, sp, #0x30
+    5c24:	e3 c3 02 91	add	x3, sp, #0xb0
+    5c28:	e0 0f 40 f9	ldr	x0, [sp, #0x18]
+    5c2c:	04 02 80 52	mov	w4, #0x10
+    5c30:	ec 08 00 94	bl	0x7fe0
+    5c34:	fa 03 00 aa	mov	x26, x0
+    5c38:	20 fb ff b5	cbnz	x0, 0x5b9c
+    5c3c:	04 00 00 14	b	0x5c4c
+    5c40:	a0 fa 41 f9	ldr	x0, [x21, #0x3f0]
+    5c44:	bc fa 01 f9	str	x28, [x21, #0x3f0]
+    5c48:	50 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5c4c:	e0 0f 40 f9	ldr	x0, [sp, #0x18]
+    5c50:	4e 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5c54:	a0 fa 41 f9	ldr	x0, [x21, #0x3f0]
+    5c58:	4f 08 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5c5c:	f9 03 00 aa	mov	x25, x0
+    5c60:	e0 13 40 f9	ldr	x0, [sp, #0x20]
+    5c64:	49 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5c68:	e0 0b 40 f9	ldr	x0, [sp, #0x10]
+    5c6c:	47 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5c70:	e0 03 16 aa	mov	x0, x22
+    5c74:	45 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5c78:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    5c7c:	43 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5c80:	e0 03 14 aa	mov	x0, x20
+    5c84:	41 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5c88:	e0 03 13 aa	mov	x0, x19
+    5c8c:	4e 08 00 94	bl	0x7dc4 ; symbol stub for: _objc_sync_exit
+    5c90:	e0 03 13 aa	mov	x0, x19
+    5c94:	3d 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5c98:	a8 03 5a f8	ldur	x8, [x29, #-0x60]
+    5c9c:	29 00 00 f0	adrp	x9, 7 ; 0xc000
+    5ca0:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    5ca4:	29 01 40 f9	ldr	x9, [x9]
+    5ca8:	3f 01 08 eb	cmp	x9, x8
+    5cac:	81 01 00 54	b.ne	0x5cdc
+    5cb0:	e0 03 19 aa	mov	x0, x25
+    5cb4:	ff 03 07 91	add	sp, sp, #0x1c0
+    5cb8:	fd 7b 45 a9	ldp	x29, x30, [sp, #0x50]
+    5cbc:	f4 4f 44 a9	ldp	x20, x19, [sp, #0x40]
+    5cc0:	f6 57 43 a9	ldp	x22, x21, [sp, #0x30]
+    5cc4:	f8 5f 42 a9	ldp	x24, x23, [sp, #0x20]
+    5cc8:	fa 67 41 a9	ldp	x26, x25, [sp, #0x10]
+    5ccc:	fc 6f c6 a8	ldp	x28, x27, [sp], #0x60
+    5cd0:	19 08 00 14	b	0x7d34 ; symbol stub for: _objc_autoreleaseReturnValue
+    5cd4:	b0 07 00 94	bl	0x7b94
+    5cd8:	1e ff ff 17	b	0x5950
+    5cdc:	da 07 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    5ce0:	14 00 00 14	b	0x5d30
+    5ce4:	13 00 00 14	b	0x5d30
+    5ce8:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5cec:	16 00 00 14	b	0x5d44
+    5cf0:	1f 00 00 14	b	0x5d6c
+    5cf4:	19 00 00 14	b	0x5d58
+    5cf8:	05 00 00 14	b	0x5d0c
+    5cfc:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5d00:	e0 03 19 aa	mov	x0, x25
+    5d04:	21 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5d08:	0f 00 00 14	b	0x5d44
+    5d0c:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5d10:	1a 00 00 14	b	0x5d78
+    5d14:	07 00 00 14	b	0x5d30
+    5d18:	12 00 00 14	b	0x5d60
+    5d1c:	05 00 00 14	b	0x5d30
+    5d20:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5d24:	e0 03 17 aa	mov	x0, x23
+    5d28:	18 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5d2c:	02 00 00 14	b	0x5d34
+    5d30:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5d34:	e0 0f 40 f9	ldr	x0, [sp, #0x18]
+    5d38:	14 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5d3c:	e0 13 40 f9	ldr	x0, [sp, #0x20]
+    5d40:	12 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5d44:	e0 0b 40 f9	ldr	x0, [sp, #0x10]
+    5d48:	10 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5d4c:	0b 00 00 14	b	0x5d78
+    5d50:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5d54:	0f 00 00 14	b	0x5d90
+    5d58:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5d5c:	09 00 00 14	b	0x5d80
+    5d60:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5d64:	09 00 00 14	b	0x5d88
+    5d68:	01 00 00 14	b	0x5d6c
+    5d6c:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5d70:	e0 03 17 aa	mov	x0, x23
+    5d74:	05 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5d78:	e0 03 16 aa	mov	x0, x22
+    5d7c:	03 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5d80:	e0 17 40 f9	ldr	x0, [sp, #0x28]
+    5d84:	01 08 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5d88:	e0 03 14 aa	mov	x0, x20
+    5d8c:	ff 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5d90:	e0 03 13 aa	mov	x0, x19
+    5d94:	0c 08 00 94	bl	0x7dc4 ; symbol stub for: _objc_sync_exit
+    5d98:	e0 03 13 aa	mov	x0, x19
+    5d9c:	fb 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5da0:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    5da4:	a5 07 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    5da8:	a4 07 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    5dac:	fd 7b bf a9	stp	x29, x30, [sp, #-0x10]!
+    5db0:	fd 03 00 91	mov	x29, sp
+    5db4:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5db8:	00 b9 41 f9	ldr	x0, [x8, #0x370] ; Objc class ref: bad class ref
+    5dbc:	ed 07 00 94	bl	0x7d70 ; symbol stub for: _objc_opt_new
+    5dc0:	49 00 00 f0	adrp	x9, 11 ; 0x10000
+    5dc4:	28 fd 41 f9	ldr	x8, [x9, #0x3f8]
+    5dc8:	20 fd 01 f9	str	x0, [x9, #0x3f8]
+    5dcc:	e0 03 08 aa	mov	x0, x8
+    5dd0:	fd 7b c1 a8	ldp	x29, x30, [sp], #0x10
+    5dd4:	ed 07 00 14	b	0x7d88 ; symbol stub for: _objc_release
+    5dd8:	ff 03 05 d1	sub	sp, sp, #0x140
+    5ddc:	fc 6f 0e a9	stp	x28, x27, [sp, #0xe0]
+    5de0:	fa 67 0f a9	stp	x26, x25, [sp, #0xf0]
+    5de4:	f8 5f 10 a9	stp	x24, x23, [sp, #0x100]
+    5de8:	f6 57 11 a9	stp	x22, x21, [sp, #0x110]
+    5dec:	f4 4f 12 a9	stp	x20, x19, [sp, #0x120]
+    5df0:	fd 7b 13 a9	stp	x29, x30, [sp, #0x130]
+    5df4:	fd c3 04 91	add	x29, sp, #0x130
+    5df8:	28 00 00 f0	adrp	x8, 7 ; 0xc000
+    5dfc:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    5e00:	08 01 40 f9	ldr	x8, [x8]
+    5e04:	a8 03 1a f8	stur	x8, [x29, #-0x60]
+    5e08:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5e0c:	08 19 42 f9	ldr	x8, [x8, #0x430]
+    5e10:	1f 05 00 b1	cmn	x8, #0x1
+    5e14:	a1 10 00 54	b.ne	0x6028
+    5e18:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5e1c:	00 15 42 f9	ldr	x0, [x8, #0x428]
+    5e20:	dd 07 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5e24:	f3 03 00 aa	mov	x19, x0
+    5e28:	e4 07 00 94	bl	0x7db8 ; symbol stub for: _objc_sync_enter
+    5e2c:	5c 00 00 f0	adrp	x28, 11 ; 0x10000
+    5e30:	80 13 42 f9	ldr	x0, [x28, #0x420]
+    5e34:	80 00 00 b4	cbz	x0, 0x5e44
+    5e38:	d7 07 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5e3c:	f6 03 00 aa	mov	x22, x0
+    5e40:	67 00 00 14	b	0x5fdc
+    5e44:	20 00 00 90	adrp	x0, 4 ; 0x9000
+    5e48:	00 ec 0b 91	add	x0, x0, #0x2fb ; literal pool for: "LSBundleProxy"
+    5e4c:	c0 07 00 94	bl	0x7d4c ; symbol stub for: _objc_getClass
+    5e50:	24 08 00 94	bl	0x7ee0
+    5e54:	fd 03 1d aa	mov	x29, x29
+    5e58:	d2 07 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5e5c:	e0 03 00 f9	str	x0, [sp]
+    5e60:	a0 08 00 94	bl	0x80e0
+    5e64:	fd 03 1d aa	mov	x29, x29
+    5e68:	ce 07 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5e6c:	e0 07 00 f9	str	x0, [sp, #0x8]
+    5e70:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5e74:	00 ad 41 f9	ldr	x0, [x8, #0x358] ; Objc class ref: bad class ref
+    5e78:	b8 07 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    5e7c:	e1 03 00 aa	mov	x1, x0
+    5e80:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    5e84:	b8 07 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    5e88:	20 01 00 36	tbz	w0, #0x0, 0x5eac
+    5e8c:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    5e90:	4c 08 00 94	bl	0x7fc0
+    5e94:	c0 00 00 b4	cbz	x0, 0x5eac
+    5e98:	40 00 00 f0	adrp	x0, 11 ; 0x10000
+    5e9c:	00 80 10 91	add	x0, x0, #0x420
+    5ea0:	e1 07 40 f9	ldr	x1, [sp, #0x8]
+    5ea4:	c2 07 00 94	bl	0x7dac ; symbol stub for: _objc_storeStrong
+    5ea8:	46 00 00 14	b	0x5fc0
+    5eac:	00 00 80 d2	mov	x0, #0x0
+    5eb0:	5c 07 00 94	bl	0x7c20 ; symbol stub for: _SecTaskCreateFromSelf
+    5eb4:	f7 03 00 aa	mov	x23, x0
+    5eb8:	e0 07 00 b4	cbz	x0, 0x5fb4
+    5ebc:	48 00 00 f0	adrp	x8, 11 ; 0x10000
+    5ec0:	00 c1 41 f9	ldr	x0, [x8, #0x380] ; Objc class ref: bad class ref
+    5ec4:	6f 08 00 94	bl	0x8080
+    5ec8:	fd 03 1d aa	mov	x29, x29
+    5ecc:	b5 07 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    5ed0:	f6 03 00 aa	mov	x22, x0
+    5ed4:	00 e4 00 4f	movi.16b	v0, #0x0
+    5ed8:	e0 83 01 ad	stp	q0, q0, [sp, #0x30]
+    5edc:	e0 83 00 ad	stp	q0, q0, [sp, #0x10]
+    5ee0:	20 00 00 f0	adrp	x0, 7 ; 0xc000
+    5ee4:	00 20 1c 91	add	x0, x0, #0x708
+    5ee8:	e2 43 00 91	add	x2, sp, #0x10
+    5eec:	e3 43 01 91	add	x3, sp, #0x50
+    5ef0:	04 02 80 52	mov	w4, #0x10
+    5ef4:	3b 08 00 94	bl	0x7fe0
+    5ef8:	f9 03 00 aa	mov	x25, x0
+    5efc:	80 04 00 b4	cbz	x0, 0x5f8c
+    5f00:	e8 13 40 f9	ldr	x8, [sp, #0x20]
+    5f04:	14 01 40 f9	ldr	x20, [x8]
+    5f08:	38 00 00 f0	adrp	x24, 7 ; 0xc000
+    5f0c:	18 23 1c 91	add	x24, x24, #0x708
+    5f10:	15 00 80 d2	mov	x21, #0x0
+    5f14:	e8 13 40 f9	ldr	x8, [sp, #0x20]
+    5f18:	08 01 40 f9	ldr	x8, [x8]
+    5f1c:	1f 01 14 eb	cmp	x8, x20
+    5f20:	60 00 00 54	b.eq	0x5f2c
+    5f24:	e0 03 18 aa	mov	x0, x24
+    5f28:	86 07 00 94	bl	0x7d40 ; symbol stub for: _objc_enumerationMutation
+    5f2c:	e8 0f 40 f9	ldr	x8, [sp, #0x18]
+    5f30:	1b 79 75 f8	ldr	x27, [x8, x21, lsl #3]
+    5f34:	e0 03 17 aa	mov	x0, x23
+    5f38:	e1 03 1b aa	mov	x1, x27
+    5f3c:	02 00 80 d2	mov	x2, #0x0
+    5f40:	35 07 00 94	bl	0x7c14 ; symbol stub for: _SecTaskCopyValueForEntitlement
+    5f44:	fa 03 00 aa	mov	x26, x0
+    5f48:	e0 00 00 b4	cbz	x0, 0x5f64
+    5f4c:	e0 03 16 aa	mov	x0, x22
+    5f50:	e2 03 1a aa	mov	x2, x26
+    5f54:	e3 03 1b aa	mov	x3, x27
+    5f58:	22 09 00 94	bl	0x83e0
+    5f5c:	e0 03 1a aa	mov	x0, x26
+    5f60:	8a 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5f64:	b5 06 00 91	add	x21, x21, #0x1
+    5f68:	3f 03 15 eb	cmp	x25, x21
+    5f6c:	41 fd ff 54	b.ne	0x5f14
+    5f70:	e2 43 00 91	add	x2, sp, #0x10
+    5f74:	e3 43 01 91	add	x3, sp, #0x50
+    5f78:	e0 03 18 aa	mov	x0, x24
+    5f7c:	04 02 80 52	mov	w4, #0x10
+    5f80:	18 08 00 94	bl	0x7fe0
+    5f84:	f9 03 00 aa	mov	x25, x0
+    5f88:	40 fc ff b5	cbnz	x0, 0x5f10
+    5f8c:	e0 03 17 aa	mov	x0, x23
+    5f90:	18 07 00 94	bl	0x7bf0 ; symbol stub for: _CFRelease
+    5f94:	e0 03 16 aa	mov	x0, x22
+    5f98:	0a 08 00 94	bl	0x7fc0
+    5f9c:	1f 00 00 f1	cmp	x0, #0x0
+    5fa0:	e0 03 96 9a	csel	x0, xzr, x22, eq
+    5fa4:	7c 07 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5fa8:	f7 03 00 aa	mov	x23, x0
+    5fac:	e0 03 16 aa	mov	x0, x22
+    5fb0:	76 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5fb4:	80 13 42 f9	ldr	x0, [x28, #0x420]
+    5fb8:	97 13 02 f9	str	x23, [x28, #0x420]
+    5fbc:	73 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5fc0:	80 13 42 f9	ldr	x0, [x28, #0x420]
+    5fc4:	74 07 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    5fc8:	f6 03 00 aa	mov	x22, x0
+    5fcc:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    5fd0:	6e 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5fd4:	e0 03 40 f9	ldr	x0, [sp]
+    5fd8:	6c 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5fdc:	e0 03 13 aa	mov	x0, x19
+    5fe0:	79 07 00 94	bl	0x7dc4 ; symbol stub for: _objc_sync_exit
+    5fe4:	e0 03 13 aa	mov	x0, x19
+    5fe8:	68 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    5fec:	a8 03 5a f8	ldur	x8, [x29, #-0x60]
+    5ff0:	29 00 00 f0	adrp	x9, 7 ; 0xc000
+    5ff4:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    5ff8:	29 01 40 f9	ldr	x9, [x9]
+    5ffc:	3f 01 08 eb	cmp	x9, x8
+    6000:	81 01 00 54	b.ne	0x6030
+    6004:	e0 03 16 aa	mov	x0, x22
+    6008:	fd 7b 53 a9	ldp	x29, x30, [sp, #0x130]
+    600c:	f4 4f 52 a9	ldp	x20, x19, [sp, #0x120]
+    6010:	f6 57 51 a9	ldp	x22, x21, [sp, #0x110]
+    6014:	f8 5f 50 a9	ldp	x24, x23, [sp, #0x100]
+    6018:	fa 67 4f a9	ldp	x26, x25, [sp, #0xf0]
+    601c:	fc 6f 4e a9	ldp	x28, x27, [sp, #0xe0]
+    6020:	ff 03 05 91	add	sp, sp, #0x140
+    6024:	44 07 00 14	b	0x7d34 ; symbol stub for: _objc_autoreleaseReturnValue
+    6028:	e0 06 00 94	bl	0x7ba8
+    602c:	7b ff ff 17	b	0x5e18
+    6030:	05 07 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    6034:	0e 00 00 14	b	0x606c
+    6038:	0d 00 00 14	b	0x606c
+    603c:	f7 03 00 aa	mov	x23, x0
+    6040:	10 00 00 14	b	0x6080
+    6044:	f7 03 00 aa	mov	x23, x0
+    6048:	10 00 00 14	b	0x6088
+    604c:	f7 03 00 aa	mov	x23, x0
+    6050:	0a 00 00 14	b	0x6078
+    6054:	06 00 00 14	b	0x606c
+    6058:	05 00 00 14	b	0x606c
+    605c:	f7 03 00 aa	mov	x23, x0
+    6060:	e0 03 1a aa	mov	x0, x26
+    6064:	49 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6068:	02 00 00 14	b	0x6070
+    606c:	f7 03 00 aa	mov	x23, x0
+    6070:	e0 03 16 aa	mov	x0, x22
+    6074:	45 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6078:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    607c:	43 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6080:	e0 03 40 f9	ldr	x0, [sp]
+    6084:	41 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6088:	e0 03 13 aa	mov	x0, x19
+    608c:	4e 07 00 94	bl	0x7dc4 ; symbol stub for: _objc_sync_exit
+    6090:	e0 03 13 aa	mov	x0, x19
+    6094:	3d 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6098:	02 00 00 14	b	0x60a0
+    609c:	f7 03 00 aa	mov	x23, x0
+    60a0:	e0 03 17 aa	mov	x0, x23
+    60a4:	e5 06 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    60a8:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    60ac:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    60b0:	fd 43 00 91	add	x29, sp, #0x10
+    60b4:	38 07 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    60b8:	f3 03 00 aa	mov	x19, x0
+    60bc:	22 00 00 d0	adrp	x2, 6 ; 0xc000
+    60c0:	42 60 16 91	add	x2, x2, #0x598
+    60c4:	2f 08 00 94	bl	0x8180
+    60c8:	60 00 00 36	tbz	w0, #0x0, 0x60d4
+    60cc:	34 00 80 52	mov	w20, #0x1
+    60d0:	06 00 00 14	b	0x60e8
+    60d4:	22 00 00 d0	adrp	x2, 6 ; 0xc000
+    60d8:	42 e0 16 91	add	x2, x2, #0x5b8
+    60dc:	e0 03 13 aa	mov	x0, x19
+    60e0:	28 08 00 94	bl	0x8180
+    60e4:	f4 03 00 aa	mov	x20, x0
+    60e8:	e0 03 13 aa	mov	x0, x19
+    60ec:	27 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    60f0:	e0 03 14 aa	mov	x0, x20
+    60f4:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    60f8:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    60fc:	c0 03 5f d6	ret
+    6100:	f4 03 00 aa	mov	x20, x0
+    6104:	e0 03 13 aa	mov	x0, x19
+    6108:	20 07 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    610c:	e0 03 14 aa	mov	x0, x20
+    6110:	ca 06 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    6114:	e0 03 01 aa	mov	x0, x1
+    6118:	43 00 80 52	mov	w3, #0x2
+    611c:	79 07 00 14	b	0x7f00
+__Z24msgpProcessHoldsAppGroupP8NSString:
+    6120:	ff c3 04 d1	sub	sp, sp, #0x130
+    6124:	fc 6f 0d a9	stp	x28, x27, [sp, #0xd0]
+    6128:	fa 67 0e a9	stp	x26, x25, [sp, #0xe0]
+    612c:	f8 5f 0f a9	stp	x24, x23, [sp, #0xf0]
+    6130:	f6 57 10 a9	stp	x22, x21, [sp, #0x100]
+    6134:	f4 4f 11 a9	stp	x20, x19, [sp, #0x110]
+    6138:	fd 7b 12 a9	stp	x29, x30, [sp, #0x120]
+    613c:	fd 83 04 91	add	x29, sp, #0x120
+    6140:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6144:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    6148:	08 01 40 f9	ldr	x8, [x8]
+    614c:	a8 83 1a f8	stur	x8, [x29, #-0x58]
+    6150:	11 07 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6154:	f3 03 00 aa	mov	x19, x0
+    6158:	58 00 00 d0	adrp	x24, 10 ; 0x10000
+    615c:	00 bf 41 f9	ldr	x0, [x24, #0x378] ; Objc class ref: bad class ref
+    6160:	fe 06 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    6164:	e1 03 00 aa	mov	x1, x0
+    6168:	e0 03 13 aa	mov	x0, x19
+    616c:	fe 06 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    6170:	60 08 00 36	tbz	w0, #0x0, 0x627c
+    6174:	e0 03 13 aa	mov	x0, x19
+    6178:	3a 08 00 94	bl	0x8260
+    617c:	00 08 00 b4	cbz	x0, 0x627c
+    6180:	16 ff ff 97	bl	0x5dd8
+    6184:	fd 03 1d aa	mov	x29, x29
+    6188:	06 07 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    618c:	f5 03 00 aa	mov	x21, x0
+    6190:	22 00 00 d0	adrp	x2, 6 ; 0xc000
+    6194:	42 60 14 91	add	x2, x2, #0x518
+    6198:	6a 08 00 94	bl	0x8340
+    619c:	fd 03 1d aa	mov	x29, x29
+    61a0:	00 07 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    61a4:	f4 03 00 aa	mov	x20, x0
+    61a8:	e0 03 15 aa	mov	x0, x21
+    61ac:	f7 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    61b0:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    61b4:	00 9d 41 f9	ldr	x0, [x8, #0x338] ; Objc class ref: bad class ref
+    61b8:	e8 06 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    61bc:	e1 03 00 aa	mov	x1, x0
+    61c0:	e0 03 14 aa	mov	x0, x20
+    61c4:	e8 06 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    61c8:	e0 05 00 36	tbz	w0, #0x0, 0x6284
+    61cc:	00 e4 00 4f	movi.16b	v0, #0x0
+    61d0:	e0 03 01 ad	stp	q0, q0, [sp, #0x20]
+    61d4:	e0 03 00 ad	stp	q0, q0, [sp]
+    61d8:	e0 03 14 aa	mov	x0, x20
+    61dc:	ee 06 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    61e0:	f5 03 00 aa	mov	x21, x0
+    61e4:	e2 03 00 91	mov	x2, sp
+    61e8:	e3 23 01 91	add	x3, sp, #0x48
+    61ec:	04 02 80 52	mov	w4, #0x10
+    61f0:	7c 07 00 94	bl	0x7fe0
+    61f4:	f6 03 00 aa	mov	x22, x0
+    61f8:	c0 04 00 b4	cbz	x0, 0x6290
+    61fc:	e8 0b 40 f9	ldr	x8, [sp, #0x10]
+    6200:	19 01 40 f9	ldr	x25, [x8]
+    6204:	1a 00 80 d2	mov	x26, #0x0
+    6208:	e8 0b 40 f9	ldr	x8, [sp, #0x10]
+    620c:	08 01 40 f9	ldr	x8, [x8]
+    6210:	1f 01 19 eb	cmp	x8, x25
+    6214:	60 00 00 54	b.eq	0x6220
+    6218:	e0 03 15 aa	mov	x0, x21
+    621c:	c9 06 00 94	bl	0x7d40 ; symbol stub for: _objc_enumerationMutation
+    6220:	e8 07 40 f9	ldr	x8, [sp, #0x8]
+    6224:	17 79 7a f8	ldr	x23, [x8, x26, lsl #3]
+    6228:	00 bf 41 f9	ldr	x0, [x24, #0x378]
+    622c:	cb 06 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    6230:	e1 03 00 aa	mov	x1, x0
+    6234:	e0 03 17 aa	mov	x0, x23
+    6238:	cb 06 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    623c:	a0 00 00 36	tbz	w0, #0x0, 0x6250
+    6240:	e0 03 17 aa	mov	x0, x23
+    6244:	e2 03 13 aa	mov	x2, x19
+    6248:	f6 07 00 94	bl	0x8220
+    624c:	00 02 00 37	tbnz	w0, #0x0, 0x628c
+    6250:	5a 07 00 91	add	x26, x26, #0x1
+    6254:	df 02 1a eb	cmp	x22, x26
+    6258:	81 fd ff 54	b.ne	0x6208
+    625c:	e2 03 00 91	mov	x2, sp
+    6260:	e3 23 01 91	add	x3, sp, #0x48
+    6264:	e0 03 15 aa	mov	x0, x21
+    6268:	04 02 80 52	mov	w4, #0x10
+    626c:	5d 07 00 94	bl	0x7fe0
+    6270:	f6 03 00 aa	mov	x22, x0
+    6274:	80 fc ff b5	cbnz	x0, 0x6204
+    6278:	06 00 00 14	b	0x6290
+    627c:	16 00 80 52	mov	w22, #0x0
+    6280:	08 00 00 14	b	0x62a0
+    6284:	16 00 80 52	mov	w22, #0x0
+    6288:	04 00 00 14	b	0x6298
+    628c:	36 00 80 52	mov	w22, #0x1
+    6290:	e0 03 15 aa	mov	x0, x21
+    6294:	bd 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6298:	e0 03 14 aa	mov	x0, x20
+    629c:	bb 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    62a0:	e0 03 13 aa	mov	x0, x19
+    62a4:	b9 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    62a8:	a8 83 5a f8	ldur	x8, [x29, #-0x58]
+    62ac:	29 00 00 d0	adrp	x9, 6 ; 0xc000
+    62b0:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    62b4:	29 01 40 f9	ldr	x9, [x9]
+    62b8:	3f 01 08 eb	cmp	x9, x8
+    62bc:	41 01 00 54	b.ne	0x62e4
+    62c0:	e0 03 16 aa	mov	x0, x22
+    62c4:	fd 7b 52 a9	ldp	x29, x30, [sp, #0x120]
+    62c8:	f4 4f 51 a9	ldp	x20, x19, [sp, #0x110]
+    62cc:	f6 57 50 a9	ldp	x22, x21, [sp, #0x100]
+    62d0:	f8 5f 4f a9	ldp	x24, x23, [sp, #0xf0]
+    62d4:	fa 67 4e a9	ldp	x26, x25, [sp, #0xe0]
+    62d8:	fc 6f 4d a9	ldp	x28, x27, [sp, #0xd0]
+    62dc:	ff c3 04 91	add	sp, sp, #0x130
+    62e0:	c0 03 5f d6	ret
+    62e4:	58 06 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    62e8:	0b 00 00 14	b	0x6314
+    62ec:	0a 00 00 14	b	0x6314
+    62f0:	f6 03 00 aa	mov	x22, x0
+    62f4:	e0 03 15 aa	mov	x0, x21
+    62f8:	a4 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    62fc:	0b 00 00 14	b	0x6328
+    6300:	03 00 00 14	b	0x630c
+    6304:	f6 03 00 aa	mov	x22, x0
+    6308:	06 00 00 14	b	0x6320
+    630c:	f6 03 00 aa	mov	x22, x0
+    6310:	06 00 00 14	b	0x6328
+    6314:	f6 03 00 aa	mov	x22, x0
+    6318:	e0 03 15 aa	mov	x0, x21
+    631c:	9b 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6320:	e0 03 14 aa	mov	x0, x20
+    6324:	99 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6328:	e0 03 13 aa	mov	x0, x19
+    632c:	97 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6330:	02 00 00 14	b	0x6338
+    6334:	f6 03 00 aa	mov	x22, x0
+    6338:	e0 03 16 aa	mov	x0, x22
+    633c:	3f 06 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+__Z29msgpProcessHoldsKeychainGroupP8NSString:
+    6340:	ff 03 05 d1	sub	sp, sp, #0x140
+    6344:	fc 6f 0e a9	stp	x28, x27, [sp, #0xe0]
+    6348:	fa 67 0f a9	stp	x26, x25, [sp, #0xf0]
+    634c:	f8 5f 10 a9	stp	x24, x23, [sp, #0x100]
+    6350:	f6 57 11 a9	stp	x22, x21, [sp, #0x110]
+    6354:	f4 4f 12 a9	stp	x20, x19, [sp, #0x120]
+    6358:	fd 7b 13 a9	stp	x29, x30, [sp, #0x130]
+    635c:	fd c3 04 91	add	x29, sp, #0x130
+    6360:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6364:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    6368:	08 01 40 f9	ldr	x8, [x8]
+    636c:	a8 03 1a f8	stur	x8, [x29, #-0x60]
+    6370:	89 06 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6374:	f3 03 00 aa	mov	x19, x0
+    6378:	5c 00 00 d0	adrp	x28, 10 ; 0x10000
+    637c:	80 bf 41 f9	ldr	x0, [x28, #0x378] ; Objc class ref: bad class ref
+    6380:	76 06 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    6384:	e1 03 00 aa	mov	x1, x0
+    6388:	e0 03 13 aa	mov	x0, x19
+    638c:	76 06 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    6390:	40 0c 00 36	tbz	w0, #0x0, 0x6518
+    6394:	e0 03 13 aa	mov	x0, x19
+    6398:	b2 07 00 94	bl	0x8260
+    639c:	e0 0b 00 b4	cbz	x0, 0x6518
+    63a0:	8e fe ff 97	bl	0x5dd8
+    63a4:	fd 03 1d aa	mov	x29, x29
+    63a8:	7e 06 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    63ac:	f5 03 00 aa	mov	x21, x0
+    63b0:	22 00 00 d0	adrp	x2, 6 ; 0xc000
+    63b4:	42 e0 14 91	add	x2, x2, #0x538
+    63b8:	e2 07 00 94	bl	0x8340
+    63bc:	fd 03 1d aa	mov	x29, x29
+    63c0:	78 06 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    63c4:	e0 07 00 f9	str	x0, [sp, #0x8]
+    63c8:	e0 03 15 aa	mov	x0, x21
+    63cc:	6f 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    63d0:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    63d4:	00 9d 41 f9	ldr	x0, [x8, #0x338] ; Objc class ref: bad class ref
+    63d8:	60 06 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    63dc:	e1 03 00 aa	mov	x1, x0
+    63e0:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    63e4:	60 06 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    63e8:	c0 09 00 36	tbz	w0, #0x0, 0x6520
+    63ec:	00 e4 00 4f	movi.16b	v0, #0x0
+    63f0:	e0 83 01 ad	stp	q0, q0, [sp, #0x30]
+    63f4:	e0 83 00 ad	stp	q0, q0, [sp, #0x10]
+    63f8:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    63fc:	66 06 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6400:	f5 03 00 aa	mov	x21, x0
+    6404:	e2 43 00 91	add	x2, sp, #0x10
+    6408:	e3 43 01 91	add	x3, sp, #0x50
+    640c:	04 02 80 52	mov	w4, #0x10
+    6410:	f4 06 00 94	bl	0x7fe0
+    6414:	f8 03 00 aa	mov	x24, x0
+    6418:	c0 07 00 b4	cbz	x0, 0x6510
+    641c:	e8 13 40 f9	ldr	x8, [sp, #0x20]
+    6420:	14 01 40 f9	ldr	x20, [x8]
+    6424:	36 00 00 d0	adrp	x22, 6 ; 0xc000
+    6428:	d6 62 15 91	add	x22, x22, #0x558
+    642c:	17 00 80 d2	mov	x23, #0x0
+    6430:	e8 13 40 f9	ldr	x8, [sp, #0x20]
+    6434:	08 01 40 f9	ldr	x8, [x8]
+    6438:	1f 01 14 eb	cmp	x8, x20
+    643c:	60 00 00 54	b.eq	0x6448
+    6440:	e0 03 15 aa	mov	x0, x21
+    6444:	3f 06 00 94	bl	0x7d40 ; symbol stub for: _objc_enumerationMutation
+    6448:	e8 0f 40 f9	ldr	x8, [sp, #0x18]
+    644c:	19 79 77 f8	ldr	x25, [x8, x23, lsl #3]
+    6450:	80 bf 41 f9	ldr	x0, [x28, #0x378]
+    6454:	41 06 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    6458:	e1 03 00 aa	mov	x1, x0
+    645c:	e0 03 19 aa	mov	x0, x25
+    6460:	41 06 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    6464:	20 04 00 36	tbz	w0, #0x0, 0x64e8
+    6468:	e0 03 19 aa	mov	x0, x25
+    646c:	4a 06 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6470:	f9 03 00 aa	mov	x25, x0
+    6474:	e2 03 13 aa	mov	x2, x19
+    6478:	6a 07 00 94	bl	0x8220
+    647c:	60 05 00 37	tbnz	w0, #0x0, 0x6528
+    6480:	e0 03 19 aa	mov	x0, x25
+    6484:	e2 03 16 aa	mov	x2, x22
+    6488:	66 07 00 94	bl	0x8220
+    648c:	e0 04 00 37	tbnz	w0, #0x0, 0x6528
+    6490:	e0 03 19 aa	mov	x0, x25
+    6494:	22 00 00 d0	adrp	x2, 6 ; 0xc000
+    6498:	42 e0 15 91	add	x2, x2, #0x578
+    649c:	41 07 00 94	bl	0x81a0
+    64a0:	00 02 00 34	cbz	w0, 0x64e0
+    64a4:	e0 03 19 aa	mov	x0, x25
+    64a8:	6e 07 00 94	bl	0x8260
+    64ac:	02 04 00 d1	sub	x2, x0, #0x1
+    64b0:	e0 03 19 aa	mov	x0, x25
+    64b4:	eb 07 00 94	bl	0x8460
+    64b8:	fd 03 1d aa	mov	x29, x29
+    64bc:	39 06 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    64c0:	fa 03 00 aa	mov	x26, x0
+    64c4:	e0 03 13 aa	mov	x0, x19
+    64c8:	e2 03 1a aa	mov	x2, x26
+    64cc:	2d 07 00 94	bl	0x8180
+    64d0:	fb 03 00 aa	mov	x27, x0
+    64d4:	e0 03 1a aa	mov	x0, x26
+    64d8:	2c 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    64dc:	7b 02 00 37	tbnz	w27, #0x0, 0x6528
+    64e0:	e0 03 19 aa	mov	x0, x25
+    64e4:	29 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    64e8:	f7 06 00 91	add	x23, x23, #0x1
+    64ec:	1f 03 17 eb	cmp	x24, x23
+    64f0:	01 fa ff 54	b.ne	0x6430
+    64f4:	e2 43 00 91	add	x2, sp, #0x10
+    64f8:	e3 43 01 91	add	x3, sp, #0x50
+    64fc:	e0 03 15 aa	mov	x0, x21
+    6500:	04 02 80 52	mov	w4, #0x10
+    6504:	b7 06 00 94	bl	0x7fe0
+    6508:	f8 03 00 aa	mov	x24, x0
+    650c:	00 f9 ff b5	cbnz	x0, 0x642c
+    6510:	16 00 80 52	mov	w22, #0x0
+    6514:	08 00 00 14	b	0x6534
+    6518:	16 00 80 52	mov	w22, #0x0
+    651c:	0a 00 00 14	b	0x6544
+    6520:	16 00 80 52	mov	w22, #0x0
+    6524:	06 00 00 14	b	0x653c
+    6528:	e0 03 19 aa	mov	x0, x25
+    652c:	17 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6530:	36 00 80 52	mov	w22, #0x1
+    6534:	e0 03 15 aa	mov	x0, x21
+    6538:	14 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    653c:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    6540:	12 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6544:	e0 03 13 aa	mov	x0, x19
+    6548:	10 06 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    654c:	a8 03 5a f8	ldur	x8, [x29, #-0x60]
+    6550:	29 00 00 d0	adrp	x9, 6 ; 0xc000
+    6554:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    6558:	29 01 40 f9	ldr	x9, [x9]
+    655c:	3f 01 08 eb	cmp	x9, x8
+    6560:	41 01 00 54	b.ne	0x6588
+    6564:	e0 03 16 aa	mov	x0, x22
+    6568:	fd 7b 53 a9	ldp	x29, x30, [sp, #0x130]
+    656c:	f4 4f 52 a9	ldp	x20, x19, [sp, #0x120]
+    6570:	f6 57 51 a9	ldp	x22, x21, [sp, #0x110]
+    6574:	f8 5f 50 a9	ldp	x24, x23, [sp, #0x100]
+    6578:	fa 67 4f a9	ldp	x26, x25, [sp, #0xf0]
+    657c:	fc 6f 4e a9	ldp	x28, x27, [sp, #0xe0]
+    6580:	ff 03 05 91	add	sp, sp, #0x140
+    6584:	c0 03 5f d6	ret
+    6588:	af 05 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    658c:	14 00 00 14	b	0x65dc
+    6590:	13 00 00 14	b	0x65dc
+    6594:	f6 03 00 aa	mov	x22, x0
+    6598:	e0 03 15 aa	mov	x0, x21
+    659c:	fb 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    65a0:	14 00 00 14	b	0x65f0
+    65a4:	08 00 00 14	b	0x65c4
+    65a8:	f6 03 00 aa	mov	x22, x0
+    65ac:	e0 03 1a aa	mov	x0, x26
+    65b0:	f6 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    65b4:	07 00 00 14	b	0x65d0
+    65b8:	f6 03 00 aa	mov	x22, x0
+    65bc:	0b 00 00 14	b	0x65e8
+    65c0:	03 00 00 14	b	0x65cc
+    65c4:	f6 03 00 aa	mov	x22, x0
+    65c8:	0a 00 00 14	b	0x65f0
+    65cc:	f6 03 00 aa	mov	x22, x0
+    65d0:	e0 03 19 aa	mov	x0, x25
+    65d4:	ed 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    65d8:	02 00 00 14	b	0x65e0
+    65dc:	f6 03 00 aa	mov	x22, x0
+    65e0:	e0 03 15 aa	mov	x0, x21
+    65e4:	e9 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    65e8:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    65ec:	e7 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    65f0:	e0 03 13 aa	mov	x0, x19
+    65f4:	e5 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    65f8:	02 00 00 14	b	0x6600
+    65fc:	f6 03 00 aa	mov	x22, x0
+    6600:	e0 03 16 aa	mov	x0, x22
+    6604:	8d 05 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+__Z34msgpProcessHasOriginalEntitlementsv:
+    6608:	ff c3 04 d1	sub	sp, sp, #0x130
+    660c:	fc 6f 0d a9	stp	x28, x27, [sp, #0xd0]
+    6610:	fa 67 0e a9	stp	x26, x25, [sp, #0xe0]
+    6614:	f8 5f 0f a9	stp	x24, x23, [sp, #0xf0]
+    6618:	f6 57 10 a9	stp	x22, x21, [sp, #0x100]
+    661c:	f4 4f 11 a9	stp	x20, x19, [sp, #0x110]
+    6620:	fd 7b 12 a9	stp	x29, x30, [sp, #0x120]
+    6624:	fd 83 04 91	add	x29, sp, #0x120
+    6628:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    662c:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    6630:	08 01 40 f9	ldr	x8, [x8]
+    6634:	a8 03 1a f8	stur	x8, [x29, #-0x60]
+    6638:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    663c:	08 0d 42 f9	ldr	x8, [x8, #0x418]
+    6640:	1f 05 00 b1	cmn	x8, #0x1
+    6644:	c1 0d 00 54	b.ne	0x67fc
+    6648:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    664c:	00 09 42 f9	ldr	x0, [x8, #0x410]
+    6650:	d1 05 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6654:	f3 03 00 aa	mov	x19, x0
+    6658:	d8 05 00 94	bl	0x7db8 ; symbol stub for: _objc_sync_enter
+    665c:	59 00 00 d0	adrp	x25, 10 ; 0x10000
+    6660:	28 27 50 39	ldrb	w8, [x25, #0x409]
+    6664:	1f 05 00 71	cmp	w8, #0x1
+    6668:	81 00 00 54	b.ne	0x6678
+    666c:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    6670:	16 21 50 39	ldrb	w22, [x8, #0x408]
+    6674:	4f 00 00 14	b	0x67b0
+    6678:	d8 fd ff 97	bl	0x5dd8
+    667c:	fd 03 1d aa	mov	x29, x29
+    6680:	c8 05 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6684:	f4 03 00 aa	mov	x20, x0
+    6688:	60 07 00 b4	cbz	x0, 0x6774
+    668c:	22 00 00 d0	adrp	x2, 6 ; 0xc000
+    6690:	42 60 14 91	add	x2, x2, #0x518
+    6694:	e0 03 14 aa	mov	x0, x20
+    6698:	2a 07 00 94	bl	0x8340
+    669c:	fd 03 1d aa	mov	x29, x29
+    66a0:	c0 05 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    66a4:	f5 03 00 aa	mov	x21, x0
+    66a8:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    66ac:	00 9d 41 f9	ldr	x0, [x8, #0x338] ; Objc class ref: bad class ref
+    66b0:	aa 05 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    66b4:	e1 03 00 aa	mov	x1, x0
+    66b8:	e0 03 15 aa	mov	x0, x21
+    66bc:	aa 05 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    66c0:	80 06 00 36	tbz	w0, #0x0, 0x6790
+    66c4:	00 e4 00 4f	movi.16b	v0, #0x0
+    66c8:	e0 03 01 ad	stp	q0, q0, [sp, #0x20]
+    66cc:	e0 03 00 ad	stp	q0, q0, [sp]
+    66d0:	e0 03 15 aa	mov	x0, x21
+    66d4:	b0 05 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    66d8:	f6 03 00 aa	mov	x22, x0
+    66dc:	e2 03 00 91	mov	x2, sp
+    66e0:	e3 03 01 91	add	x3, sp, #0x40
+    66e4:	04 02 80 52	mov	w4, #0x10
+    66e8:	3e 06 00 94	bl	0x7fe0
+    66ec:	f7 03 00 aa	mov	x23, x0
+    66f0:	c0 04 00 b4	cbz	x0, 0x6788
+    66f4:	e8 0b 40 f9	ldr	x8, [sp, #0x10]
+    66f8:	1b 01 40 f9	ldr	x27, [x8]
+    66fc:	5c 00 00 d0	adrp	x28, 10 ; 0x10000
+    6700:	1a 00 80 d2	mov	x26, #0x0
+    6704:	e8 0b 40 f9	ldr	x8, [sp, #0x10]
+    6708:	08 01 40 f9	ldr	x8, [x8]
+    670c:	1f 01 1b eb	cmp	x8, x27
+    6710:	60 00 00 54	b.eq	0x671c
+    6714:	e0 03 16 aa	mov	x0, x22
+    6718:	8a 05 00 94	bl	0x7d40 ; symbol stub for: _objc_enumerationMutation
+    671c:	e8 07 40 f9	ldr	x8, [sp, #0x8]
+    6720:	18 79 7a f8	ldr	x24, [x8, x26, lsl #3]
+    6724:	80 bf 41 f9	ldr	x0, [x28, #0x378]
+    6728:	8c 05 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    672c:	e1 03 00 aa	mov	x1, x0
+    6730:	e0 03 18 aa	mov	x0, x24
+    6734:	8c 05 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    6738:	80 00 00 36	tbz	w0, #0x0, 0x6748
+    673c:	e0 03 18 aa	mov	x0, x24
+    6740:	5a fe ff 97	bl	0x60a8
+    6744:	c0 01 00 35	cbnz	w0, 0x677c
+    6748:	5a 07 00 91	add	x26, x26, #0x1
+    674c:	ff 02 1a eb	cmp	x23, x26
+    6750:	a1 fd ff 54	b.ne	0x6704
+    6754:	e2 03 00 91	mov	x2, sp
+    6758:	e3 03 01 91	add	x3, sp, #0x40
+    675c:	e0 03 16 aa	mov	x0, x22
+    6760:	04 02 80 52	mov	w4, #0x10
+    6764:	1f 06 00 94	bl	0x7fe0
+    6768:	f7 03 00 aa	mov	x23, x0
+    676c:	a0 fc ff b5	cbnz	x0, 0x6700
+    6770:	06 00 00 14	b	0x6788
+    6774:	16 00 80 52	mov	w22, #0x0
+    6778:	0c 00 00 14	b	0x67a8
+    677c:	28 00 80 52	mov	w8, #0x1
+    6780:	49 00 00 d0	adrp	x9, 10 ; 0x10000
+    6784:	28 21 10 39	strb	w8, [x9, #0x408]
+    6788:	e0 03 16 aa	mov	x0, x22
+    678c:	7f 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6790:	28 00 80 52	mov	w8, #0x1
+    6794:	28 27 10 39	strb	w8, [x25, #0x409]
+    6798:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    679c:	16 21 50 39	ldrb	w22, [x8, #0x408]
+    67a0:	e0 03 15 aa	mov	x0, x21
+    67a4:	79 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    67a8:	e0 03 14 aa	mov	x0, x20
+    67ac:	77 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    67b0:	e0 03 13 aa	mov	x0, x19
+    67b4:	84 05 00 94	bl	0x7dc4 ; symbol stub for: _objc_sync_exit
+    67b8:	e0 03 13 aa	mov	x0, x19
+    67bc:	73 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    67c0:	a8 03 5a f8	ldur	x8, [x29, #-0x60]
+    67c4:	29 00 00 d0	adrp	x9, 6 ; 0xc000
+    67c8:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    67cc:	29 01 40 f9	ldr	x9, [x9]
+    67d0:	3f 01 08 eb	cmp	x9, x8
+    67d4:	81 01 00 54	b.ne	0x6804
+    67d8:	e0 03 16 aa	mov	x0, x22
+    67dc:	fd 7b 52 a9	ldp	x29, x30, [sp, #0x120]
+    67e0:	f4 4f 51 a9	ldp	x20, x19, [sp, #0x110]
+    67e4:	f6 57 50 a9	ldp	x22, x21, [sp, #0x100]
+    67e8:	f8 5f 4f a9	ldp	x24, x23, [sp, #0xf0]
+    67ec:	fa 67 4e a9	ldp	x26, x25, [sp, #0xe0]
+    67f0:	fc 6f 4d a9	ldp	x28, x27, [sp, #0xd0]
+    67f4:	ff c3 04 91	add	sp, sp, #0x130
+    67f8:	c0 03 5f d6	ret
+    67fc:	f0 04 00 94	bl	0x7bbc
+    6800:	92 ff ff 17	b	0x6648
+    6804:	10 05 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    6808:	08 00 00 14	b	0x6828
+    680c:	07 00 00 14	b	0x6828
+    6810:	f7 03 00 aa	mov	x23, x0
+    6814:	0a 00 00 14	b	0x683c
+    6818:	f7 03 00 aa	mov	x23, x0
+    681c:	0a 00 00 14	b	0x6844
+    6820:	f7 03 00 aa	mov	x23, x0
+    6824:	04 00 00 14	b	0x6834
+    6828:	f7 03 00 aa	mov	x23, x0
+    682c:	e0 03 16 aa	mov	x0, x22
+    6830:	56 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6834:	e0 03 15 aa	mov	x0, x21
+    6838:	54 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    683c:	e0 03 14 aa	mov	x0, x20
+    6840:	52 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6844:	e0 03 13 aa	mov	x0, x19
+    6848:	5f 05 00 94	bl	0x7dc4 ; symbol stub for: _objc_sync_exit
+    684c:	e0 03 13 aa	mov	x0, x19
+    6850:	4e 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6854:	02 00 00 14	b	0x685c
+    6858:	f7 03 00 aa	mov	x23, x0
+    685c:	e0 03 17 aa	mov	x0, x23
+    6860:	f6 04 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    6864:	fd 7b bf a9	stp	x29, x30, [sp, #-0x10]!
+    6868:	fd 03 00 91	mov	x29, sp
+    686c:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    6870:	00 b9 41 f9	ldr	x0, [x8, #0x370] ; Objc class ref: bad class ref
+    6874:	3f 05 00 94	bl	0x7d70 ; symbol stub for: _objc_opt_new
+    6878:	49 00 00 d0	adrp	x9, 10 ; 0x10000
+    687c:	28 09 42 f9	ldr	x8, [x9, #0x410]
+    6880:	20 09 02 f9	str	x0, [x9, #0x410]
+    6884:	e0 03 08 aa	mov	x0, x8
+    6888:	fd 7b c1 a8	ldp	x29, x30, [sp], #0x10
+    688c:	3f 05 00 14	b	0x7d88 ; symbol stub for: _objc_release
+__Z28msgpShouldLeaveAppGroupAloneP8NSString:
+    6890:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    6894:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    6898:	fd 43 00 91	add	x29, sp, #0x10
+    689c:	3e 05 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    68a0:	f3 03 00 aa	mov	x19, x0
+    68a4:	59 ff ff 97	bl	__Z34msgpProcessHasOriginalEntitlementsv
+    68a8:	60 00 00 36	tbz	w0, #0x0, 0x68b4
+    68ac:	34 00 80 52	mov	w20, #0x1
+    68b0:	04 00 00 14	b	0x68c0
+    68b4:	e0 03 13 aa	mov	x0, x19
+    68b8:	1a fe ff 97	bl	__Z24msgpProcessHoldsAppGroupP8NSString
+    68bc:	f4 03 00 aa	mov	x20, x0
+    68c0:	e0 03 13 aa	mov	x0, x19
+    68c4:	31 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    68c8:	e0 03 14 aa	mov	x0, x20
+    68cc:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    68d0:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    68d4:	c0 03 5f d6	ret
+    68d8:	f4 03 00 aa	mov	x20, x0
+    68dc:	e0 03 13 aa	mov	x0, x19
+    68e0:	2a 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    68e4:	e0 03 14 aa	mov	x0, x20
+    68e8:	d4 04 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+__Z25msgpProcessHasEntitlementP8NSString:
+    68ec:	f6 57 bd a9	stp	x22, x21, [sp, #-0x30]!
+    68f0:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    68f4:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    68f8:	fd 83 00 91	add	x29, sp, #0x20
+    68fc:	26 05 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6900:	f3 03 00 aa	mov	x19, x0
+    6904:	00 00 80 d2	mov	x0, #0x0
+    6908:	c6 04 00 94	bl	0x7c20 ; symbol stub for: _SecTaskCreateFromSelf
+    690c:	f5 03 00 aa	mov	x21, x0
+    6910:	80 02 00 b4	cbz	x0, 0x6960
+    6914:	e0 03 15 aa	mov	x0, x21
+    6918:	e1 03 13 aa	mov	x1, x19
+    691c:	02 00 80 d2	mov	x2, #0x0
+    6920:	bd 04 00 94	bl	0x7c14 ; symbol stub for: _SecTaskCopyValueForEntitlement
+    6924:	f4 03 00 aa	mov	x20, x0
+    6928:	e0 03 15 aa	mov	x0, x21
+    692c:	b1 04 00 94	bl	0x7bf0 ; symbol stub for: _CFRelease
+    6930:	74 01 00 b4	cbz	x20, 0x695c
+    6934:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6938:	08 69 40 f9	ldr	x8, [x8, #0xd0] ; literal pool symbol address: _kCFBooleanFalse
+    693c:	01 01 40 f9	ldr	x1, [x8]
+    6940:	e0 03 14 aa	mov	x0, x20
+    6944:	a8 04 00 94	bl	0x7be4 ; symbol stub for: _CFEqual
+    6948:	1f 00 00 71	cmp	w0, #0x0
+    694c:	f5 17 9f 1a	cset	w21, eq
+    6950:	e0 03 14 aa	mov	x0, x20
+    6954:	a7 04 00 94	bl	0x7bf0 ; symbol stub for: _CFRelease
+    6958:	02 00 00 14	b	0x6960
+    695c:	15 00 80 52	mov	w21, #0x0
+    6960:	e0 03 13 aa	mov	x0, x19
+    6964:	09 05 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6968:	e0 03 15 aa	mov	x0, x21
+    696c:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    6970:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    6974:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    6978:	c0 03 5f d6	ret
+    697c:	02 00 00 14	b	0x6984
+    6980:	01 00 00 14	b	0x6984
+    6984:	f4 03 00 aa	mov	x20, x0
+    6988:	e0 03 13 aa	mov	x0, x19
+    698c:	ff 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6990:	e0 03 14 aa	mov	x0, x20
+    6994:	a9 04 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    6998:	fd 7b bf a9	stp	x29, x30, [sp, #-0x10]!
+    699c:	fd 03 00 91	mov	x29, sp
+    69a0:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    69a4:	00 b9 41 f9	ldr	x0, [x8, #0x370] ; Objc class ref: bad class ref
+    69a8:	f2 04 00 94	bl	0x7d70 ; symbol stub for: _objc_opt_new
+    69ac:	49 00 00 d0	adrp	x9, 10 ; 0x10000
+    69b0:	28 15 42 f9	ldr	x8, [x9, #0x428]
+    69b4:	20 15 02 f9	str	x0, [x9, #0x428]
+    69b8:	e0 03 08 aa	mov	x0, x8
+    69bc:	fd 7b c1 a8	ldp	x29, x30, [sp], #0x10
+    69c0:	f2 04 00 14	b	0x7d88 ; symbol stub for: _objc_release
+__Z31msgpAccessGroupFromEntitlementsv:
+    69c4:	ff 03 05 d1	sub	sp, sp, #0x140
+    69c8:	fc 6f 0e a9	stp	x28, x27, [sp, #0xe0]
+    69cc:	fa 67 0f a9	stp	x26, x25, [sp, #0xf0]
+    69d0:	f8 5f 10 a9	stp	x24, x23, [sp, #0x100]
+    69d4:	f6 57 11 a9	stp	x22, x21, [sp, #0x110]
+    69d8:	f4 4f 12 a9	stp	x20, x19, [sp, #0x120]
+    69dc:	fd 7b 13 a9	stp	x29, x30, [sp, #0x130]
+    69e0:	fd c3 04 91	add	x29, sp, #0x130
+    69e4:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    69e8:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    69ec:	08 01 40 f9	ldr	x8, [x8]
+    69f0:	a8 03 1a f8	stur	x8, [x29, #-0x60]
+    69f4:	00 00 00 f0	adrp	x0, 3 ; 0x9000
+    69f8:	00 ec 0b 91	add	x0, x0, #0x2fb ; literal pool for: "LSBundleProxy"
+    69fc:	d4 04 00 94	bl	0x7d4c ; symbol stub for: _objc_getClass
+    6a00:	38 05 00 94	bl	0x7ee0
+    6a04:	fd 03 1d aa	mov	x29, x29
+    6a08:	e6 04 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6a0c:	f3 03 00 aa	mov	x19, x0
+    6a10:	b4 05 00 94	bl	0x80e0
+    6a14:	fd 03 1d aa	mov	x29, x29
+    6a18:	e2 04 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6a1c:	f4 03 00 aa	mov	x20, x0
+    6a20:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    6a24:	00 ad 41 f9	ldr	x0, [x8, #0x358] ; Objc class ref: bad class ref
+    6a28:	cc 04 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    6a2c:	e1 03 00 aa	mov	x1, x0
+    6a30:	e0 03 14 aa	mov	x0, x20
+    6a34:	cc 04 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    6a38:	c0 0b 00 36	tbz	w0, #0x0, 0x6bb0
+    6a3c:	22 00 00 d0	adrp	x2, 6 ; 0xc000
+    6a40:	42 e0 14 91	add	x2, x2, #0x538
+    6a44:	e0 03 14 aa	mov	x0, x20
+    6a48:	3e 06 00 94	bl	0x8340
+    6a4c:	fd 03 1d aa	mov	x29, x29
+    6a50:	d4 04 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6a54:	e0 07 00 f9	str	x0, [sp, #0x8]
+    6a58:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    6a5c:	00 9d 41 f9	ldr	x0, [x8, #0x338] ; Objc class ref: bad class ref
+    6a60:	be 04 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    6a64:	e1 03 00 aa	mov	x1, x0
+    6a68:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    6a6c:	be 04 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    6a70:	5b 00 00 d0	adrp	x27, 10 ; 0x10000
+    6a74:	20 07 00 36	tbz	w0, #0x0, 0x6b58
+    6a78:	00 e4 00 4f	movi.16b	v0, #0x0
+    6a7c:	e0 83 01 ad	stp	q0, q0, [sp, #0x30]
+    6a80:	e0 83 00 ad	stp	q0, q0, [sp, #0x10]
+    6a84:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    6a88:	c3 04 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6a8c:	f6 03 00 aa	mov	x22, x0
+    6a90:	e2 43 00 91	add	x2, sp, #0x10
+    6a94:	e3 43 01 91	add	x3, sp, #0x50
+    6a98:	04 02 80 52	mov	w4, #0x10
+    6a9c:	51 05 00 94	bl	0x7fe0
+    6aa0:	f9 03 00 aa	mov	x25, x0
+    6aa4:	60 05 00 b4	cbz	x0, 0x6b50
+    6aa8:	e8 13 40 f9	ldr	x8, [sp, #0x20]
+    6aac:	1c 01 40 f9	ldr	x28, [x8]
+    6ab0:	38 00 00 d0	adrp	x24, 6 ; 0xc000
+    6ab4:	18 63 17 91	add	x24, x24, #0x5d8
+    6ab8:	3a 00 00 d0	adrp	x26, 6 ; 0xc000
+    6abc:	5a 63 15 91	add	x26, x26, #0x558
+    6ac0:	15 00 80 d2	mov	x21, #0x0
+    6ac4:	e8 13 40 f9	ldr	x8, [sp, #0x20]
+    6ac8:	08 01 40 f9	ldr	x8, [x8]
+    6acc:	1f 01 1c eb	cmp	x8, x28
+    6ad0:	60 00 00 54	b.eq	0x6adc
+    6ad4:	e0 03 16 aa	mov	x0, x22
+    6ad8:	9a 04 00 94	bl	0x7d40 ; symbol stub for: _objc_enumerationMutation
+    6adc:	e8 0f 40 f9	ldr	x8, [sp, #0x18]
+    6ae0:	17 79 75 f8	ldr	x23, [x8, x21, lsl #3]
+    6ae4:	60 bf 41 f9	ldr	x0, [x27, #0x378]
+    6ae8:	9c 04 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    6aec:	e1 03 00 aa	mov	x1, x0
+    6af0:	e0 03 17 aa	mov	x0, x23
+    6af4:	9c 04 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    6af8:	80 01 00 36	tbz	w0, #0x0, 0x6b28
+    6afc:	e0 03 17 aa	mov	x0, x23
+    6b00:	d8 05 00 94	bl	0x8260
+    6b04:	20 01 00 b4	cbz	x0, 0x6b28
+    6b08:	e0 03 17 aa	mov	x0, x23
+    6b0c:	e2 03 18 aa	mov	x2, x24
+    6b10:	9c 05 00 94	bl	0x8180
+    6b14:	a0 00 00 37	tbnz	w0, #0x0, 0x6b28
+    6b18:	e0 03 17 aa	mov	x0, x23
+    6b1c:	e2 03 1a aa	mov	x2, x26
+    6b20:	10 05 00 94	bl	0x7f60
+    6b24:	c0 03 00 34	cbz	w0, 0x6b9c
+    6b28:	b5 06 00 91	add	x21, x21, #0x1
+    6b2c:	3f 03 15 eb	cmp	x25, x21
+    6b30:	a1 fc ff 54	b.ne	0x6ac4
+    6b34:	e2 43 00 91	add	x2, sp, #0x10
+    6b38:	e3 43 01 91	add	x3, sp, #0x50
+    6b3c:	e0 03 16 aa	mov	x0, x22
+    6b40:	04 02 80 52	mov	w4, #0x10
+    6b44:	27 05 00 94	bl	0x7fe0
+    6b48:	f9 03 00 aa	mov	x25, x0
+    6b4c:	a0 fb ff b5	cbnz	x0, 0x6ac0
+    6b50:	e0 03 16 aa	mov	x0, x22
+    6b54:	8d 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6b58:	22 00 00 d0	adrp	x2, 6 ; 0xc000
+    6b5c:	42 e0 17 91	add	x2, x2, #0x5f8
+    6b60:	e0 03 14 aa	mov	x0, x20
+    6b64:	f7 05 00 94	bl	0x8340
+    6b68:	fd 03 1d aa	mov	x29, x29
+    6b6c:	8d 04 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6b70:	f7 03 00 aa	mov	x23, x0
+    6b74:	60 bf 41 f9	ldr	x0, [x27, #0x378]
+    6b78:	78 04 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    6b7c:	e1 03 00 aa	mov	x1, x0
+    6b80:	e0 03 17 aa	mov	x0, x23
+    6b84:	78 04 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    6b88:	80 01 00 36	tbz	w0, #0x0, 0x6bb8
+    6b8c:	e0 03 17 aa	mov	x0, x23
+    6b90:	b4 05 00 94	bl	0x8260
+    6b94:	20 01 00 b4	cbz	x0, 0x6bb8
+    6b98:	f6 03 17 aa	mov	x22, x23
+    6b9c:	e0 03 17 aa	mov	x0, x23
+    6ba0:	7d 04 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6ba4:	f8 03 00 aa	mov	x24, x0
+    6ba8:	f7 03 16 aa	mov	x23, x22
+    6bac:	04 00 00 14	b	0x6bbc
+    6bb0:	18 00 80 d2	mov	x24, #0x0
+    6bb4:	06 00 00 14	b	0x6bcc
+    6bb8:	18 00 80 d2	mov	x24, #0x0
+    6bbc:	e0 03 17 aa	mov	x0, x23
+    6bc0:	72 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6bc4:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    6bc8:	70 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6bcc:	e0 03 14 aa	mov	x0, x20
+    6bd0:	6e 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6bd4:	e0 03 13 aa	mov	x0, x19
+    6bd8:	6c 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6bdc:	a8 03 5a f8	ldur	x8, [x29, #-0x60]
+    6be0:	29 00 00 d0	adrp	x9, 6 ; 0xc000
+    6be4:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    6be8:	29 01 40 f9	ldr	x9, [x9]
+    6bec:	3f 01 08 eb	cmp	x9, x8
+    6bf0:	41 01 00 54	b.ne	0x6c18
+    6bf4:	e0 03 18 aa	mov	x0, x24
+    6bf8:	fd 7b 53 a9	ldp	x29, x30, [sp, #0x130]
+    6bfc:	f4 4f 52 a9	ldp	x20, x19, [sp, #0x120]
+    6c00:	f6 57 51 a9	ldp	x22, x21, [sp, #0x110]
+    6c04:	f8 5f 50 a9	ldp	x24, x23, [sp, #0x100]
+    6c08:	fa 67 4f a9	ldp	x26, x25, [sp, #0xf0]
+    6c0c:	fc 6f 4e a9	ldp	x28, x27, [sp, #0xe0]
+    6c10:	ff 03 05 91	add	sp, sp, #0x140
+    6c14:	48 04 00 14	b	0x7d34 ; symbol stub for: _objc_autoreleaseReturnValue
+    6c18:	0b 04 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    6c1c:	0e 00 00 14	b	0x6c54
+    6c20:	07 00 00 14	b	0x6c3c
+    6c24:	0a 00 00 14	b	0x6c4c
+    6c28:	0b 00 00 14	b	0x6c54
+    6c2c:	f8 03 00 aa	mov	x24, x0
+    6c30:	e0 03 17 aa	mov	x0, x23
+    6c34:	55 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6c38:	0a 00 00 14	b	0x6c60
+    6c3c:	f8 03 00 aa	mov	x24, x0
+    6c40:	08 00 00 14	b	0x6c60
+    6c44:	f8 03 00 aa	mov	x24, x0
+    6c48:	0a 00 00 14	b	0x6c70
+    6c4c:	f8 03 00 aa	mov	x24, x0
+    6c50:	06 00 00 14	b	0x6c68
+    6c54:	f8 03 00 aa	mov	x24, x0
+    6c58:	e0 03 16 aa	mov	x0, x22
+    6c5c:	4b 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6c60:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+    6c64:	49 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6c68:	e0 03 14 aa	mov	x0, x20
+    6c6c:	47 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6c70:	e0 03 13 aa	mov	x0, x19
+    6c74:	45 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6c78:	02 00 00 14	b	0x6c80
+    6c7c:	f8 03 00 aa	mov	x24, x0
+    6c80:	e0 03 18 aa	mov	x0, x24
+    6c84:	ed 03 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    6c88:	f4 4f be a9	stp	x20, x19, [sp, #-0x20]!
+    6c8c:	fd 7b 01 a9	stp	x29, x30, [sp, #0x10]
+    6c90:	fd 43 00 91	add	x29, sp, #0x10
+    6c94:	00 00 00 f0	adrp	x0, 3 ; 0x9000
+    6c98:	00 d0 0d 91	add	x0, x0, #0x374 ; literal pool for: "MSGPPluginsInjectInstalled"
+    6c9c:	3a fa ff 97	bl	__Z20msgpClaimProcessOncePKc
+    6ca0:	60 03 00 34	cbz	w0, 0x6d0c
+    6ca4:	4c fa ff 97	bl	__Z25msgpIsAppExtensionProcessv
+    6ca8:	20 03 00 34	cbz	w0, 0x6d0c
+    6cac:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    6cb0:	00 a9 41 f9	ldr	x0, [x8, #0x350] ; Objc class ref: bad class ref
+    6cb4:	73 05 00 94	bl	0x8280
+    6cb8:	fd 03 1d aa	mov	x29, x29
+    6cbc:	39 04 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6cc0:	f3 03 00 aa	mov	x19, x0
+    6cc4:	7f 04 00 94	bl	0x7ec0
+    6cc8:	fd 03 1d aa	mov	x29, x29
+    6ccc:	35 04 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6cd0:	49 00 00 d0	adrp	x9, 10 ; 0x10000
+    6cd4:	28 41 42 f9	ldr	x8, [x9, #0x480]
+    6cd8:	20 41 02 f9	str	x0, [x9, #0x480]
+    6cdc:	e0 03 08 aa	mov	x0, x8
+    6ce0:	2a 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6ce4:	e0 03 13 aa	mov	x0, x19
+    6ce8:	28 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6cec:	47 fe ff 97	bl	__Z34msgpProcessHasOriginalEntitlementsv
+    6cf0:	2a 01 00 94	bl	__Z14rebindSecFuncsv
+    6cf4:	0e 00 00 94	bl	__Z23msgpResolvedAccessGroupv
+    6cf8:	fd 03 1d aa	mov	x29, x29
+    6cfc:	29 04 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6d00:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    6d04:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    6d08:	20 04 00 14	b	0x7d88 ; symbol stub for: _objc_release
+    6d0c:	fd 7b 41 a9	ldp	x29, x30, [sp, #0x10]
+    6d10:	f4 4f c2 a8	ldp	x20, x19, [sp], #0x20
+    6d14:	c0 03 5f d6	ret
+    6d18:	f4 03 00 aa	mov	x20, x0
+    6d1c:	e0 03 13 aa	mov	x0, x19
+    6d20:	1a 04 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6d24:	e0 03 14 aa	mov	x0, x20
+    6d28:	c4 03 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+__Z23msgpResolvedAccessGroupv:
+    6d2c:	ff c3 02 d1	sub	sp, sp, #0xb0
+    6d30:	fc 6f 05 a9	stp	x28, x27, [sp, #0x50]
+    6d34:	fa 67 06 a9	stp	x26, x25, [sp, #0x60]
+    6d38:	f8 5f 07 a9	stp	x24, x23, [sp, #0x70]
+    6d3c:	f6 57 08 a9	stp	x22, x21, [sp, #0x80]
+    6d40:	f4 4f 09 a9	stp	x20, x19, [sp, #0x90]
+    6d44:	fd 7b 0a a9	stp	x29, x30, [sp, #0xa0]
+    6d48:	fd 83 02 91	add	x29, sp, #0xa0
+    6d4c:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6d50:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    6d54:	08 01 40 f9	ldr	x8, [x8]
+    6d58:	e8 27 00 f9	str	x8, [sp, #0x48]
+    6d5c:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    6d60:	08 29 42 f9	ldr	x8, [x8, #0x450]
+    6d64:	1f 05 00 b1	cmn	x8, #0x1
+    6d68:	01 1a 00 54	b.ne	0x70a8
+    6d6c:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    6d70:	00 21 42 f9	ldr	x0, [x8, #0x440]
+    6d74:	08 04 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6d78:	f3 03 00 aa	mov	x19, x0
+    6d7c:	0f 04 00 94	bl	0x7db8 ; symbol stub for: _objc_sync_enter
+    6d80:	59 00 00 d0	adrp	x25, 10 ; 0x10000
+    6d84:	20 1f 42 f9	ldr	x0, [x25, #0x438]
+    6d88:	36 05 00 94	bl	0x8260
+    6d8c:	a0 00 00 b4	cbz	x0, 0x6da0
+    6d90:	20 1f 42 f9	ldr	x0, [x25, #0x438]
+    6d94:	00 04 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6d98:	f4 03 00 aa	mov	x20, x0
+    6d9c:	b0 00 00 14	b	0x705c
+    6da0:	16 00 80 d2	mov	x22, #0x0
+    6da4:	57 00 00 d0	adrp	x23, 10 ; 0x10000
+    6da8:	e8 32 42 f9	ldr	x8, [x23, #0x460]
+    6dac:	68 11 00 b4	cbz	x8, 0x6fd8
+    6db0:	5b 00 00 d0	adrp	x27, 10 ; 0x10000
+    6db4:	68 2f 42 f9	ldr	x8, [x27, #0x458]
+    6db8:	08 11 00 b4	cbz	x8, 0x6fd8
+    6dbc:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6dc0:	08 99 40 f9	ldr	x8, [x8, #0x130] ; literal pool symbol address: _kSecClass
+    6dc4:	08 01 40 f9	ldr	x8, [x8]
+    6dc8:	29 00 00 d0	adrp	x9, 6 ; 0xc000
+    6dcc:	29 9d 40 f9	ldr	x9, [x9, #0x138] ; literal pool symbol address: _kSecClassGenericPassword
+    6dd0:	29 01 40 f9	ldr	x9, [x9]
+    6dd4:	2a 00 00 d0	adrp	x10, 6 ; 0xc000
+    6dd8:	4a 89 40 f9	ldr	x10, [x10, #0x110] ; literal pool symbol address: _kSecAttrAccount
+    6ddc:	4a 01 40 f9	ldr	x10, [x10]
+    6de0:	e8 ab 00 a9	stp	x8, x10, [sp, #0x8]
+    6de4:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6de8:	08 61 18 91	add	x8, x8, #0x618
+    6dec:	e9 a3 02 a9	stp	x9, x8, [sp, #0x28]
+    6df0:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6df4:	08 8d 40 f9	ldr	x8, [x8, #0x118] ; literal pool symbol address: _kSecAttrService
+    6df8:	08 01 40 f9	ldr	x8, [x8]
+    6dfc:	29 00 00 d0	adrp	x9, 6 ; 0xc000
+    6e00:	29 e1 18 91	add	x9, x9, #0x638
+    6e04:	2a 00 00 d0	adrp	x10, 6 ; 0xc000
+    6e08:	4a a9 40 f9	ldr	x10, [x10, #0x150] ; literal pool symbol address: _kSecReturnAttributes
+    6e0c:	4a 01 40 f9	ldr	x10, [x10]
+    6e10:	2b 00 00 d0	adrp	x11, 6 ; 0xc000
+    6e14:	6b 6d 40 f9	ldr	x11, [x11, #0xd8] ; literal pool symbol address: _kCFBooleanTrue
+    6e18:	e8 ab 01 a9	stp	x8, x10, [sp, #0x18]
+    6e1c:	68 01 40 f9	ldr	x8, [x11]
+    6e20:	e9 a3 03 a9	stp	x9, x8, [sp, #0x38]
+    6e24:	5a 00 00 d0	adrp	x26, 10 ; 0x10000
+    6e28:	40 af 41 f9	ldr	x0, [x26, #0x358] ; Objc class ref: bad class ref
+    6e2c:	e2 a3 00 91	add	x2, sp, #0x28
+    6e30:	e3 23 00 91	add	x3, sp, #0x8
+    6e34:	84 00 80 52	mov	w4, #0x4
+    6e38:	9a 04 00 94	bl	0x80a0
+    6e3c:	fd 03 1d aa	mov	x29, x29
+    6e40:	d8 03 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6e44:	f4 03 00 aa	mov	x20, x0
+    6e48:	36 05 00 94	bl	0x8320
+    6e4c:	f5 03 00 aa	mov	x21, x0
+    6e50:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6e54:	08 95 40 f9	ldr	x8, [x8, #0x128] ; literal pool symbol address: _kSecAttrSynchronizableAny
+    6e58:	02 01 40 f9	ldr	x2, [x8]
+    6e5c:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6e60:	08 91 40 f9	ldr	x8, [x8, #0x120] ; literal pool symbol address: _kSecAttrSynchronizable
+    6e64:	03 01 40 f9	ldr	x3, [x8]
+    6e68:	5e 05 00 94	bl	0x83e0
+    6e6c:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6e70:	08 a5 40 f9	ldr	x8, [x8, #0x148] ; literal pool symbol address: _kSecMatchLimitOne
+    6e74:	02 01 40 f9	ldr	x2, [x8]
+    6e78:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6e7c:	08 a1 40 f9	ldr	x8, [x8, #0x140] ; literal pool symbol address: _kSecMatchLimit
+    6e80:	03 01 40 f9	ldr	x3, [x8]
+    6e84:	e0 03 15 aa	mov	x0, x21
+    6e88:	56 05 00 94	bl	0x83e0
+    6e8c:	ff 03 00 f9	str	xzr, [sp]
+    6e90:	e8 32 42 f9	ldr	x8, [x23, #0x460]
+    6e94:	e1 03 00 91	mov	x1, sp
+    6e98:	e0 03 15 aa	mov	x0, x21
+    6e9c:	00 01 3f d6	blr	x8
+    6ea0:	f6 03 00 aa	mov	x22, x0
+    6ea4:	68 5a 8c 12	mov	w8, #-0x62d4
+    6ea8:	1f 00 08 6b	cmp	w0, w8
+    6eac:	01 04 00 54	b.ne	0x6f2c
+    6eb0:	e0 03 14 aa	mov	x0, x20
+    6eb4:	1b 05 00 94	bl	0x8320
+    6eb8:	f7 03 00 aa	mov	x23, x0
+    6ebc:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6ec0:	08 85 40 f9	ldr	x8, [x8, #0x108] ; literal pool symbol address: _kSecAttrAccessibleAfterFirstUnlock
+    6ec4:	02 01 40 f9	ldr	x2, [x8]
+    6ec8:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6ecc:	08 81 40 f9	ldr	x8, [x8, #0x100] ; literal pool symbol address: _kSecAttrAccessible
+    6ed0:	03 01 40 f9	ldr	x3, [x8]
+    6ed4:	43 05 00 94	bl	0x83e0
+    6ed8:	48 00 00 d0	adrp	x8, 10 ; 0x10000
+    6edc:	00 c5 41 f9	ldr	x0, [x8, #0x388] ; Objc class ref: bad class ref
+    6ee0:	58 04 00 94	bl	0x8040
+    6ee4:	fd 03 1d aa	mov	x29, x29
+    6ee8:	ae 03 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6eec:	f8 03 00 aa	mov	x24, x0
+    6ef0:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6ef4:	08 b1 40 f9	ldr	x8, [x8, #0x160] ; literal pool symbol address: _kSecValueData
+    6ef8:	03 01 40 f9	ldr	x3, [x8]
+    6efc:	e0 03 17 aa	mov	x0, x23
+    6f00:	e2 03 18 aa	mov	x2, x24
+    6f04:	37 05 00 94	bl	0x83e0
+    6f08:	e0 03 18 aa	mov	x0, x24
+    6f0c:	9f 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6f10:	68 2f 42 f9	ldr	x8, [x27, #0x458]
+    6f14:	e1 03 00 91	mov	x1, sp
+    6f18:	e0 03 17 aa	mov	x0, x23
+    6f1c:	00 01 3f d6	blr	x8
+    6f20:	f6 03 00 aa	mov	x22, x0
+    6f24:	e0 03 17 aa	mov	x0, x23
+    6f28:	98 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6f2c:	18 00 80 d2	mov	x24, #0x0
+    6f30:	e0 03 40 f9	ldr	x0, [sp]
+    6f34:	76 03 00 35	cbnz	w22, 0x6fa0
+    6f38:	40 03 00 b4	cbz	x0, 0x6fa0
+    6f3c:	96 03 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6f40:	f7 03 00 aa	mov	x23, x0
+    6f44:	40 af 41 f9	ldr	x0, [x26, #0x358]
+    6f48:	84 03 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    6f4c:	e1 03 00 aa	mov	x1, x0
+    6f50:	e0 03 17 aa	mov	x0, x23
+    6f54:	84 03 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    6f58:	c0 01 00 36	tbz	w0, #0x0, 0x6f90
+    6f5c:	28 00 00 d0	adrp	x8, 6 ; 0xc000
+    6f60:	08 7d 40 f9	ldr	x8, [x8, #0xf8] ; literal pool symbol address: _kSecAttrAccessGroup
+    6f64:	02 01 40 f9	ldr	x2, [x8]
+    6f68:	e0 03 17 aa	mov	x0, x23
+    6f6c:	f5 04 00 94	bl	0x8340
+    6f70:	fd 03 1d aa	mov	x29, x29
+    6f74:	8b 03 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6f78:	f6 03 00 aa	mov	x22, x0
+    6f7c:	09 04 00 94	bl	0x7fa0
+    6f80:	f8 03 00 aa	mov	x24, x0
+    6f84:	e0 03 16 aa	mov	x0, x22
+    6f88:	80 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6f8c:	02 00 00 14	b	0x6f94
+    6f90:	18 00 80 d2	mov	x24, #0x0
+    6f94:	e0 03 17 aa	mov	x0, x23
+    6f98:	7c 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6f9c:	e0 03 40 f9	ldr	x0, [sp]
+    6fa0:	40 00 00 b4	cbz	x0, 0x6fa8
+    6fa4:	13 03 00 94	bl	0x7bf0 ; symbol stub for: _CFRelease
+    6fa8:	e0 03 18 aa	mov	x0, x24
+    6fac:	ad 04 00 94	bl	0x8260
+    6fb0:	1f 00 00 f1	cmp	x0, #0x0
+    6fb4:	e0 03 98 9a	csel	x0, xzr, x24, eq
+    6fb8:	77 03 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    6fbc:	f6 03 00 aa	mov	x22, x0
+    6fc0:	e0 03 18 aa	mov	x0, x24
+    6fc4:	71 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6fc8:	e0 03 15 aa	mov	x0, x21
+    6fcc:	6f 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6fd0:	e0 03 14 aa	mov	x0, x20
+    6fd4:	6d 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6fd8:	e0 03 16 aa	mov	x0, x22
+    6fdc:	a1 04 00 94	bl	0x8260
+    6fe0:	00 01 00 b5	cbnz	x0, 0x7000
+    6fe4:	78 fe ff 97	bl	__Z31msgpAccessGroupFromEntitlementsv
+    6fe8:	fd 03 1d aa	mov	x29, x29
+    6fec:	6d 03 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    6ff0:	f4 03 00 aa	mov	x20, x0
+    6ff4:	e0 03 16 aa	mov	x0, x22
+    6ff8:	64 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    6ffc:	f6 03 14 aa	mov	x22, x20
+    7000:	e0 03 16 aa	mov	x0, x22
+    7004:	97 04 00 94	bl	0x8260
+    7008:	60 01 00 b4	cbz	x0, 0x7034
+    700c:	e0 03 16 aa	mov	x0, x22
+    7010:	e4 03 00 94	bl	0x7fa0
+    7014:	28 1f 42 f9	ldr	x8, [x25, #0x438]
+    7018:	20 1f 02 f9	str	x0, [x25, #0x438]
+    701c:	e0 03 08 aa	mov	x0, x8
+    7020:	5a 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7024:	20 1f 42 f9	ldr	x0, [x25, #0x438]
+    7028:	5b 03 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    702c:	f4 03 00 aa	mov	x20, x0
+    7030:	09 00 00 14	b	0x7054
+    7034:	48 00 00 b0	adrp	x8, 9 ; 0x10000
+    7038:	09 21 51 39	ldrb	w9, [x8, #0x448]
+    703c:	69 00 00 36	tbz	w9, #0x0, 0x7048
+    7040:	14 00 80 d2	mov	x20, #0x0
+    7044:	04 00 00 14	b	0x7054
+    7048:	14 00 80 d2	mov	x20, #0x0
+    704c:	29 00 80 52	mov	w9, #0x1
+    7050:	09 21 11 39	strb	w9, [x8, #0x448]
+    7054:	e0 03 16 aa	mov	x0, x22
+    7058:	4c 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    705c:	e0 03 13 aa	mov	x0, x19
+    7060:	59 03 00 94	bl	0x7dc4 ; symbol stub for: _objc_sync_exit
+    7064:	e0 03 13 aa	mov	x0, x19
+    7068:	48 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    706c:	e8 27 40 f9	ldr	x8, [sp, #0x48]
+    7070:	29 00 00 b0	adrp	x9, 5 ; 0xc000
+    7074:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    7078:	29 01 40 f9	ldr	x9, [x9]
+    707c:	3f 01 08 eb	cmp	x9, x8
+    7080:	81 01 00 54	b.ne	0x70b0
+    7084:	e0 03 14 aa	mov	x0, x20
+    7088:	fd 7b 4a a9	ldp	x29, x30, [sp, #0xa0]
+    708c:	f4 4f 49 a9	ldp	x20, x19, [sp, #0x90]
+    7090:	f6 57 48 a9	ldp	x22, x21, [sp, #0x80]
+    7094:	f8 5f 47 a9	ldp	x24, x23, [sp, #0x70]
+    7098:	fa 67 46 a9	ldp	x26, x25, [sp, #0x60]
+    709c:	fc 6f 45 a9	ldp	x28, x27, [sp, #0x50]
+    70a0:	ff c3 02 91	add	sp, sp, #0xb0
+    70a4:	24 03 00 14	b	0x7d34 ; symbol stub for: _objc_autoreleaseReturnValue
+    70a8:	ca 02 00 94	bl	0x7bd0
+    70ac:	30 ff ff 17	b	0x6d6c
+    70b0:	e5 02 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    70b4:	e1 03 16 aa	mov	x1, x22
+    70b8:	f6 03 00 aa	mov	x22, x0
+    70bc:	e0 03 01 aa	mov	x0, x1
+    70c0:	32 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    70c4:	0b 00 00 14	b	0x70f0
+    70c8:	f6 03 00 aa	mov	x22, x0
+    70cc:	e0 03 18 aa	mov	x0, x24
+    70d0:	2e 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    70d4:	0b 00 00 14	b	0x7100
+    70d8:	11 00 00 14	b	0x711c
+    70dc:	10 00 00 14	b	0x711c
+    70e0:	f6 03 00 aa	mov	x22, x0
+    70e4:	11 00 00 14	b	0x7128
+    70e8:	13 00 00 14	b	0x7134
+    70ec:	f6 03 00 aa	mov	x22, x0
+    70f0:	e0 03 17 aa	mov	x0, x23
+    70f4:	25 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    70f8:	0a 00 00 14	b	0x7120
+    70fc:	f6 03 00 aa	mov	x22, x0
+    7100:	e0 03 17 aa	mov	x0, x23
+    7104:	21 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7108:	06 00 00 14	b	0x7120
+    710c:	f6 03 00 aa	mov	x22, x0
+    7110:	e0 03 18 aa	mov	x0, x24
+    7114:	1d 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7118:	02 00 00 14	b	0x7120
+    711c:	f6 03 00 aa	mov	x22, x0
+    7120:	e0 03 15 aa	mov	x0, x21
+    7124:	19 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7128:	e0 03 14 aa	mov	x0, x20
+    712c:	17 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7130:	07 00 00 14	b	0x714c
+    7134:	f6 03 00 aa	mov	x22, x0
+    7138:	05 00 00 14	b	0x714c
+    713c:	e1 03 16 aa	mov	x1, x22
+    7140:	f6 03 00 aa	mov	x22, x0
+    7144:	e0 03 01 aa	mov	x0, x1
+    7148:	10 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    714c:	e0 03 13 aa	mov	x0, x19
+    7150:	1d 03 00 94	bl	0x7dc4 ; symbol stub for: _objc_sync_exit
+    7154:	e0 03 13 aa	mov	x0, x19
+    7158:	0c 03 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    715c:	02 00 00 14	b	0x7164
+    7160:	f6 03 00 aa	mov	x22, x0
+    7164:	e0 03 16 aa	mov	x0, x22
+    7168:	b4 02 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    716c:	fd 7b bf a9	stp	x29, x30, [sp, #-0x10]!
+    7170:	fd 03 00 91	mov	x29, sp
+    7174:	48 00 00 b0	adrp	x8, 9 ; 0x10000
+    7178:	00 b9 41 f9	ldr	x0, [x8, #0x370] ; Objc class ref: bad class ref
+    717c:	fd 02 00 94	bl	0x7d70 ; symbol stub for: _objc_opt_new
+    7180:	49 00 00 b0	adrp	x9, 9 ; 0x10000
+    7184:	28 21 42 f9	ldr	x8, [x9, #0x440]
+    7188:	20 21 02 f9	str	x0, [x9, #0x440]
+    718c:	e0 03 08 aa	mov	x0, x8
+    7190:	fd 7b c1 a8	ldp	x29, x30, [sp], #0x10
+    7194:	fd 02 00 14	b	0x7d88 ; symbol stub for: _objc_release
+__Z14rebindSecFuncsv:
+    7198:	ff 03 02 d1	sub	sp, sp, #0x80
+    719c:	fd 7b 07 a9	stp	x29, x30, [sp, #0x70]
+    71a0:	fd c3 01 91	add	x29, sp, #0x70
+    71a4:	28 00 00 b0	adrp	x8, 5 ; 0xc000
+    71a8:	08 c9 40 f9	ldr	x8, [x8, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    71ac:	08 01 40 f9	ldr	x8, [x8]
+    71b0:	a8 83 1f f8	stur	x8, [x29, #-0x8]
+    71b4:	28 00 00 b0	adrp	x8, 5 ; 0xc000
+    71b8:	08 61 0f 91	add	x8, x8, #0x3d8
+    71bc:	00 05 41 ad	ldp	q0, q1, [x8, #0x20]
+    71c0:	e0 07 01 ad	stp	q0, q1, [sp, #0x20]
+    71c4:	00 05 42 ad	ldp	q0, q1, [x8, #0x40]
+    71c8:	e0 07 02 ad	stp	q0, q1, [sp, #0x40]
+    71cc:	00 05 40 ad	ldp	q0, q1, [x8]
+    71d0:	e0 07 00 ad	stp	q0, q1, [sp]
+    71d4:	e0 03 00 91	mov	x0, sp
+    71d8:	81 00 80 52	mov	w1, #0x4
+    71dc:	d2 01 00 94	bl	0x7924
+    71e0:	a8 83 5f f8	ldur	x8, [x29, #-0x8]
+    71e4:	29 00 00 b0	adrp	x9, 5 ; 0xc000
+    71e8:	29 c9 40 f9	ldr	x9, [x9, #0x190] ; literal pool symbol address: ___stack_chk_guard
+    71ec:	29 01 40 f9	ldr	x9, [x9]
+    71f0:	3f 01 08 eb	cmp	x9, x8
+    71f4:	81 00 00 54	b.ne	0x7204
+    71f8:	fd 7b 47 a9	ldp	x29, x30, [sp, #0x70]
+    71fc:	ff 03 02 91	add	sp, sp, #0x80
+    7200:	c0 03 5f d6	ret
+    7204:	90 02 00 94	bl	0x7c44 ; symbol stub for: ___stack_chk_fail
+    7208:	f6 57 bd a9	stp	x22, x21, [sp, #-0x30]!
+    720c:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    7210:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    7214:	fd 83 00 91	add	x29, sp, #0x20
+    7218:	f3 03 01 aa	mov	x19, x1
+    721c:	f4 03 00 aa	mov	x20, x0
+    7220:	c2 02 00 94	bl	0x7d28 ; symbol stub for: _objc_autoreleasePoolPush
+    7224:	f5 03 00 aa	mov	x21, x0
+    7228:	48 00 00 b0	adrp	x8, 9 ; 0x10000
+    722c:	16 2d 42 f9	ldr	x22, [x8, #0x458]
+    7230:	e0 03 14 aa	mov	x0, x20
+    7234:	21 00 80 52	mov	w1, #0x1
+    7238:	53 00 00 94	bl	0x7384
+    723c:	e1 03 13 aa	mov	x1, x19
+    7240:	c0 02 3f d6	blr	x22
+    7244:	f3 03 00 aa	mov	x19, x0
+    7248:	e0 03 15 aa	mov	x0, x21
+    724c:	b4 02 00 94	bl	0x7d1c ; symbol stub for: _objc_autoreleasePoolPop
+    7250:	e0 03 13 aa	mov	x0, x19
+    7254:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    7258:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    725c:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    7260:	c0 03 5f d6	ret
+    7264:	f6 57 bd a9	stp	x22, x21, [sp, #-0x30]!
+    7268:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    726c:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    7270:	fd 83 00 91	add	x29, sp, #0x20
+    7274:	f3 03 01 aa	mov	x19, x1
+    7278:	f4 03 00 aa	mov	x20, x0
+    727c:	ab 02 00 94	bl	0x7d28 ; symbol stub for: _objc_autoreleasePoolPush
+    7280:	f5 03 00 aa	mov	x21, x0
+    7284:	48 00 00 b0	adrp	x8, 9 ; 0x10000
+    7288:	16 31 42 f9	ldr	x22, [x8, #0x460]
+    728c:	e0 03 14 aa	mov	x0, x20
+    7290:	21 00 80 52	mov	w1, #0x1
+    7294:	3c 00 00 94	bl	0x7384
+    7298:	e1 03 13 aa	mov	x1, x19
+    729c:	c0 02 3f d6	blr	x22
+    72a0:	f3 03 00 aa	mov	x19, x0
+    72a4:	e0 03 15 aa	mov	x0, x21
+    72a8:	9d 02 00 94	bl	0x7d1c ; symbol stub for: _objc_autoreleasePoolPop
+    72ac:	e0 03 13 aa	mov	x0, x19
+    72b0:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    72b4:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    72b8:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    72bc:	c0 03 5f d6	ret
+    72c0:	f6 57 bd a9	stp	x22, x21, [sp, #-0x30]!
+    72c4:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    72c8:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    72cc:	fd 83 00 91	add	x29, sp, #0x20
+    72d0:	f3 03 01 aa	mov	x19, x1
+    72d4:	f4 03 00 aa	mov	x20, x0
+    72d8:	94 02 00 94	bl	0x7d28 ; symbol stub for: _objc_autoreleasePoolPush
+    72dc:	f5 03 00 aa	mov	x21, x0
+    72e0:	48 00 00 b0	adrp	x8, 9 ; 0x10000
+    72e4:	16 35 42 f9	ldr	x22, [x8, #0x468]
+    72e8:	e0 03 14 aa	mov	x0, x20
+    72ec:	21 00 80 52	mov	w1, #0x1
+    72f0:	25 00 00 94	bl	0x7384
+    72f4:	f4 03 00 aa	mov	x20, x0
+    72f8:	e0 03 13 aa	mov	x0, x19
+    72fc:	01 00 80 52	mov	w1, #0x0
+    7300:	21 00 00 94	bl	0x7384
+    7304:	e1 03 00 aa	mov	x1, x0
+    7308:	e0 03 14 aa	mov	x0, x20
+    730c:	c0 02 3f d6	blr	x22
+    7310:	f3 03 00 aa	mov	x19, x0
+    7314:	e0 03 15 aa	mov	x0, x21
+    7318:	81 02 00 94	bl	0x7d1c ; symbol stub for: _objc_autoreleasePoolPop
+    731c:	e0 03 13 aa	mov	x0, x19
+    7320:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    7324:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    7328:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    732c:	c0 03 5f d6	ret
+    7330:	f6 57 bd a9	stp	x22, x21, [sp, #-0x30]!
+    7334:	f4 4f 01 a9	stp	x20, x19, [sp, #0x10]
+    7338:	fd 7b 02 a9	stp	x29, x30, [sp, #0x20]
+    733c:	fd 83 00 91	add	x29, sp, #0x20
+    7340:	f3 03 00 aa	mov	x19, x0
+    7344:	79 02 00 94	bl	0x7d28 ; symbol stub for: _objc_autoreleasePoolPush
+    7348:	f4 03 00 aa	mov	x20, x0
+    734c:	48 00 00 b0	adrp	x8, 9 ; 0x10000
+    7350:	15 39 42 f9	ldr	x21, [x8, #0x470]
+    7354:	e0 03 13 aa	mov	x0, x19
+    7358:	21 00 80 52	mov	w1, #0x1
+    735c:	0a 00 00 94	bl	0x7384
+    7360:	a0 02 3f d6	blr	x21
+    7364:	f3 03 00 aa	mov	x19, x0
+    7368:	e0 03 14 aa	mov	x0, x20
+    736c:	6c 02 00 94	bl	0x7d1c ; symbol stub for: _objc_autoreleasePoolPop
+    7370:	e0 03 13 aa	mov	x0, x19
+    7374:	fd 7b 42 a9	ldp	x29, x30, [sp, #0x20]
+    7378:	f4 4f 41 a9	ldp	x20, x19, [sp, #0x10]
+    737c:	f6 57 c3 a8	ldp	x22, x21, [sp], #0x30
+    7380:	c0 03 5f d6	ret
+    7384:	f8 5f bc a9	stp	x24, x23, [sp, #-0x40]!
+    7388:	f6 57 01 a9	stp	x22, x21, [sp, #0x10]
+    738c:	f4 4f 02 a9	stp	x20, x19, [sp, #0x20]
+    7390:	fd 7b 03 a9	stp	x29, x30, [sp, #0x30]
+    7394:	fd c3 00 91	add	x29, sp, #0x30
+    7398:	f6 03 01 aa	mov	x22, x1
+    739c:	7e 02 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    73a0:	7d 02 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    73a4:	f3 03 00 aa	mov	x19, x0
+    73a8:	48 00 00 b0	adrp	x8, 9 ; 0x10000
+    73ac:	00 ad 41 f9	ldr	x0, [x8, #0x358] ; Objc class ref: bad class ref
+    73b0:	6a 02 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    73b4:	e1 03 00 aa	mov	x1, x0
+    73b8:	e0 03 13 aa	mov	x0, x19
+    73bc:	6a 02 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    73c0:	40 07 00 36	tbz	w0, #0x0, 0x74a8
+    73c4:	91 fc ff 97	bl	__Z34msgpProcessHasOriginalEntitlementsv
+    73c8:	00 07 00 37	tbnz	w0, #0x0, 0x74a8
+    73cc:	28 00 00 b0	adrp	x8, 5 ; 0xc000
+    73d0:	08 7d 40 f9	ldr	x8, [x8, #0xf8] ; literal pool symbol address: _kSecAttrAccessGroup
+    73d4:	14 01 40 f9	ldr	x20, [x8]
+    73d8:	e0 03 13 aa	mov	x0, x19
+    73dc:	e2 03 14 aa	mov	x2, x20
+    73e0:	d8 03 00 94	bl	0x8340
+    73e4:	fd 03 1d aa	mov	x29, x29
+    73e8:	6e 02 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    73ec:	f5 03 00 aa	mov	x21, x0
+    73f0:	e0 02 00 b4	cbz	x0, 0x744c
+    73f4:	48 00 00 b0	adrp	x8, 9 ; 0x10000
+    73f8:	00 bd 41 f9	ldr	x0, [x8, #0x378] ; Objc class ref: bad class ref
+    73fc:	57 02 00 94	bl	0x7d58 ; symbol stub for: _objc_opt_class
+    7400:	e1 03 00 aa	mov	x1, x0
+    7404:	e0 03 15 aa	mov	x0, x21
+    7408:	57 02 00 94	bl	0x7d64 ; symbol stub for: _objc_opt_isKindOfClass
+    740c:	a0 04 00 36	tbz	w0, #0x0, 0x74a0
+    7410:	e0 03 15 aa	mov	x0, x21
+    7414:	93 03 00 94	bl	0x8260
+    7418:	40 04 00 b4	cbz	x0, 0x74a0
+    741c:	e0 03 15 aa	mov	x0, x21
+    7420:	5d 02 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    7424:	f6 03 00 aa	mov	x22, x0
+    7428:	22 00 00 b0	adrp	x2, 5 ; 0xc000
+    742c:	42 60 17 91	add	x2, x2, #0x5d8
+    7430:	54 03 00 94	bl	0x8180
+    7434:	80 00 00 37	tbnz	w0, #0x0, 0x7444
+    7438:	e0 03 16 aa	mov	x0, x22
+    743c:	c1 fb ff 97	bl	__Z29msgpProcessHoldsKeychainGroupP8NSString
+    7440:	e0 04 00 36	tbz	w0, #0x0, 0x74dc
+    7444:	18 00 80 d2	mov	x24, #0x0
+    7448:	40 00 00 14	b	0x7548
+    744c:	b6 02 00 34	cbz	w22, 0x74a0
+    7450:	28 00 00 b0	adrp	x8, 5 ; 0xc000
+    7454:	08 ad 40 f9	ldr	x8, [x8, #0x158] ; literal pool symbol address: _kSecUseDataProtectionKeychain
+    7458:	02 01 40 f9	ldr	x2, [x8]
+    745c:	e0 03 13 aa	mov	x0, x19
+    7460:	b8 03 00 94	bl	0x8340
+    7464:	fd 03 1d aa	mov	x29, x29
+    7468:	4e 02 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    746c:	f6 03 00 aa	mov	x22, x0
+    7470:	46 02 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7474:	76 01 00 b5	cbnz	x22, 0x74a0
+    7478:	28 00 00 b0	adrp	x8, 5 ; 0xc000
+    747c:	08 79 40 f9	ldr	x8, [x8, #0xf0] ; literal pool symbol address: _kSecAttrAccessControl
+    7480:	02 01 40 f9	ldr	x2, [x8]
+    7484:	e0 03 13 aa	mov	x0, x19
+    7488:	ae 03 00 94	bl	0x8340
+    748c:	fd 03 1d aa	mov	x29, x29
+    7490:	44 02 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    7494:	f6 03 00 aa	mov	x22, x0
+    7498:	3c 02 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    749c:	96 04 00 b4	cbz	x22, 0x752c
+    74a0:	e0 03 15 aa	mov	x0, x21
+    74a4:	39 02 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    74a8:	e0 03 13 aa	mov	x0, x19
+    74ac:	37 02 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    74b0:	e0 03 13 aa	mov	x0, x19
+    74b4:	38 02 00 94	bl	0x7d94 ; symbol stub for: _objc_retain
+    74b8:	f5 03 00 aa	mov	x21, x0
+    74bc:	e0 03 13 aa	mov	x0, x19
+    74c0:	32 02 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    74c4:	e0 03 15 aa	mov	x0, x21
+    74c8:	fd 7b 43 a9	ldp	x29, x30, [sp, #0x30]
+    74cc:	f4 4f 42 a9	ldp	x20, x19, [sp, #0x20]
+    74d0:	f6 57 41 a9	ldp	x22, x21, [sp, #0x10]
+    74d4:	f8 5f c4 a8	ldp	x24, x23, [sp], #0x40
+    74d8:	17 02 00 14	b	0x7d34 ; symbol stub for: _objc_autoreleaseReturnValue
+    74dc:	14 fe ff 97	bl	__Z23msgpResolvedAccessGroupv
+    74e0:	fd 03 1d aa	mov	x29, x29
+    74e4:	2f 02 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    74e8:	f7 03 00 aa	mov	x23, x0
+    74ec:	5d 03 00 94	bl	0x8260
+    74f0:	e0 00 00 b4	cbz	x0, 0x750c
+    74f4:	e0 03 16 aa	mov	x0, x22
+    74f8:	e2 03 17 aa	mov	x2, x23
+    74fc:	49 03 00 94	bl	0x8220
+    7500:	60 00 00 36	tbz	w0, #0x0, 0x750c
+    7504:	18 00 80 d2	mov	x24, #0x0
+    7508:	06 00 00 14	b	0x7520
+    750c:	e0 03 17 aa	mov	x0, x23
+    7510:	54 03 00 94	bl	0x8260
+    7514:	1f 00 00 f1	cmp	x0, #0x0
+    7518:	28 00 80 52	mov	w8, #0x1
+    751c:	18 15 88 9a	cinc	x24, x8, eq
+    7520:	e0 03 17 aa	mov	x0, x23
+    7524:	19 02 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7528:	08 00 00 14	b	0x7548
+    752c:	00 fe ff 97	bl	__Z23msgpResolvedAccessGroupv
+    7530:	fd 03 1d aa	mov	x29, x29
+    7534:	1b 02 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    7538:	f6 03 00 aa	mov	x22, x0
+    753c:	49 03 00 94	bl	0x8260
+    7540:	1f 00 00 f1	cmp	x0, #0x0
+    7544:	f8 07 9f 1a	cset	w24, ne
+    7548:	e0 03 16 aa	mov	x0, x22
+    754c:	0f 02 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7550:	e0 03 15 aa	mov	x0, x21
+    7554:	0d 02 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7558:	e0 03 13 aa	mov	x0, x19
+    755c:	0b 02 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7560:	98 fa ff b4	cbz	x24, 0x74b0
+    7564:	1f 07 00 f1	cmp	x24, #0x1
+    7568:	e1 01 00 54	b.ne	0x75a4
+    756c:	e0 03 13 aa	mov	x0, x19
+    7570:	6c 03 00 94	bl	0x8320
+    7574:	f5 03 00 aa	mov	x21, x0
+    7578:	ed fd ff 97	bl	__Z23msgpResolvedAccessGroupv
+    757c:	fd 03 1d aa	mov	x29, x29
+    7580:	08 02 00 94	bl	0x7da0 ; symbol stub for: _objc_retainAutoreleasedReturnValue
+    7584:	f6 03 00 aa	mov	x22, x0
+    7588:	e0 03 15 aa	mov	x0, x21
+    758c:	e2 03 16 aa	mov	x2, x22
+    7590:	e3 03 14 aa	mov	x3, x20
+    7594:	93 03 00 94	bl	0x83e0
+    7598:	e0 03 16 aa	mov	x0, x22
+    759c:	fb 01 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    75a0:	c7 ff ff 17	b	0x74bc
+    75a4:	e0 03 13 aa	mov	x0, x19
+    75a8:	5e 03 00 94	bl	0x8320
+    75ac:	f5 03 00 aa	mov	x21, x0
+    75b0:	02 00 80 d2	mov	x2, #0x0
+    75b4:	e3 03 14 aa	mov	x3, x20
+    75b8:	8a 03 00 94	bl	0x83e0
+    75bc:	c0 ff ff 17	b	0x74bc
+    75c0:	11 00 00 14	b	0x7604
+    75c4:	10 00 00 14	b	0x7604
+    75c8:	f4 03 00 aa	mov	x20, x0
+    75cc:	e0 03 16 aa	mov	x0, x22
+    75d0:	ee 01 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    75d4:	03 00 00 14	b	0x75e0
+    75d8:	01 00 00 14	b	0x75dc
+    75dc:	f4 03 00 aa	mov	x20, x0
+    75e0:	e0 03 15 aa	mov	x0, x21
+    75e4:	13 00 00 14	b	0x7630
+    75e8:	01 00 00 14	b	0x75ec
+    75ec:	f4 03 00 aa	mov	x20, x0
+    75f0:	11 00 00 14	b	0x7634
+    75f4:	f4 03 00 aa	mov	x20, x0
+    75f8:	e0 03 17 aa	mov	x0, x23
+    75fc:	e3 01 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7600:	02 00 00 14	b	0x7608
+    7604:	f4 03 00 aa	mov	x20, x0
+    7608:	e0 03 16 aa	mov	x0, x22
+    760c:	df 01 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7610:	03 00 00 14	b	0x761c
+    7614:	05 00 00 14	b	0x7628
+    7618:	f4 03 00 aa	mov	x20, x0
+    761c:	e0 03 15 aa	mov	x0, x21
+    7620:	da 01 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7624:	02 00 00 14	b	0x762c
+    7628:	f4 03 00 aa	mov	x20, x0
+    762c:	e0 03 13 aa	mov	x0, x19
+    7630:	d6 01 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    7634:	e0 03 13 aa	mov	x0, x19
+    7638:	d4 01 00 94	bl	0x7d88 ; symbol stub for: _objc_release
+    763c:	e0 03 14 aa	mov	x0, x20
+    7640:	7e 01 00 94	bl	0x7c38 ; symbol stub for: __Unwind_Resume
+    7644:	ff 03 01 d1	sub	sp, sp, #0x40
+    7648:	f6 57 01 a9	stp	x22, x21, [sp, #0x10]
+    764c:	f4 4f 02 a9	stp	x20, x19, [sp, #0x20]
+    7650:	fd 7b 03 a9	stp	x29, x30, [sp, #0x30]
+    7654:	fd c3 00 91	add	x29, sp, #0x30
+    7658:	f5 03 01 aa	mov	x21, x1
+    765c:	f6 03 00 aa	mov	x22, x0
+    7660:	ff 07 00 f9	str	xzr, [sp, #0x8]
+    7664:	e0 23 00 91	add	x0, sp, #0x8
+    7668:	e1 03 02 aa	mov	x1, x2
+    766c:	e2 03 03 aa	mov	x2, x3
+    7670:	12 00 00 94	bl	0x76b8
+    7674:	f3 03 00 aa	mov	x19, x0
+    7678:	f4 07 40 f9	ldr	x20, [sp, #0x8]
+    767c:	e0 03 14 aa	mov	x0, x20
+    7680:	e1 03 16 aa	mov	x1, x22
+    7684:	e2 03 15 aa	mov	x2, x21
+    7688:	2e 00 00 94	bl	0x7740
+    768c:	74 00 00 b4	cbz	x20, 0x7698
+    7690:	80 02 40 f9	ldr	x0, [x20]
+    7694:	8d 01 00 94	bl	0x7cc8 ; symbol stub for: _free
+    7698:	e0 03 14 aa	mov	x0, x20
+    769c:	8b 01 00 94	bl	0x7cc8 ; symbol stub for: _free
+    76a0:	e0 03 13 aa	mov	x0, x19
+    76a4:	fd 7b 43 a9	ldp	x29, x30, [sp, #0x30]
+    76a8:	f4 4f 42 a9	ldp	x20, x19, [sp, #0x20]
+    76ac:	f6 57 41 a9	ldp	x22, x21, [sp, #0x10]
+    76b0:	ff 03 01 91	add	sp, sp, #0x40
+    76b4:	c0 03 5f d6	ret
+    76b8:	f8 5f bc a9	stp	x24, x23, [sp, #-0x40]!
+    76bc:	f6 57 01 a9	stp	x22, x21, [sp, #0x10]
+    76c0:	f4 4f 02 a9	stp	x20, x19, [sp, #0x20]
+    76c4:	fd 7b 03 a9	stp	x29, x30, [sp, #0x30]
+    76c8:	fd c3 00 91	add	x29, sp, #0x30
+    76cc:	f4 03 02 aa	mov	x20, x2
+    76d0:	f6 03 01 aa	mov	x22, x1
+    76d4:	f3 03 00 aa	mov	x19, x0
+    76d8:	00 03 80 52	mov	w0, #0x18
+    76dc:	7e 01 00 94	bl	0x7cd4 ; symbol stub for: _malloc
+    76e0:	40 02 00 b4	cbz	x0, 0x7728
+    76e4:	f5 03 00 aa	mov	x21, x0
+    76e8:	88 06 14 8b	add	x8, x20, x20, lsl #1
+    76ec:	17 f1 7d d3	lsl	x23, x8, #3
+    76f0:	e0 03 17 aa	mov	x0, x23
+    76f4:	78 01 00 94	bl	0x7cd4 ; symbol stub for: _malloc
+    76f8:	a0 02 00 f9	str	x0, [x21]
+    76fc:	20 01 00 b4	cbz	x0, 0x7720
+    7700:	e1 03 16 aa	mov	x1, x22
+    7704:	e2 03 17 aa	mov	x2, x23
+    7708:	76 01 00 94	bl	0x7ce0 ; symbol stub for: _memcpy
+    770c:	00 00 80 52	mov	w0, #0x0
+    7710:	68 02 40 f9	ldr	x8, [x19]
+    7714:	b4 a2 00 a9	stp	x20, x8, [x21, #0x8]
+    7718:	75 02 00 f9	str	x21, [x19]
+    771c:	04 00 00 14	b	0x772c
+    7720:	e0 03 15 aa	mov	x0, x21
+    7724:	69 01 00 94	bl	0x7cc8 ; symbol stub for: _free
+    7728:	00 00 80 12	mov	w0, #-0x1
+    772c:	fd 7b 43 a9	ldp	x29, x30, [sp, #0x30]
+    7730:	f4 4f 42 a9	ldp	x20, x19, [sp, #0x20]
+    7734:	f6 57 41 a9	ldp	x22, x21, [sp, #0x10]
+    7738:	f8 5f c4 a8	ldp	x24, x23, [sp], #0x40
+    773c:	c0 03 5f d6	ret
+    7740:	ff 43 02 d1	sub	sp, sp, #0x90
+    7744:	fc 6f 03 a9	stp	x28, x27, [sp, #0x30]
+    7748:	fa 67 04 a9	stp	x26, x25, [sp, #0x40]
+    774c:	f8 5f 05 a9	stp	x24, x23, [sp, #0x50]
+    7750:	f6 57 06 a9	stp	x22, x21, [sp, #0x60]
+    7754:	f4 4f 07 a9	stp	x20, x19, [sp, #0x70]
+    7758:	fd 7b 08 a9	stp	x29, x30, [sp, #0x80]
+    775c:	fd 03 02 91	add	x29, sp, #0x80
+    7760:	f3 03 02 aa	mov	x19, x2
+    7764:	e8 03 01 aa	mov	x8, x1
+    7768:	f5 03 00 aa	mov	x21, x0
+    776c:	e1 43 00 91	add	x1, sp, #0x10
+    7770:	e8 07 00 f9	str	x8, [sp, #0x8]
+    7774:	e0 03 08 aa	mov	x0, x8
+    7778:	51 01 00 94	bl	0x7cbc ; symbol stub for: _dladdr
+    777c:	40 0c 00 34	cbz	w0, 0x7904
+    7780:	e8 07 40 f9	ldr	x8, [sp, #0x8]
+    7784:	18 11 40 b9	ldr	w24, [x8, #0x10]
+    7788:	f8 0b 00 34	cbz	w24, 0x7904
+    778c:	17 00 80 d2	mov	x23, #0x0
+    7790:	16 00 80 d2	mov	x22, #0x0
+    7794:	14 00 80 d2	mov	x20, #0x0
+    7798:	e8 07 40 f9	ldr	x8, [sp, #0x8]
+    779c:	19 81 00 91	add	x25, x8, #0x20
+    77a0:	1a 00 00 d0	adrp	x26, 2 ; 0x9000
+    77a4:	5a cf 0f 91	add	x26, x26, #0x3f3 ; literal pool for: "__LINKEDIT"
+    77a8:	fb 03 18 aa	mov	x27, x24
+    77ac:	fc 03 19 aa	mov	x28, x25
+    77b0:	88 03 40 b9	ldr	w8, [x28]
+    77b4:	1f 09 00 71	cmp	w8, #0x2
+    77b8:	a0 01 00 54	b.eq	0x77ec
+    77bc:	1f 2d 00 71	cmp	w8, #0xb
+    77c0:	20 01 00 54	b.eq	0x77e4
+    77c4:	1f 65 00 71	cmp	w8, #0x19
+    77c8:	41 01 00 54	b.ne	0x77f0
+    77cc:	80 23 00 91	add	x0, x28, #0x8
+    77d0:	e1 03 1a aa	mov	x1, x26
+    77d4:	7f 01 00 94	bl	0x7dd0 ; symbol stub for: _strcmp
+    77d8:	1f 00 00 71	cmp	w0, #0x0
+    77dc:	97 03 97 9a	csel	x23, x28, x23, eq
+    77e0:	04 00 00 14	b	0x77f0
+    77e4:	f4 03 1c aa	mov	x20, x28
+    77e8:	02 00 00 14	b	0x77f0
+    77ec:	f6 03 1c aa	mov	x22, x28
+    77f0:	88 07 40 b9	ldr	w8, [x28, #0x4]
+    77f4:	9c 03 08 8b	add	x28, x28, x8
+    77f8:	7b 07 00 71	subs	w27, w27, #0x1
+    77fc:	a1 fd ff 54	b.ne	0x77b0
+    7800:	36 08 00 b4	cbz	x22, 0x7904
+    7804:	14 08 00 b4	cbz	x20, 0x7904
+    7808:	f7 07 00 b4	cbz	x23, 0x7904
+    780c:	88 3e 40 b9	ldr	w8, [x20, #0x3c]
+    7810:	a8 07 00 34	cbz	w8, 0x7904
+    7814:	1a 00 80 52	mov	w26, #0x0
+    7818:	e8 0e 40 f9	ldr	x8, [x23, #0x18]
+    781c:	08 01 13 8b	add	x8, x8, x19
+    7820:	e9 16 40 f9	ldr	x9, [x23, #0x28]
+    7824:	1b 01 09 cb	sub	x27, x8, x9
+    7828:	dc 0a 40 b9	ldr	w28, [x22, #0x8]
+    782c:	d7 12 40 b9	ldr	w23, [x22, #0x10]
+    7830:	96 3a 40 b9	ldr	w22, [x20, #0x38]
+    7834:	14 00 00 d0	adrp	x20, 2 ; 0x9000
+    7838:	94 fa 0f 91	add	x20, x20, #0x3fe ; literal pool for: "__DATA"
+    783c:	28 03 40 b9	ldr	w8, [x25]
+    7840:	1f 65 00 71	cmp	w8, #0x19
+    7844:	61 05 00 54	b.ne	0x78f0
+    7848:	20 23 00 91	add	x0, x25, #0x8
+    784c:	e1 03 14 aa	mov	x1, x20
+    7850:	60 01 00 94	bl	0x7dd0 ; symbol stub for: _strcmp
+    7854:	c0 00 00 34	cbz	w0, 0x786c
+    7858:	20 23 00 91	add	x0, x25, #0x8
+    785c:	01 00 00 d0	adrp	x1, 2 ; 0x9000
+    7860:	21 14 10 91	add	x1, x1, #0x405 ; literal pool for: "__DATA_CONST"
+    7864:	5b 01 00 94	bl	0x7dd0 ; symbol stub for: _strcmp
+    7868:	40 04 00 35	cbnz	w0, 0x78f0
+    786c:	28 43 40 b9	ldr	w8, [x25, #0x40]
+    7870:	08 04 00 34	cbz	w8, 0x78f0
+    7874:	14 00 80 d2	mov	x20, #0x0
+    7878:	38 23 01 91	add	x24, x25, #0x48
+    787c:	08 03 41 39	ldrb	w8, [x24, #0x40]
+    7880:	1f 1d 00 71	cmp	w8, #0x7
+    7884:	21 01 00 54	b.ne	0x78a8
+    7888:	63 03 1c 8b	add	x3, x27, x28
+    788c:	64 03 17 8b	add	x4, x27, x23
+    7890:	65 03 16 8b	add	x5, x27, x22
+    7894:	e0 03 15 aa	mov	x0, x21
+    7898:	e1 03 18 aa	mov	x1, x24
+    789c:	e2 03 13 aa	mov	x2, x19
+    78a0:	50 00 00 94	bl	0x79e0
+    78a4:	08 03 41 39	ldrb	w8, [x24, #0x40]
+    78a8:	1f 19 00 71	cmp	w8, #0x6
+    78ac:	01 01 00 54	b.ne	0x78cc
+    78b0:	63 03 1c 8b	add	x3, x27, x28
+    78b4:	64 03 17 8b	add	x4, x27, x23
+    78b8:	65 03 16 8b	add	x5, x27, x22
+    78bc:	e0 03 15 aa	mov	x0, x21
+    78c0:	e1 03 18 aa	mov	x1, x24
+    78c4:	e2 03 13 aa	mov	x2, x19
+    78c8:	46 00 00 94	bl	0x79e0
+    78cc:	94 06 00 91	add	x20, x20, #0x1
+    78d0:	28 43 40 b9	ldr	w8, [x25, #0x40]
+    78d4:	18 43 01 91	add	x24, x24, #0x50
+    78d8:	9f 02 08 eb	cmp	x20, x8
+    78dc:	03 fd ff 54	b.lo	0x787c
+    78e0:	e8 07 40 f9	ldr	x8, [sp, #0x8]
+    78e4:	18 11 40 b9	ldr	w24, [x8, #0x10]
+    78e8:	14 00 00 d0	adrp	x20, 2 ; 0x9000
+    78ec:	94 fa 0f 91	add	x20, x20, #0x3fe ; literal pool for: "__DATA"
+    78f0:	5a 07 00 11	add	w26, w26, #0x1
+    78f4:	28 07 40 b9	ldr	w8, [x25, #0x4]
+    78f8:	39 03 08 8b	add	x25, x25, x8
+    78fc:	5f 03 18 6b	cmp	w26, w24
+    7900:	e3 f9 ff 54	b.lo	0x783c
+    7904:	fd 7b 48 a9	ldp	x29, x30, [sp, #0x80]
+    7908:	f4 4f 47 a9	ldp	x20, x19, [sp, #0x70]
+    790c:	f6 57 46 a9	ldp	x22, x21, [sp, #0x60]
+    7910:	f8 5f 45 a9	ldp	x24, x23, [sp, #0x50]
+    7914:	fa 67 44 a9	ldp	x26, x25, [sp, #0x40]
+    7918:	fc 6f 43 a9	ldp	x28, x27, [sp, #0x30]
+    791c:	ff 43 02 91	add	sp, sp, #0x90
+    7920:	c0 03 5f d6	ret
+    7924:	f8 5f bc a9	stp	x24, x23, [sp, #-0x40]!
+    7928:	f6 57 01 a9	stp	x22, x21, [sp, #0x10]
+    792c:	f4 4f 02 a9	stp	x20, x19, [sp, #0x20]
+    7930:	fd 7b 03 a9	stp	x29, x30, [sp, #0x30]
+    7934:	fd c3 00 91	add	x29, sp, #0x30
+    7938:	e2 03 01 aa	mov	x2, x1
+    793c:	e1 03 00 aa	mov	x1, x0
+    7940:	40 00 00 b0	adrp	x0, 9 ; 0x10000
+    7944:	00 e0 11 91	add	x0, x0, #0x478
+    7948:	5c ff ff 97	bl	0x76b8
+    794c:	f3 03 00 aa	mov	x19, x0
+    7950:	20 03 f8 37	tbnz	w0, #0x1f, 0x79b4
+    7954:	57 00 00 b0	adrp	x23, 9 ; 0x10000
+    7958:	e8 3e 42 f9	ldr	x8, [x23, #0x478]
+    795c:	08 09 40 f9	ldr	x8, [x8, #0x10]
+    7960:	48 02 00 b4	cbz	x8, 0x79a8
+    7964:	c1 00 00 94	bl	0x7c68 ; symbol stub for: __dyld_image_count
+    7968:	60 02 00 34	cbz	w0, 0x79b4
+    796c:	f4 03 00 aa	mov	x20, x0
+    7970:	15 00 80 52	mov	w21, #0x0
+    7974:	e0 03 15 aa	mov	x0, x21
+    7978:	b6 00 00 94	bl	0x7c50 ; symbol stub for: __dyld_get_image_header
+    797c:	f6 03 00 aa	mov	x22, x0
+    7980:	e0 03 15 aa	mov	x0, x21
+    7984:	b6 00 00 94	bl	0x7c5c ; symbol stub for: __dyld_get_image_vmaddr_slide
+    7988:	e2 03 00 aa	mov	x2, x0
+    798c:	e0 3e 42 f9	ldr	x0, [x23, #0x478]
+    7990:	e1 03 16 aa	mov	x1, x22
+    7994:	6b ff ff 97	bl	0x7740
+    7998:	b5 06 00 11	add	w21, w21, #0x1
+    799c:	9f 02 15 6b	cmp	w20, w21
+    79a0:	a1 fe ff 54	b.ne	0x7974
+    79a4:	04 00 00 14	b	0x79b4
+    79a8:	00 00 00 90	adrp	x0, 0 ; 0x7000
+    79ac:	00 30 27 91	add	x0, x0, #0x9cc
+    79b0:	b1 00 00 94	bl	0x7c74 ; symbol stub for: __dyld_register_func_for_add_image
+    79b4:	e0 03 13 aa	mov	x0, x19
+    79b8:	fd 7b 43 a9	ldp	x29, x30, [sp, #0x30]
+    79bc:	f4 4f 42 a9	ldp	x20, x19, [sp, #0x20]
+    79c0:	f6 57 41 a9	ldp	x22, x21, [sp, #0x10]
+    79c4:	f8 5f c4 a8	ldp	x24, x23, [sp], #0x40
+    79c8:	c0 03 5f d6	ret
+    79cc:	e2 03 01 aa	mov	x2, x1
+    79d0:	e1 03 00 aa	mov	x1, x0
+    79d4:	48 00 00 b0	adrp	x8, 9 ; 0x10000
+    79d8:	00 3d 42 f9	ldr	x0, [x8, #0x478]
+    79dc:	59 ff ff 17	b	0x7740
+    79e0:	ff 43 02 d1	sub	sp, sp, #0x90
+    79e4:	fc 6f 03 a9	stp	x28, x27, [sp, #0x30]
+    79e8:	fa 67 04 a9	stp	x26, x25, [sp, #0x40]
+    79ec:	f8 5f 05 a9	stp	x24, x23, [sp, #0x50]
+    79f0:	f6 57 06 a9	stp	x22, x21, [sp, #0x60]
+    79f4:	f4 4f 07 a9	stp	x20, x19, [sp, #0x70]
+    79f8:	fd 7b 08 a9	stp	x29, x30, [sp, #0x80]
+    79fc:	fd 03 02 91	add	x29, sp, #0x80
+    7a00:	e3 93 00 a9	stp	x3, x4, [sp, #0x8]
+    7a04:	e0 0f 00 f9	str	x0, [sp, #0x18]
+    7a08:	e1 17 00 f9	str	x1, [sp, #0x28]
+    7a0c:	38 14 40 f9	ldr	x24, [x1, #0x28]
+    7a10:	1f 23 00 f1	cmp	x24, #0x8
+    7a14:	22 01 00 54	b.hs	0x7a38
+    7a18:	fd 7b 48 a9	ldp	x29, x30, [sp, #0x80]
+    7a1c:	f4 4f 47 a9	ldp	x20, x19, [sp, #0x70]
+    7a20:	f6 57 46 a9	ldp	x22, x21, [sp, #0x60]
+    7a24:	f8 5f 45 a9	ldp	x24, x23, [sp, #0x50]
+    7a28:	fa 67 44 a9	ldp	x26, x25, [sp, #0x40]
+    7a2c:	fc 6f 43 a9	ldp	x28, x27, [sp, #0x30]
+    7a30:	ff 43 02 91	add	sp, sp, #0x90
+    7a34:	c0 03 5f d6	ret
+    7a38:	19 00 80 d2	mov	x25, #0x0
+    7a3c:	1b 00 80 52	mov	w27, #0x0
+    7a40:	e9 17 40 f9	ldr	x9, [sp, #0x28]
+    7a44:	28 45 40 b9	ldr	w8, [x9, #0x44]
+    7a48:	a8 08 08 8b	add	x8, x5, x8, lsl #2
+    7a4c:	e8 13 00 f9	str	x8, [sp, #0x20]
+    7a50:	28 11 40 f9	ldr	x8, [x9, #0x20]
+    7a54:	08 01 02 8b	add	x8, x8, x2
+    7a58:	e8 03 00 f9	str	x8, [sp]
+    7a5c:	e8 13 40 f9	ldr	x8, [sp, #0x20]
+    7a60:	08 79 79 b8	ldr	w8, [x8, x25, lsl #2]
+    7a64:	09 00 b0 52	mov	w9, #-0x80000000
+    7a68:	1f 01 09 6b	cmp	w8, w9
+    7a6c:	09 00 b8 52	mov	w9, #-0x40000000
+    7a70:	04 11 49 7a	ccmp	w8, w9, #0x4, ne
+    7a74:	09 00 a8 52	mov	w9, #0x40000000
+    7a78:	04 11 49 7a	ccmp	w8, w9, #0x4, ne
+    7a7c:	01 01 00 54	b.ne	0x7a9c
+    7a80:	79 07 00 11	add	w25, w27, #0x1
+    7a84:	e8 17 40 f9	ldr	x8, [sp, #0x28]
+    7a88:	18 15 40 f9	ldr	x24, [x8, #0x28]
+    7a8c:	3f 0f 58 eb	cmp	x25, x24, lsr #3
+    7a90:	fb 03 19 aa	mov	x27, x25
+    7a94:	43 fe ff 54	b.lo	0x7a5c
+    7a98:	e0 ff ff 17	b	0x7a18
+    7a9c:	08 ed 7c d3	lsl	x8, x8, #4
+    7aa0:	ea a7 40 a9	ldp	x10, x9, [sp, #0x8]
+    7aa4:	48 69 68 b8	ldr	w8, [x10, x8]
+    7aa8:	3c 01 08 8b	add	x28, x9, x8
+    7aac:	88 03 40 39	ldrb	w8, [x28]
+    7ab0:	a8 00 00 34	cbz	w8, 0x7ac4
+    7ab4:	88 07 40 39	ldrb	w8, [x28, #0x1]
+    7ab8:	1f 01 00 71	cmp	w8, #0x0
+    7abc:	f4 07 9f 1a	cset	w20, ne
+    7ac0:	02 00 00 14	b	0x7ac8
+    7ac4:	14 00 80 52	mov	w20, #0x0
+    7ac8:	e8 0f 40 f9	ldr	x8, [sp, #0x18]
+    7acc:	a8 fd ff b4	cbz	x8, 0x7a80
+    7ad0:	f6 0f 40 f9	ldr	x22, [sp, #0x18]
+    7ad4:	da 06 40 f9	ldr	x26, [x22, #0x8]
+    7ad8:	fa 01 00 b4	cbz	x26, 0x7b14
+    7adc:	13 00 80 d2	mov	x19, #0x0
+    7ae0:	35 00 80 52	mov	w21, #0x1
+    7ae4:	14 01 00 34	cbz	w20, 0x7b04
+    7ae8:	c8 02 40 f9	ldr	x8, [x22]
+    7aec:	09 03 80 52	mov	w9, #0x18
+    7af0:	77 22 09 9b	madd	x23, x19, x9, x8
+    7af4:	e1 02 40 f9	ldr	x1, [x23]
+    7af8:	80 07 00 91	add	x0, x28, #0x1
+    7afc:	b5 00 00 94	bl	0x7dd0 ; symbol stub for: _strcmp
+    7b00:	00 01 00 34	cbz	w0, 0x7b20
+    7b04:	f3 03 15 2a	mov	w19, w21
+    7b08:	5f 43 35 eb	cmp	x26, w21, uxtw
+    7b0c:	b5 06 00 11	add	w21, w21, #0x1
+    7b10:	a8 fe ff 54	b.hi	0x7ae4
+    7b14:	d6 0a 40 f9	ldr	x22, [x22, #0x10]
+    7b18:	f6 fd ff b5	cbnz	x22, 0x7ad4
+    7b1c:	d9 ff ff 17	b	0x7a80
+    7b20:	e8 0a 40 f9	ldr	x8, [x23, #0x10]
+    7b24:	e8 00 00 b4	cbz	x8, 0x7b40
+    7b28:	e9 03 40 f9	ldr	x9, [sp]
+    7b2c:	29 79 79 f8	ldr	x9, [x9, x25, lsl #3]
+    7b30:	ea 06 40 f9	ldr	x10, [x23, #0x8]
+    7b34:	3f 01 0a eb	cmp	x9, x10
+    7b38:	40 00 00 54	b.eq	0x7b40
+    7b3c:	09 01 00 f9	str	x9, [x8]
+    7b40:	28 00 00 b0	adrp	x8, 5 ; 0xc000
+    7b44:	08 f5 40 f9	ldr	x8, [x8, #0x1e8] ; literal pool symbol address: _mach_task_self_
+    7b48:	00 01 40 b9	ldr	w0, [x8]
+    7b4c:	e1 03 40 f9	ldr	x1, [sp]
+    7b50:	e2 03 18 aa	mov	x2, x24
+    7b54:	03 00 80 52	mov	w3, #0x0
+    7b58:	64 02 80 52	mov	w4, #0x13
+    7b5c:	a3 00 00 94	bl	0x7de8 ; symbol stub for: _vm_protect
+    7b60:	00 f9 ff 35	cbnz	w0, 0x7a80
+    7b64:	c8 02 40 f9	ldr	x8, [x22]
+    7b68:	09 03 80 52	mov	w9, #0x18
+    7b6c:	68 22 09 9b	madd	x8, x19, x9, x8
+    7b70:	08 05 40 f9	ldr	x8, [x8, #0x8]
+    7b74:	e9 03 40 f9	ldr	x9, [sp]
+    7b78:	28 79 39 f8	str	x8, [x9, x25, lsl #3]
+    7b7c:	c1 ff ff 17	b	0x7a80
+    7b80:	40 00 00 b0	adrp	x0, 9 ; 0x10000
+    7b84:	00 a0 0f 91	add	x0, x0, #0x3e8
+    7b88:	21 00 00 b0	adrp	x1, 5 ; 0xc000
+    7b8c:	21 e0 0b 91	add	x1, x1, #0x2f8
+    7b90:	45 00 00 14	b	0x7ca4 ; symbol stub for: _dispatch_once
+    7b94:	40 00 00 b0	adrp	x0, 9 ; 0x10000
+    7b98:	00 00 10 91	add	x0, x0, #0x400
+    7b9c:	21 00 00 b0	adrp	x1, 5 ; 0xc000
+    7ba0:	21 60 0c 91	add	x1, x1, #0x318
+    7ba4:	40 00 00 14	b	0x7ca4 ; symbol stub for: _dispatch_once
+    7ba8:	40 00 00 b0	adrp	x0, 9 ; 0x10000
+    7bac:	00 c0 10 91	add	x0, x0, #0x430
+    7bb0:	21 00 00 b0	adrp	x1, 5 ; 0xc000
+    7bb4:	21 60 0e 91	add	x1, x1, #0x398
+    7bb8:	3b 00 00 14	b	0x7ca4 ; symbol stub for: _dispatch_once
+    7bbc:	40 00 00 b0	adrp	x0, 9 ; 0x10000
+    7bc0:	00 60 10 91	add	x0, x0, #0x418
+    7bc4:	21 00 00 b0	adrp	x1, 5 ; 0xc000
+    7bc8:	21 e0 0d 91	add	x1, x1, #0x378
+    7bcc:	36 00 00 14	b	0x7ca4 ; symbol stub for: _dispatch_once
+    7bd0:	40 00 00 b0	adrp	x0, 9 ; 0x10000
+    7bd4:	00 40 11 91	add	x0, x0, #0x450
+    7bd8:	21 00 00 b0	adrp	x1, 5 ; 0xc000
+    7bdc:	21 e0 0e 91	add	x1, x1, #0x3b8
+    7be0:	31 00 00 14	b	0x7ca4 ; symbol stub for: _dispatch_once

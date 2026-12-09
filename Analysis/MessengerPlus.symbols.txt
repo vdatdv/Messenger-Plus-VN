@@ -1,0 +1,415 @@
+/tmp/messenger-inspect/Messenger-Plus-VN/Frameworks/MessengerPlus.dylib:
+
+SYMBOL TABLE:
+0000000005614542      d  *UND* .hidden radr://5614542
+0000000000004e34 g     F __TEXT,__text _MSGPCardColor
+0000000000006c8c g     F __TEXT,__text _MSGPDeviceDisplayName
+0000000000006320 g     F __TEXT,__text _MSGPDiag
+00000000000063b8 g     F __TEXT,__text _MSGPDiagFail
+0000000000004ebc g     F __TEXT,__text _MSGPFont
+0000000000004eb0 g     F __TEXT,__text _MSGPIconColor
+0000000000048668 g     O __DATA_CONST,__const _MSGPKeyAllowScreenCapture
+0000000000048648 g     O __DATA_CONST,__const _MSGPKeyAntiUnsend
+0000000000048608 g     O __DATA_CONST,__const _MSGPKeyAutoClearCache
+0000000000048610 g     O __DATA_CONST,__const _MSGPKeyCacheSchedule
+0000000000048640 g     O __DATA_CONST,__const _MSGPKeyCallConfirmation
+0000000000048650 g     O __DATA_CONST,__const _MSGPKeyDisableTyping
+0000000000048638 g     O __DATA_CONST,__const _MSGPKeyDownloadHDMedia
+00000000000485b0 g     O __DATA_CONST,__const _MSGPKeyHideAlsoFromMeta
+00000000000485a8 g     O __DATA_CONST,__const _MSGPKeyHideMetaAI
+00000000000485f0 g     O __DATA_CONST,__const _MSGPKeyHideNotificationsTab
+00000000000485e8 g     O __DATA_CONST,__const _MSGPKeyHidePeopleTab
+00000000000485c8 g     O __DATA_CONST,__const _MSGPKeyHideReplyBar
+0000000000048688 g     O __DATA_CONST,__const _MSGPKeyIntroduced
+0000000000048680 g     O __DATA_CONST,__const _MSGPKeyLanguage
+0000000000048618 g     O __DATA_CONST,__const _MSGPKeyLastCacheSweep
+0000000000048678 g     O __DATA_CONST,__const _MSGPKeyLastNotifiedVersion
+0000000000048600 g     O __DATA_CONST,__const _MSGPKeyLinksInSafari
+00000000000485d8 g     O __DATA_CONST,__const _MSGPKeyLoopStories
+00000000000485b8 g     O __DATA_CONST,__const _MSGPKeyMetaPlus
+00000000000485d0 g     O __DATA_CONST,__const _MSGPKeyNoAutoAdvance
+0000000000048660 g     O __DATA_CONST,__const _MSGPKeyNoScreenshotDetection
+0000000000048670 g     O __DATA_CONST,__const _MSGPKeyNotifyUpdates
+0000000000048658 g     O __DATA_CONST,__const _MSGPKeyReadChatsAnonymously
+0000000000048630 g     O __DATA_CONST,__const _MSGPKeySaveOnLongPress
+00000000000485f8 g     O __DATA_CONST,__const _MSGPKeySelectedAppIcon
+00000000000485e0 g     O __DATA_CONST,__const _MSGPKeyTabBarStyle
+0000000000048628 g     O __DATA_CONST,__const _MSGPKeyUnlimitedViewOnce
+0000000000048620 g     O __DATA_CONST,__const _MSGPKeyUploadHDPhotos
+00000000000485c0 g     O __DATA_CONST,__const _MSGPKeyWatchStoriesAnonymously
+0000000000004f78 g     F __TEXT,__text _MSGPLocalizedString
+00000000000062b4 g     F __TEXT,__text _MSGPLogClear
+00000000000062e4 g     F __TEXT,__text _MSGPLogClearIfDue
+0000000000006d44 g     F __TEXT,__text _MSGPLogExportText
+0000000000005f60 g     F __TEXT,__text _MSGPLogLineCount
+000000000000550c g     F __TEXT,__text _MSGPLogRecord
+0000000000007294 g     F __TEXT,__text _MSGPLogWriteExportFile
+0000000000020520 g     F __TEXT,__text _MSGPNotificationCollapse
+00000000000204c8 g     F __TEXT,__text _MSGPNotificationIsStub
+0000000000004e28 g     F __TEXT,__text _MSGPPanelColor
+00000000000064a4 g     F __TEXT,__text _MSGPResolveDeviceName
+0000000000048590 g     O __DATA_CONST,__const _MSGPSettingsDidChangeNotification
+00000000000485a0 g     O __DATA_CONST,__const _MSGPTabBarFractionKey
+0000000000048598 g     O __DATA_CONST,__const _MSGPTabBarVisibilityDidChangeNotification
+0000000000004da8 g     F __TEXT,__text _MSGPTintColor
+0000000000006450 g     F __TEXT,__text _MSGPTraceDidFire
+0000000000005f24 g     F __TEXT,__text _MSGPTraceEmit
+00000000000054c8 g     F __TEXT,__text _MSGPTraceFileIsShared
+00000000000052a4 g     F __TEXT,__text _MSGPTraceFilePath
+0000000000005240 g     F __TEXT,__text _MSGPTraceLog
+00000000000540a0 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPAlert
+0000000000054078 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPAlertWindow
+00000000000546e0 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPAppIconCell
+0000000000054730 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPAppIconController
+00000000000544d8 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPBarButtonItem
+00000000000547a8 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPCacheCleaner
+0000000000054370 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPDetentPresentationController
+00000000000543e8 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPDetentTransitioningDelegate
+00000000000547d0 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPLanguageCell
+0000000000054820 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPLanguageController
+0000000000054898 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPMediaSaveTarget
+0000000000054a00 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPMenuPlusRow
+0000000000054000 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPPrefs
+0000000000054438 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSearchBar
+0000000000054460 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSettingsCell
+0000000000054618 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSettingsController
+0000000000054550 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSettingsDetailController
+0000000000054668 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSettingsGesture
+00000000000545a0 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSettingsMenuController
+00000000000546b8 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSettingsTarget
+0000000000054208 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSheetAction
+00000000000542d0 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSheetCancelButton
+0000000000054280 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSheetCard
+0000000000054320 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSheetController
+0000000000054258 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPSheetPresenter
+0000000000054938 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPStoryTarget
+0000000000054500 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPTableController
+0000000000054190 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPToastManager
+0000000000054140 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPToastView
+00000000000540f0 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPToastWindow
+0000000000054988 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPUpdateChecker
+00000000000549b0 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPUpdateController
+00000000000548c0 g     O __DATA,__objc_data _OBJC_CLASS_$_MSGPWelcomeController
+00000000000540c8 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPAlert
+0000000000054050 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPAlertWindow
+0000000000054708 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPAppIconCell
+0000000000054758 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPAppIconController
+00000000000544b0 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPBarButtonItem
+0000000000054780 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPCacheCleaner
+0000000000054398 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPDetentPresentationController
+00000000000543c0 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPDetentTransitioningDelegate
+00000000000547f8 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPLanguageCell
+0000000000054848 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPLanguageController
+0000000000054870 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPMediaSaveTarget
+0000000000054a28 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPMenuPlusRow
+0000000000054028 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPPrefs
+0000000000054410 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSearchBar
+0000000000054488 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSettingsCell
+00000000000545f0 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSettingsController
+0000000000054578 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSettingsDetailController
+0000000000054640 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSettingsGesture
+00000000000545c8 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSettingsMenuController
+0000000000054690 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSettingsTarget
+00000000000541e0 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSheetAction
+00000000000542f8 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSheetCancelButton
+00000000000542a8 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSheetCard
+0000000000054348 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSheetController
+0000000000054230 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPSheetPresenter
+0000000000054910 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPStoryTarget
+0000000000054528 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPTableController
+00000000000541b8 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPToastManager
+0000000000054168 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPToastView
+0000000000054118 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPToastWindow
+0000000000054960 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPUpdateChecker
+00000000000549d8 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPUpdateController
+00000000000548e8 g     O __DATA,__objc_data _OBJC_METACLASS_$_MSGPWelcomeController
+000000000002e834 g     F __TEXT,__text __Z14rebindSecFuncsv
+0000000000024150 g     F __TEXT,__text __Z17MSGPInitCallHooksv
+000000000001db7c g     F __TEXT,__text __Z17MSGPInitLinkHooksv
+000000000002034c g     F __TEXT,__text __Z17MSGPInitPlusHooksv
+000000000001f798 g     F __TEXT,__text __Z18MSGPInitMediaHooksv
+0000000000025928 g     F __TEXT,__text __Z18MSGPInitStoryHooksv
+0000000000019660 g     F __TEXT,__text __Z19MSGPInitChromeHooksv
+0000000000027324 g     F __TEXT,__text __Z19MSGPInitTabBarHooksv
+000000000001b210 g     F __TEXT,__text __Z20MSGPInitAppIconHooksv
+000000000002cf88 g     F __TEXT,__text __Z20msgpClaimProcessOncePKc
+000000000002d0a8 g     F __TEXT,__text __Z21prepareGroupContainerP5NSURL
+000000000002b7a8 g     F __TEXT,__text __Z22MSGPInitUniversalHooksv
+0000000000024964 g     F __TEXT,__text __Z23MSGPInitScreenshotHooksv
+000000000002d314 g     F __TEXT,__text __Z23getAppGroupPathIfExistsv
+000000000002e3c8 g     F __TEXT,__text __Z23msgpResolvedAccessGroupv
+0000000000024694 g     F __TEXT,__text __Z24MSGPInitReadReceiptHooksv
+000000000002db24 g     F __TEXT,__text __Z24msgpProcessHoldsAppGroupP8NSString
+000000000002d220 g     F __TEXT,__text __Z24prepareDefaultsContainerP5NSURL
+0000000000020bd8 g     F __TEXT,__text __Z25MSGPInitNotificationHooksv
+000000000002cfd8 g     F __TEXT,__text __Z25msgpIsAppExtensionProcessv
+000000000002e2f0 g     F __TEXT,__text __Z25msgpProcessHasEntitlementP8NSString
+000000000002cec8 g     F __TEXT,__text __Z26createDirectoryIfNotExistsP8NSString
+000000000002e294 g     F __TEXT,__text __Z28msgpShouldLeaveAppGroupAloneP8NSString
+000000000002dd44 g     F __TEXT,__text __Z29msgpProcessHoldsKeychainGroupP8NSString
+000000000002cb68 g     F __TEXT,__text __Z31msgpAccessGroupFromEntitlementsv
+000000000002e00c g     F __TEXT,__text __Z34msgpProcessHasOriginalEntitlementsv
+00000000000550c8 g     O __DATA,__common _bundleId
+0000000000000000         *UND* _CFEqual
+0000000000000000         *UND* _CFRelease
+0000000000000000         *UND* _CGAffineTransformIdentity
+0000000000000000         *UND* _CGAffineTransformMakeScale
+0000000000000000         *UND* _CGAffineTransformMakeTranslation
+0000000000000000         *UND* _CGRectGetHeight
+0000000000000000         *UND* _CGRectGetMaxY
+0000000000000000         *UND* _CGRectGetMidX
+0000000000000000         *UND* _CGRectGetMidY
+0000000000000000         *UND* _CGRectGetMinY
+0000000000000000         *UND* _CGRectGetWidth
+0000000000000000         *UND* _CGRectZero
+0000000000000000         *UND* _MSHookMessageEx
+0000000000000000         *UND* _NSClassFromString
+0000000000000000         *UND* _NSFileType
+0000000000000000         *UND* _NSFileTypeDirectory
+0000000000000000         *UND* _NSFontAttributeName
+0000000000000000         *UND* _NSForegroundColorAttributeName
+0000000000000000         *UND* _NSSearchPathForDirectoriesInDomains
+0000000000000000         *UND* _NSStringFromClass
+0000000000000000         *UND* _NSTemporaryDirectory
+0000000000000000         *UND* _OBJC_CLASS_$_CAGradientLayer
+0000000000000000         *UND* _OBJC_CLASS_$_NSArray
+0000000000000000         *UND* _OBJC_CLASS_$_NSAttributedString
+0000000000000000         *UND* _OBJC_CLASS_$_NSBundle
+0000000000000000         *UND* _OBJC_CLASS_$_NSByteCountFormatter
+0000000000000000         *UND* _OBJC_CLASS_$_NSCharacterSet
+0000000000000000         *UND* _OBJC_CLASS_$_NSConstantArray
+0000000000000000         *UND* _OBJC_CLASS_$_NSConstantDictionary
+0000000000000000         *UND* _OBJC_CLASS_$_NSConstantDoubleNumber
+0000000000000000         *UND* _OBJC_CLASS_$_NSData
+0000000000000000         *UND* _OBJC_CLASS_$_NSDate
+0000000000000000         *UND* _OBJC_CLASS_$_NSDictionary
+0000000000000000         *UND* _OBJC_CLASS_$_NSError
+0000000000000000         *UND* _OBJC_CLASS_$_NSFileManager
+0000000000000000         *UND* _OBJC_CLASS_$_NSHTTPURLResponse
+0000000000000000         *UND* _OBJC_CLASS_$_NSJSONSerialization
+0000000000000000         *UND* _OBJC_CLASS_$_NSLayoutConstraint
+0000000000000000         *UND* _OBJC_CLASS_$_NSMutableArray
+0000000000000000         *UND* _OBJC_CLASS_$_NSMutableDictionary
+0000000000000000         *UND* _OBJC_CLASS_$_NSMutableString
+0000000000000000         *UND* _OBJC_CLASS_$_NSMutableURLRequest
+0000000000000000         *UND* _OBJC_CLASS_$_NSNotificationCenter
+0000000000000000         *UND* _OBJC_CLASS_$_NSNumber
+0000000000000000         *UND* _OBJC_CLASS_$_NSObject
+0000000000000000         *UND* _OBJC_CLASS_$_NSProcessInfo
+0000000000000000         *UND* _OBJC_CLASS_$_NSSet
+0000000000000000         *UND* _OBJC_CLASS_$_NSString
+0000000000000000         *UND* _OBJC_CLASS_$_NSThread
+0000000000000000         *UND* _OBJC_CLASS_$_NSURL
+0000000000000000         *UND* _OBJC_CLASS_$_NSURLCache
+0000000000000000         *UND* _OBJC_CLASS_$_NSURLSession
+0000000000000000         *UND* _OBJC_CLASS_$_NSURLSessionConfiguration
+0000000000000000         *UND* _OBJC_CLASS_$_NSUUID
+0000000000000000         *UND* _OBJC_CLASS_$_NSUserDefaults
+0000000000000000         *UND* _OBJC_CLASS_$_PHAssetCreationRequest
+0000000000000000         *UND* _OBJC_CLASS_$_PHPhotoLibrary
+0000000000000000         *UND* _OBJC_CLASS_$_UIActivityIndicatorView
+0000000000000000         *UND* _OBJC_CLASS_$_UIActivityViewController
+0000000000000000         *UND* _OBJC_CLASS_$_UIAlertAction
+0000000000000000         *UND* _OBJC_CLASS_$_UIAlertController
+0000000000000000         *UND* _OBJC_CLASS_$_UIApplication
+0000000000000000         *UND* _OBJC_CLASS_$_UIBarButtonItem
+0000000000000000         *UND* _OBJC_CLASS_$_UIBezierPath
+0000000000000000         *UND* _OBJC_CLASS_$_UIBlurEffect
+0000000000000000         *UND* _OBJC_CLASS_$_UIButton
+0000000000000000         *UND* _OBJC_CLASS_$_UIButtonConfiguration
+0000000000000000         *UND* _OBJC_CLASS_$_UIColor
+0000000000000000         *UND* _OBJC_CLASS_$_UIControl
+0000000000000000         *UND* _OBJC_CLASS_$_UIDevice
+0000000000000000         *UND* _OBJC_CLASS_$_UIFont
+0000000000000000         *UND* _OBJC_CLASS_$_UIFontMetrics
+0000000000000000         *UND* _OBJC_CLASS_$_UIGraphicsImageRenderer
+0000000000000000         *UND* _OBJC_CLASS_$_UIGraphicsImageRendererFormat
+0000000000000000         *UND* _OBJC_CLASS_$_UIImage
+0000000000000000         *UND* _OBJC_CLASS_$_UIImageSymbolConfiguration
+0000000000000000         *UND* _OBJC_CLASS_$_UIImageView
+0000000000000000         *UND* _OBJC_CLASS_$_UIImpactFeedbackGenerator
+0000000000000000         *UND* _OBJC_CLASS_$_UILabel
+0000000000000000         *UND* _OBJC_CLASS_$_UILongPressGestureRecognizer
+0000000000000000         *UND* _OBJC_CLASS_$_UINavigationBarAppearance
+0000000000000000         *UND* _OBJC_CLASS_$_UINavigationController
+0000000000000000         *UND* _OBJC_CLASS_$_UIPresentationController
+0000000000000000         *UND* _OBJC_CLASS_$_UIProgressView
+0000000000000000         *UND* _OBJC_CLASS_$_UIScreen
+0000000000000000         *UND* _OBJC_CLASS_$_UIScreenEdgePanGestureRecognizer
+0000000000000000         *UND* _OBJC_CLASS_$_UIScrollView
+0000000000000000         *UND* _OBJC_CLASS_$_UISheetPresentationControllerDetent
+0000000000000000         *UND* _OBJC_CLASS_$_UIStackView
+0000000000000000         *UND* _OBJC_CLASS_$_UISwitch
+0000000000000000         *UND* _OBJC_CLASS_$_UITableViewCell
+0000000000000000         *UND* _OBJC_CLASS_$_UITableViewController
+0000000000000000         *UND* _OBJC_CLASS_$_UITapGestureRecognizer
+0000000000000000         *UND* _OBJC_CLASS_$_UITextField
+0000000000000000         *UND* _OBJC_CLASS_$_UIView
+0000000000000000         *UND* _OBJC_CLASS_$_UIViewController
+0000000000000000         *UND* _OBJC_CLASS_$_UIVisualEffect
+0000000000000000         *UND* _OBJC_CLASS_$_UIVisualEffectView
+0000000000000000         *UND* _OBJC_CLASS_$_UIWindow
+0000000000000000         *UND* _OBJC_CLASS_$_UIWindowScene
+0000000000000000         *UND* _OBJC_CLASS_$_WKWebsiteDataStore
+0000000000000000         *UND* _OBJC_EHTYPE_$_NSException
+0000000000000000         *UND* _OBJC_METACLASS_$_NSObject
+0000000000000000         *UND* _OBJC_METACLASS_$_UIBarButtonItem
+0000000000000000         *UND* _OBJC_METACLASS_$_UIControl
+0000000000000000         *UND* _OBJC_METACLASS_$_UILongPressGestureRecognizer
+0000000000000000         *UND* _OBJC_METACLASS_$_UIPresentationController
+0000000000000000         *UND* _OBJC_METACLASS_$_UITableViewCell
+0000000000000000         *UND* _OBJC_METACLASS_$_UITableViewController
+0000000000000000         *UND* _OBJC_METACLASS_$_UIView
+0000000000000000         *UND* _OBJC_METACLASS_$_UIViewController
+0000000000000000         *UND* _OBJC_METACLASS_$_UIWindow
+0000000000000000         *UND* _SecTaskCopyValueForEntitlement
+0000000000000000         *UND* _SecTaskCreateFromSelf
+0000000000000000         *UND* _UIAccessibilityTraitButton
+0000000000000000         *UND* _UIApplicationUserDidTakeScreenshotNotification
+0000000000000000         *UND* _UIEdgeInsetsZero
+0000000000000000         *UND* _UIFontDescriptorSystemDesignRounded
+0000000000000000         *UND* _UIFontTextStyleBody
+0000000000000000         *UND* _UIFontTextStyleCaption2
+0000000000000000         *UND* _UIFontTextStyleHeadline
+0000000000000000         *UND* _UIFontTextStyleSubheadline
+0000000000000000         *UND* _UIFontWeightBold
+0000000000000000         *UND* _UIFontWeightMedium
+0000000000000000         *UND* _UIFontWeightRegular
+0000000000000000         *UND* _UIFontWeightSemibold
+0000000000000000         *UND* _UIImageWriteToSavedPhotosAlbum
+0000000000000000         *UND* _UIKeyboardFrameEndUserInfoKey
+0000000000000000         *UND* _UIKeyboardWillHideNotification
+0000000000000000         *UND* _UIKeyboardWillShowNotification
+0000000000000000         *UND* _UITableViewAutomaticDimension
+0000000000000000         *UND* _UIWindowLevelAlert
+0000000000000000         *UND* _WKWebsiteDataTypeCookies
+0000000000000000         *UND* _WKWebsiteDataTypeLocalStorage
+0000000000000000         *UND* _WKWebsiteDataTypeSessionStorage
+0000000000000000         *UND* __Block_object_assign
+0000000000000000         *UND* __Block_object_dispose
+0000000000000000         *UND* __NSConcreteGlobalBlock
+0000000000000000         *UND* __NSConcreteStackBlock
+0000000000000000         *UND* __Unwind_Resume
+0000000000000000         *UND* ___CFConstantStringClassReference
+0000000000000000         *UND* ___NSArray0__struct
+0000000000000000         *UND* ___NSDictionary0__struct
+0000000000000000         *UND* ___gxx_personality_v0
+0000000000000000         *UND* ___kCFBooleanFalse
+0000000000000000         *UND* ___kCFBooleanTrue
+0000000000000000         *UND* ___objc_personality_v0
+0000000000000000         *UND* ___stack_chk_fail
+0000000000000000         *UND* ___stack_chk_guard
+0000000000000000  w      *UND* __availability_version_check
+0000000000000000         *UND* __dispatch_main_q
+0000000000000000         *UND* __dyld_get_image_header
+0000000000000000         *UND* __dyld_get_image_vmaddr_slide
+0000000000000000         *UND* __dyld_image_count
+0000000000000000         *UND* __dyld_register_func_for_add_image
+0000000000000000         *UND* __objc_empty_cache
+0000000000000000         *UND* __os_log_impl
+0000000000000000         *UND* __tlv_bootstrap
+0000000000000000         *UND* _atexit
+0000000000000000         *UND* _class_getInstanceMethod
+0000000000000000         *UND* _class_getInstanceVariable
+0000000000000000         *UND* _class_getMethodImplementation
+0000000000000000         *UND* _close
+0000000000000000         *UND* _dispatch_after
+0000000000000000         *UND* _dispatch_async
+0000000000000000         *UND* _dispatch_get_global_queue
+0000000000000000         *UND* _dispatch_once
+0000000000000000         *UND* _dispatch_once_f
+0000000000000000         *UND* _dispatch_time
+0000000000000000         *UND* _dladdr
+0000000000000000         *UND* _dlopen
+0000000000000000         *UND* _dlsym
+0000000000000000         *UND* _exit
+0000000000000000         *UND* _fclose
+0000000000000000         *UND* _fopen
+0000000000000000         *UND* _fread
+0000000000000000         *UND* _free
+0000000000000000         *UND* _fseek
+0000000000000000         *UND* _ftell
+0000000000000000         *UND* _ftruncate
+0000000000000000         *UND* _ivar_getOffset
+0000000000000000         *UND* _kCACornerCurveContinuous
+0000000000000000         *UND* _kCFBooleanFalse
+0000000000000000         *UND* _kCFBooleanTrue
+0000000000000000         *UND* _kSecAttrAccessControl
+0000000000000000         *UND* _kSecAttrAccessGroup
+0000000000000000         *UND* _kSecAttrAccessible
+0000000000000000         *UND* _kSecAttrAccessibleAfterFirstUnlock
+0000000000000000         *UND* _kSecAttrAccount
+0000000000000000         *UND* _kSecAttrService
+0000000000000000         *UND* _kSecAttrSynchronizable
+0000000000000000         *UND* _kSecAttrSynchronizableAny
+0000000000000000         *UND* _kSecClass
+0000000000000000         *UND* _kSecClassGenericPassword
+0000000000000000         *UND* _kSecMatchLimit
+0000000000000000         *UND* _kSecMatchLimitOne
+0000000000000000         *UND* _kSecReturnAttributes
+0000000000000000         *UND* _kSecUseDataProtectionKeychain
+0000000000000000         *UND* _kSecValueData
+0000000000000000         *UND* _localtime_r
+0000000000000000         *UND* _lseek
+0000000000000000         *UND* _mach_task_self_
+0000000000000000         *UND* _malloc
+0000000000000000         *UND* _memcpy
+0000000000000000         *UND* _method_exchangeImplementations
+0000000000000000         *UND* _objc_alloc
+0000000000000000         *UND* _objc_alloc_init
+0000000000000000         *UND* _objc_allocateClassPair
+0000000000000000         *UND* _objc_autoreleasePoolPop
+0000000000000000         *UND* _objc_autoreleasePoolPush
+0000000000000000         *UND* _objc_autoreleaseReturnValue
+0000000000000000         *UND* _objc_begin_catch
+0000000000000000         *UND* _objc_copyWeak
+0000000000000000         *UND* _objc_destroyWeak
+0000000000000000         *UND* _objc_end_catch
+0000000000000000         *UND* _objc_enumerationMutation
+0000000000000000         *UND* _objc_getAssociatedObject
+0000000000000000         *UND* _objc_getClass
+0000000000000000         *UND* _objc_initWeak
+0000000000000000         *UND* _objc_loadWeakRetained
+0000000000000000         *UND* _objc_msgSend
+0000000000000000         *UND* _objc_msgSendSuper2
+0000000000000000         *UND* _objc_opt_class
+0000000000000000         *UND* _objc_opt_isKindOfClass
+0000000000000000         *UND* _objc_opt_new
+0000000000000000         *UND* _objc_opt_respondsToSelector
+0000000000000000         *UND* _objc_registerClassPair
+0000000000000000         *UND* _objc_release
+0000000000000000         *UND* _objc_retain
+0000000000000000         *UND* _objc_retainAutorelease
+0000000000000000         *UND* _objc_retainAutoreleaseReturnValue
+0000000000000000         *UND* _objc_retainAutoreleasedReturnValue
+0000000000000000         *UND* _objc_retainBlock
+0000000000000000         *UND* _objc_setAssociatedObject
+0000000000000000         *UND* _objc_setProperty_nonatomic_copy
+0000000000000000         *UND* _objc_storeStrong
+0000000000000000         *UND* _objc_storeWeak
+0000000000000000         *UND* _objc_sync_enter
+0000000000000000         *UND* _objc_sync_exit
+0000000000000000         *UND* _objc_unsafeClaimAutoreleasedReturnValue
+0000000000000000         *UND* _object_getClass
+0000000000000000         *UND* _object_getIvar
+0000000000000000         *UND* _open
+0000000000000000         *UND* _os_log_create
+0000000000000000         *UND* _os_log_type_enabled
+0000000000000000         *UND* _os_unfair_lock_lock
+0000000000000000         *UND* _os_unfair_lock_unlock
+0000000000000000         *UND* _read
+0000000000000000         *UND* _rewind
+0000000000000000         *UND* _snprintf
+0000000000000000         *UND* _sscanf
+0000000000000000         *UND* _stat
+0000000000000000         *UND* _strcmp
+0000000000000000         *UND* _strlcat
+0000000000000000         *UND* _strlcpy
+0000000000000000         *UND* _strlen
+0000000000000000         *UND* _strncmp
+0000000000000000         *UND* _sysctlbyname
+0000000000000000         *UND* _time
+0000000000000000         *UND* _truncate
+0000000000000000         *UND* _unlink
+0000000000000000         *UND* _vm_protect
+0000000000000000         *UND* _write
